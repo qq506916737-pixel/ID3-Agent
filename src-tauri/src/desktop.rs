@@ -70,13 +70,13 @@ pub(crate) fn fallback_output_dir() -> PathBuf {
     if let Ok(profile) = std::env::var("USERPROFILE").or_else(|_| std::env::var("HOME")) {
         let dl = PathBuf::from(&profile).join("Downloads");
         if dl.is_dir() {
-            return dl.join("ID3Agent");
+            return dl.join("ID3Genius");
         }
-        return PathBuf::from(profile).join("ID3Agent");
+        return PathBuf::from(profile).join("ID3Genius");
     }
     std::env::current_dir()
         .unwrap_or_else(|_| PathBuf::from("."))
-        .join("ID3Agent")
+        .join("ID3Genius")
 }
 
 #[tauri::command]
@@ -84,9 +84,244 @@ fn default_output_dir(app: AppHandle) -> String {
     let dir = app
         .path()
         .download_dir()
-        .map(|d| d.join("ID3Agent"))
+        .map(|d| d.join("ID3Genius"))
         .unwrap_or_else(|_| fallback_output_dir());
     dir.to_string_lossy().to_string()
+}
+
+#[derive(Serialize)]
+struct CoverPick {
+    path: String,
+    data_url: String,
+    mime: String,
+    bytes: usize,
+}
+
+#[tauri::command]
+async fn pick_cover_image(app: AppHandle, window: Window) -> Result<Option<CoverPick>, String> {
+    use base64::{engine::general_purpose::STANDARD as BASE64_STD, Engine};
+    tauri::async_runtime::spawn_blocking(move || {
+        let picked = app
+            .dialog()
+            .file()
+            .set_parent(&window)
+            .set_title("选择专辑封面图片")
+            .add_filter("图片文件", &["jpg", "jpeg", "png"])
+            .blocking_pick_file();
+        let Some(p) = picked else { return Ok(None) };
+        let path = p.into_path().map_err(|e| e.to_string())?;
+        let data = fs::read(&path).map_err(|e| format!("读取封面失败 · {e}"))?;
+        if data.len() < 16 || data.len() > 10 * 1024 * 1024 {
+            return Err("封面图片需在 16B – 10MB 之间".into());
+        }
+        let mime = if data.starts_with(b"\x89PNG\r\n\x1a\n") {
+            "image/png"
+        } else if data.starts_with(&[0xFF, 0xD8, 0xFF]) {
+            "image/jpeg"
+        } else {
+            return Err("仅支持标准 JPG 或 PNG 封面图片".into());
+        };
+        let data_url = format!("data:{mime};base64,{}", BASE64_STD.encode(&data));
+        Ok(Some(CoverPick {
+            path: path.to_string_lossy().to_string(),
+            data_url,
+            mime: mime.into(),
+            bytes: data.len(),
+        }))
+    })
+    .await
+    .map_err(|_| "封面选择异常".to_string())?
+}
+
+#[derive(Serialize)]
+pub struct ManualEditItem {
+    pub id: String,
+    pub song: Option<Song>,
+    pub receipt: WriteReceipt,
+}
+
+#[derive(Serialize)]
+pub struct ManualEditReport {
+    pub updated: usize,
+    pub failed: usize,
+    pub items: Vec<ManualEditItem>,
+}
+
+/// Applies manual single-track or batch ID3 edits with backup + atomic writeback.
+/// In batch mode (`songs.len() > 1`), `title` is forcefully excluded so song titles are never overwritten.
+pub(crate) fn apply_manual_edit_batch(
+    songs: &[Song],
+    fields: &std::collections::BTreeMap<String, String>,
+    cover_action: &audio::CoverEditAction,
+    auto_track_number: bool,
+    only_fill_empty: bool,
+    use_id3v23: bool,
+    db: Option<&Mutex<Connection>>,
+) -> ManualEditReport {
+    let is_batch = songs.len() > 1;
+    let total = songs.len();
+    let mut items = Vec::with_capacity(total);
+    let mut updated = 0usize;
+    let mut failed = 0usize;
+
+    for (idx, song) in songs.iter().enumerate() {
+        let mut per_song_patch = std::collections::BTreeMap::new();
+        for (k, v) in fields {
+            if is_batch && k == "title" {
+                continue;
+            }
+            if only_fill_empty && !crate::enrich::tag_field_ref(&song.tags, k).trim().is_empty() {
+                continue;
+            }
+            per_song_patch.insert(k.clone(), v.clone());
+        }
+        if auto_track_number {
+            let track_val = format!("{}/{total}", idx + 1);
+            if !only_fill_empty || song.tags.track.trim().is_empty() {
+                per_song_patch.insert("track".into(), track_val);
+            }
+        }
+        if per_song_patch.is_empty() && matches!(cover_action, audio::CoverEditAction::Keep) {
+            items.push(ManualEditItem {
+                id: song.id.clone(),
+                song: None,
+                receipt: WriteReceipt {
+                    status: "unchanged".into(),
+                    written: false,
+                    id3_version: song.version.clone(),
+                    ..Default::default()
+                },
+            });
+            continue;
+        }
+
+        let backup_saved = db.is_some_and(|d| backup_tags(&d.lock().unwrap(), song));
+        let path = Path::new(&song.path);
+        match audio::write_manual_patch_atomic(path, &per_song_patch, cover_action, use_id3v23) {
+            Ok(mut receipt) => {
+                receipt.backup_saved = backup_saved;
+                let fresh = scan_one_with_retry(path).ok().map(|mut s| {
+                    s.id = song.id.clone();
+                    s
+                });
+                updated += 1;
+                items.push(ManualEditItem {
+                    id: song.id.clone(),
+                    song: fresh,
+                    receipt,
+                });
+            }
+            Err(e) => {
+                failed += 1;
+                items.push(ManualEditItem {
+                    id: song.id.clone(),
+                    song: None,
+                    receipt: WriteReceipt {
+                        status: "error".into(),
+                        written: false,
+                        id3_version: song.version.clone(),
+                        backup_saved,
+                        error: e,
+                        ..Default::default()
+                    },
+                });
+            }
+        }
+    }
+
+    ManualEditReport {
+        updated,
+        failed,
+        items,
+    }
+}
+
+#[tauri::command]
+#[allow(clippy::too_many_arguments)]
+async fn manual_edit_songs(
+    app: AppHandle,
+    state: State<'_, Workspace>,
+    ids: Vec<String>,
+    fields: std::collections::BTreeMap<String, String>,
+    cover_mode: String,
+    cover_path: String,
+    auto_track_number: bool,
+    only_fill_empty: bool,
+    id3_v23: bool,
+) -> Result<ManualEditReport, String> {
+    if ids.is_empty() {
+        return Err("请至少选择一首歌曲".into());
+    }
+    // Strictly block manual modification while any recognition/matching batch is running.
+    let _session = {
+        let mut job = state.job.lock().unwrap();
+        if job.is_some() {
+            return Err("识别匹配进行中，请等待完成或停止后再修改 ID3 信息".into());
+        }
+        let (tx, _rx) = watch::channel(false);
+        *job = Some(tx);
+        Session(&state)
+    };
+
+    let targets: Vec<Song> = {
+        let map = state.songs.lock().unwrap();
+        let mut out = Vec::with_capacity(ids.len());
+        for id in &ids {
+            let s = map.get(id).ok_or("列表已变更，请重新导入")?.clone();
+            if !s.error.is_empty() {
+                return Err(format!("文件「{}」读取异常，无法修改", s.name));
+            }
+            out.push(s);
+        }
+        out
+    };
+
+    let cover_action = match cover_mode.as_str() {
+        "remove" => audio::CoverEditAction::Remove,
+        "replace" => {
+            let p = cover_path.trim();
+            if p.is_empty() {
+                return Err("请先选择要替换的封面图片".into());
+            }
+            let bytes = fs::read(p).map_err(|e| format!("读取封面图片失败 · {e}"))?;
+            if bytes.len() < 16 || bytes.len() > 10 * 1024 * 1024 {
+                return Err("封面图片大小超出限制（16B – 10MB）".into());
+            }
+            audio::CoverEditAction::Replace(bytes)
+        }
+        _ => audio::CoverEditAction::Keep,
+    };
+
+    let db_path = app
+        .path()
+        .app_cache_dir()
+        .ok()
+        .and_then(|dir| fs::create_dir_all(&dir).ok().map(|()| dir.join("results.sqlite")));
+
+    let report = tauri::async_runtime::spawn_blocking(move || {
+        let db = db_path.and_then(|p| cache(&p).ok().map(Mutex::new));
+        apply_manual_edit_batch(
+            &targets,
+            &fields,
+            &cover_action,
+            auto_track_number,
+            only_fill_empty,
+            id3_v23,
+            db.as_ref(),
+        )
+    })
+    .await
+    .map_err(|_| "手动写入任务异常".to_string())?;
+
+    {
+        let mut map = state.songs.lock().unwrap();
+        for item in &report.items {
+            if let Some(fresh) = &item.song {
+                map.insert(fresh.id.clone(), fresh.clone());
+            }
+        }
+    }
+    Ok(report)
 }
 
 #[tauri::command]
@@ -1276,7 +1511,7 @@ async fn export_report(
             .set_title("导出标签报告")
             .add_filter("标签报告", &[&format])
             .set_file_name(format!(
-                "ID3-{}.{}",
+                "ID3Genius-{}.{}",
                 std::time::SystemTime::now()
                     .duration_since(std::time::UNIX_EPOCH)
                     .unwrap_or_default()
@@ -1317,6 +1552,8 @@ pub fn run() {
             spotify_env_capabilities,
             default_output_dir,
             pick_output_dir,
+            pick_cover_image,
+            manual_edit_songs,
             startup_paths,
             import_music,
             forget,
@@ -1326,5 +1563,5 @@ pub fn run() {
             export_report
         ])
         .run(tauri::generate_context!())
-        .expect("无法启动 ID3 Agent");
+        .expect("无法启动 ID3Genius");
 }

@@ -596,7 +596,7 @@ async fn search_wiki_lang(client: &Client, lang: &str, query: &str) -> Vec<Publi
             ("srlimit", "3"),
             ("srsearch", query),
         ])
-        .header("User-Agent", "ID3Agent/0.5 (public-music-lookup)")
+        .header("User-Agent", "ID3Genius/0.5 (public-music-lookup)")
         .timeout(Duration::from_secs(4))
         .send()
         .await
@@ -717,7 +717,7 @@ async fn search_lrclib(client: &Client, query: &str, song_duration_ms: u64) -> V
     let resp = match client
         .get("https://lrclib.net/api/search")
         .query(&[("q", query)])
-        .header("User-Agent", "ID3Agent/0.5 (public-music-lookup)")
+        .header("User-Agent", "ID3Genius/0.5 (public-music-lookup)")
         .timeout(Duration::from_secs(4))
         .send()
         .await

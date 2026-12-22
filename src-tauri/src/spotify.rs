@@ -118,7 +118,7 @@ impl SpotApiPool {
     }
 }
 
-/// Map ID3-Agent configured country code to Spotify `Accept-Language` locale.
+/// Map ID3Genius configured country code to Spotify `Accept-Language` locale.
 pub fn country_to_spotify_language(country: &str) -> &'static str {
     match country.trim().to_ascii_uppercase().as_str() {
         "HK" => "zh-HK",

@@ -1,7 +1,7 @@
 {
-  "productName": "ID3 Agent",
+  "productName": "ID3Genius",
   "version": "0.5.0",
-  "identifier": "local.id3.agent",
+  "identifier": "local.id3genius.desktop",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://127.0.0.1:1420",
@@ -11,7 +11,7 @@
   "app": {
     "windows": [
       {
-        "title": "ID3 Agent  ·  音乐标签",
+        "title": "ID3Genius  ·  音乐标签",
         "width": 1280,
         "height": 820,
         "minWidth": 920,

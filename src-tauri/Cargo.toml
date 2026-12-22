@@ -1,8 +1,8 @@
 [package]
-name="id3-agent"
+name="id3genius"
 version="0.5.0"
 edition="2021"
-description="ID3 Agent desktop"
+description="ID3Genius desktop"
 [build-dependencies]
 tauri-build = "2"
 [dependencies]

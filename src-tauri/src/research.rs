@@ -534,7 +534,7 @@ async fn validate_public_https_url(url: &str) -> Option<reqwest::Url> {
 async fn html_page(_client: &Client, url: &str) -> Option<String> {
     static SAFE_PAGE_CLIENT: LazyLock<Client> = LazyLock::new(|| {
         Client::builder()
-            .user_agent("ID3Agent/0.5")
+            .user_agent("ID3Genius/0.5")
             .redirect(reqwest::redirect::Policy::none())
             .connect_timeout(Duration::from_secs(4))
             .timeout(Duration::from_secs(8))

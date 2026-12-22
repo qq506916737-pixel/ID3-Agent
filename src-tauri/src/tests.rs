@@ -2985,3 +2985,134 @@ fn custom_save_rename_subfolder_and_tag_protection_lock() {
 
     let _ = std::fs::remove_dir_all(&tmp_dir);
 }
+
+#[test]
+fn manual_single_and_batch_edit_clears_fields_and_blocks_title_in_batch() {
+    use std::collections::BTreeMap;
+    use std::time::{SystemTime, UNIX_EPOCH};
+
+    let probe_mp3 = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../third_party/shazamio-core-rust/tests/data/probe.mp3");
+    let nonce = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap()
+        .as_nanos();
+    let tmp_dir = std::env::temp_dir().join(format!("id3_manual_edit_test_{nonce}"));
+    std::fs::create_dir_all(&tmp_dir).unwrap();
+    let mp3_a = tmp_dir.join("track_a.mp3");
+    let mp3_b = tmp_dir.join("track_b.mp3");
+    std::fs::copy(&probe_mp3, &mp3_a).unwrap();
+    std::fs::copy(&probe_mp3, &mp3_b).unwrap();
+
+    // Seed two tracks with distinct titles, initial cover & comment
+    let png_a = minimal_png_bytes(b'X');
+    let png_b = minimal_png_bytes(b'Y');
+    audio::write_tags_atomic(
+        &mp3_a,
+        &audio::Tags {
+            title: "Song Alpha".into(),
+            artist: "Old Artist".into(),
+            album: "".into(),
+            comment: "to be cleared".into(),
+            ..Default::default()
+        },
+        Some(&png_a),
+        true,
+        3,
+    )
+    .unwrap();
+    audio::write_tags_atomic(
+        &mp3_b,
+        &audio::Tags {
+            title: "Song Beta".into(),
+            artist: "Another Artist".into(),
+            album: "Existing Album".into(),
+            ..Default::default()
+        },
+        None,
+        true,
+        3,
+    )
+    .unwrap();
+
+    let mut song_a = audio::scan_one(&mp3_a).unwrap();
+    let mut song_b = audio::scan_one(&mp3_b).unwrap();
+    song_a.id = "id-a".into();
+    song_b.id = "id-b".into();
+    let db = std::sync::Mutex::new(desktop::cache(std::path::Path::new(":memory:")).unwrap());
+
+    // 1. Single-track manual edit: edit title + bpm + clear comment + remove cover
+    let mut single_patch = BTreeMap::new();
+    single_patch.insert("title".into(), "Song Alpha (Manual)".into());
+    single_patch.insert("bpm".into(), "128".into());
+    single_patch.insert("comment".into(), String::new());
+    single_patch.insert("lyrics".into(), "[00:01.00]Manual lyric line".into());
+    let single_rep = desktop::apply_manual_edit_batch(
+        std::slice::from_ref(&song_a),
+        &single_patch,
+        &audio::CoverEditAction::Remove,
+        false,
+        false,
+        true,
+        Some(&db),
+    );
+    assert_eq!(single_rep.updated, 1);
+    assert_eq!(single_rep.failed, 0);
+    let updated_a = single_rep.items[0].song.clone().unwrap();
+    assert_eq!(updated_a.id, "id-a");
+    assert_eq!(updated_a.tags.title, "Song Alpha (Manual)");
+    assert_eq!(updated_a.tags.bpm, "128");
+    assert_eq!(updated_a.tags.comment, "");
+    assert_eq!(updated_a.tags.lyrics, "[00:01.00]Manual lyric line");
+    assert!(!updated_a.cover.present, "cover must be removed");
+    assert!(single_rep.items[0].receipt.backup_saved);
+
+    // 2. Batch edit across 2 tracks: even if `title` is injected, backend MUST keep each song's own title,
+    //    unify artist + genre + cover, and auto-number tracks 1/2 and 2/2.
+    let mut batch_patch = BTreeMap::new();
+    batch_patch.insert("title".into(), "FORBIDDEN_OVERWRITE".into());
+    batch_patch.insert("artist".into(), "Unified Artist".into());
+    batch_patch.insert("genre".into(), "Cantopop".into());
+    let batch_rep = desktop::apply_manual_edit_batch(
+        &[updated_a.clone(), song_b.clone()],
+        &batch_patch,
+        &audio::CoverEditAction::Replace(png_b.clone()),
+        true,
+        false,
+        true,
+        Some(&db),
+    );
+    assert_eq!(batch_rep.updated, 2);
+    assert_eq!(batch_rep.failed, 0);
+    let after_a = batch_rep.items[0].song.as_ref().unwrap();
+    let after_b = batch_rep.items[1].song.as_ref().unwrap();
+    assert_eq!(after_a.tags.title, "Song Alpha (Manual)");
+    assert_eq!(after_b.tags.title, "Song Beta");
+    assert_eq!(after_a.tags.artist, "Unified Artist");
+    assert_eq!(after_b.tags.artist, "Unified Artist");
+    assert_eq!(after_a.tags.genre, "Cantopop");
+    assert_eq!(after_b.tags.genre, "Cantopop");
+    assert_eq!(after_a.tags.track, "1/2");
+    assert_eq!(after_b.tags.track, "2/2");
+    assert_eq!(audio::read_front_cover_bytes(&mp3_a), Some(png_b.clone()));
+    assert_eq!(audio::read_front_cover_bytes(&mp3_b), Some(png_b));
+
+    // 3. Batch column edit with `only_fill_empty = true`: fills empty album on A without overwriting B's existing album
+    let mut fill_patch = BTreeMap::new();
+    fill_patch.insert("album".into(), "Filled Album".into());
+    let fill_rep = desktop::apply_manual_edit_batch(
+        &[after_a.clone(), after_b.clone()],
+        &fill_patch,
+        &audio::CoverEditAction::Keep,
+        false,
+        true,
+        true,
+        None,
+    );
+    assert_eq!(fill_rep.updated, 1);
+    assert_eq!(fill_rep.items[0].song.as_ref().unwrap().tags.album, "Filled Album");
+    assert_eq!(fill_rep.items[1].receipt.status, "unchanged");
+    assert_eq!(audio::scan_one(&mp3_b).unwrap().tags.album, "Existing Album");
+
+    let _ = std::fs::remove_dir_all(&tmp_dir);
+}

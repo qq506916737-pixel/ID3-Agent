@@ -84,7 +84,7 @@ pub struct Settings {
     pub rename_pattern: String,
     /// Save tagged output as a new copy under `save_output_dir` instead of modifying the original file.
     pub save_as_new: bool,
-    /// Destination directory when `save_as_new` is enabled (empty falls back to `<Downloads>/ID3Agent`).
+    /// Destination directory when `save_as_new` is enabled (empty falls back to `<Downloads>/ID3Genius`).
     pub save_output_dir: String,
     /// Organize newly saved copies into subfolders grouped by `subfolder_by`.
     pub save_to_subfolder: bool,
@@ -652,13 +652,14 @@ pub(crate) fn seq(n: &V, total: &V) -> String {
 }
 
 pub fn client() -> Result<Client, String> {
-    let contact = std::env::var("ID3_AGENT_CONTACT")
+    let contact = std::env::var("ID3GENIUS_CONTACT")
+        .or_else(|_| std::env::var("ID3_AGENT_CONTACT"))
         .ok()
         .filter(|s| !s.trim().is_empty())
-        .unwrap_or_else(|| "https://github.com/id3-agent/desktop".into());
+        .unwrap_or_else(|| "https://github.com/qq506916737-pixel/ID3-Agent".into());
     Client::builder()
         .user_agent(format!(
-            "ID3-Agent/{} ({contact})",
+            "ID3Genius/{} ({contact})",
             env!("CARGO_PKG_VERSION")
         ))
         .redirect(reqwest::redirect::Policy::none())

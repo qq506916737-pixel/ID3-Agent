@@ -1,12 +1,13 @@
-import {useMemo, useState} from 'react'
-import {ChevronDown, Files, Disc3, TriangleAlert, ScanSearch, ListMusic, CircleCheck, Info, X, Scale, Sparkles, Image as ImageIcon, FileText, Database, RotateCcw, AudioLines, Shuffle, Settings2, FolderOutput, Tag} from 'lucide-react'
+import {useEffect, useMemo, useState} from 'react'
+import {ChevronDown, Files, Disc3, TriangleAlert, ScanSearch, ListMusic, CircleCheck, Info, X, Scale, Sparkles, Image as ImageIcon, FileText, Database, RotateCcw, AudioLines, Shuffle, Settings2, FolderOutput, Tag, Pencil, Save, Undo2, Trash2, Lock, Layers} from 'lucide-react'
 import {
   duration, formatBytes, coreFields, releaseFields, creditFields, idFields, frameCodeMap,
   DEFAULT_LLM_BASE, DEFAULT_LLM_MODEL, DEFAULT_LLM_KEY,
   GROQ_DEFAULT_BASE, GROQ_DEFAULT_MODEL,
   ACOUSTID_KEY_POOL, pickRandomAcoustidKey,
-  RENAME_PATTERNS, SUBFOLDER_MODES, LOCKABLE_FIELDS, previewRename,
-  type Song, type ResultData, type Settings, type Tags, type FieldDecision, type SubfolderMode
+  RENAME_PATTERNS, SUBFOLDER_MODES, LOCKABLE_FIELDS, BATCH_EDIT_FIELDS, previewRename,
+  type Song, type ResultData, type Settings, type Tags, type FieldDecision, type SubfolderMode,
+  type SingleDraft, type CoverPick
 } from './types'
 
 const fpLabel:Record<string,string>={missing_key:'仅本地 · 缺少应用密钥',disabled:'仅本地',error:'失败',no_match:'无命中',no_supported_recording:'无可用录音关联',candidates:'有录音候选'}
@@ -41,9 +42,51 @@ function formatDecisionValue(field:string, value:string, emptyFallback:string){
  return value
 }
 
-export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:Song;result?:ResultData;autoWrite:boolean;lookup:()=>void;restore?:()=>void;locked:boolean}){
+export function Inspector({
+  song, result, autoWrite, lookup, restore, locked,
+  draft, onDraftChange, onSaveManual, pickCover
+}:{
+  song:Song;
+  result?:ResultData;
+  autoWrite:boolean;
+  lookup:()=>void;
+  restore?:()=>void;
+  locked:boolean;
+  draft?:SingleDraft|null;
+  onDraftChange?:(d:SingleDraft|null)=>void;
+  onSaveManual?:()=>void;
+  pickCover?:()=>Promise<CoverPick|null>;
+}){
  const [tab,setTab]=useState<'all'|'weights'|'source'>('all')
  const [showEmpty,setShowEmpty]=useState(false)
+ const [editingKey,setEditingKey]=useState<keyof Tags|null>(null)
+ const [editingLyrics,setEditingLyrics]=useState(false)
+
+ // Strictly exit edit mode whenever matching/batch lock turns on or song switches
+ useEffect(()=>{
+   if(locked){
+     setEditingKey(null)
+     setEditingLyrics(false)
+   }
+ },[locked])
+
+ const activeDraft=draft&&draft.songId===song.id?draft:null
+ const dirtyKeys=Object.keys(activeDraft?.patch||{}) as (keyof Tags)[]
+ const dirtyCount=dirtyKeys.length+(activeDraft&&activeDraft.coverMode!=='keep'?1:0)
+ const canEdit=!locked&&!song.error&&!!onDraftChange
+
+ useEffect(()=>{
+   if(!canEdit||dirtyCount===0||!onSaveManual)return
+   const onKey=(e:KeyboardEvent)=>{
+     if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){
+       e.preventDefault()
+       onSaveManual()
+     }
+   }
+   window.addEventListener('keydown',onKey)
+   return ()=>window.removeEventListener('keydown',onKey)
+ },[canEdit,dirtyCount,onSaveManual])
+
  const t=song.tags
  const trace=result?.research
  const sem=result?.semantic
@@ -52,8 +95,70 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
  const adj=result?.adjudication
  const pivot=result?.pivot
  const wr=result?.write_receipt
- const coverSrc=song.cover?.data_url||result?.cover_data_url
- const lyricsText=t.lyrics||result?.tags.lyrics||''
+
+ const baseValue=(k:keyof Tags)=>{
+   const diskVal=t[k]
+   const resolvedVal=!wr?.written?result?.tags[k]:''
+   return diskVal||resolvedVal||''
+ }
+ const effectiveValue=(k:keyof Tags)=>{
+   if(activeDraft&&k in activeDraft.patch)return activeDraft.patch[k]??''
+   return baseValue(k)
+ }
+ const emitDraft=(nextPatch:Partial<Record<keyof Tags,string>>, nextCoverMode:'keep'|'replace'|'remove', nextPreview?:string, nextPath?:string, nextMeta?:string)=>{
+   if(!onDraftChange)return
+   if(Object.keys(nextPatch).length===0&&nextCoverMode==='keep'){
+     onDraftChange(null)
+   }else{
+     onDraftChange({
+       songId:song.id,
+       patch:nextPatch,
+       coverMode:nextCoverMode,
+       coverPreview:nextPreview,
+       coverPath:nextPath,
+       coverMeta:nextMeta,
+     })
+   }
+ }
+ const setFieldDraft=(k:keyof Tags, value:string)=>{
+   if(!canEdit)return
+   const nextPatch:Partial<Record<keyof Tags,string>>={...(activeDraft?.patch||{})}
+   const base=baseValue(k)
+   if(value===base){
+     delete nextPatch[k]
+   }else{
+     nextPatch[k]=value
+   }
+   emitDraft(
+     nextPatch,
+     activeDraft?.coverMode||'keep',
+     activeDraft?.coverPreview,
+     activeDraft?.coverPath,
+     activeDraft?.coverMeta,
+   )
+ }
+ const revertField=(k:keyof Tags)=>{
+   if(!activeDraft)return
+   const nextPatch:Partial<Record<keyof Tags,string>>={...activeDraft.patch}
+   delete nextPatch[k]
+   emitDraft(nextPatch,activeDraft.coverMode,activeDraft.coverPreview,activeDraft.coverPath,activeDraft.coverMeta)
+ }
+ const setCoverDraft=(mode:'keep'|'replace'|'remove', preview?:string, path?:string, meta?:string)=>{
+   if(!canEdit)return
+   emitDraft({...(activeDraft?.patch||{})},mode,preview,path,meta)
+ }
+
+ const baseCoverSrc=song.cover?.data_url||result?.cover_data_url
+ const coverSrc=activeDraft?.coverMode==='remove'
+   ? undefined
+   : activeDraft?.coverMode==='replace'
+     ? activeDraft.coverPreview
+     : baseCoverSrc
+ const lyricsText=effectiveValue('lyrics')
+ const lyricsDirty=!!(activeDraft&&'lyrics' in activeDraft.patch)
+ const summaryTitle=effectiveValue('title')||song.name
+ const summaryArtist=effectiveValue('artist')||'未知艺人'
+ const summaryAlbum=effectiveValue('album')
 
  const decisionByField=useMemo(()=>{
    const m:Record<string,FieldDecision>={}
@@ -67,6 +172,12 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
  )
 
  const renderStatusNotice=()=>{
+   if(locked){
+     return <div className="notice running"><Lock/>识别匹配进行中，标签与封面编辑已锁定</div>
+   }
+   if(dirtyCount>0){
+     return <div className="notice partial"><Pencil/>已手动修改 {dirtyCount} 项（列表已实时预览），点击下方「保存写入文件」或按 Ctrl+S 落盘。</div>
+   }
    if(song.error){
      return <div className="notice warn"><TriangleAlert/>{song.error}</div>
    }
@@ -80,10 +191,10 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
      if(wr.output_path){
        return <div className="notice matched"><CircleCheck/>已另存为新文件（原文件未改动）· ID3v{wr.id3_version} · 共 {wr.frames_written} 帧 · 输出至 {wr.output_path}</div>
      }
-     return <div className="notice matched"><CircleCheck/>系统已按最高权重自动写入音频文件 · ID3v{wr.id3_version} · 共 {wr.frames_written} 帧（更新 {wr.fields_updated} 项{extras?` · ${extras}`:''}）</div>
+     return <div className="notice matched"><CircleCheck/>已写入音频文件 · ID3v{wr.id3_version} · 共 {wr.frames_written} 帧（更新 {wr.fields_updated} 项{extras?` · ${extras}`:''}）</div>
    }
    if(wr?.status==='error'){
-     return <div className="notice failed"><TriangleAlert/>自动写入失败 · {wr.error}</div>
+     return <div className="notice failed"><TriangleAlert/>写入失败 · {wr.error}</div>
    }
    if(result){
      return <div className={'notice '+result.status}>{result.status==='matched'?<CircleCheck/>:<Info/>}{result.reason}</div>
@@ -104,8 +215,8 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
   <div className="summary">
    <Art seed={song.name.charCodeAt(0)} src={coverSrc}/>
    <div>
-    <h2 title={t.title||result?.tags.title||song.name}>{t.title||result?.tags.title||song.name}</h2>
-    <p>{t.artist||result?.tags.artist||'未知艺人'}{(t.album||result?.tags.album)?' · '+(t.album||result?.tags.album):''}</p>
+    <h2 title={summaryTitle}>{summaryTitle}</h2>
+    <p>{summaryArtist}{summaryAlbum?' · '+summaryAlbum:''}</p>
     <small>
       MP3 · {duration(song.duration)}
       {song.bitrate?` · ${song.bitrate} kbps`:''}
@@ -128,59 +239,112 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
    {renderStatusNotice()}
 
    {/* Embedded Cover Art Card (APIC) */}
-   <div className="id3-card">
+   <div className={'id3-card'+(activeDraft&&activeDraft.coverMode!=='keep'?' card-dirty':'')}>
     <div className="id3-card-head">
       <span><ImageIcon/>内嵌封面 (APIC)</span>
-      {decisionByField.cover&&decisionByField.cover.weight>0&&(
-        <em className={'tier-badge '+decisionByField.cover.tier}>{decisionByField.cover.tier} · 权重 {decisionByField.cover.weight} · {decisionByField.cover.source}</em>
-      )}
+      <div className="card-actions">
+        {canEdit&&pickCover&&(
+          <button type="button" className="mini-btn" onClick={async()=>{
+            const picked=await pickCover()
+            if(picked)setCoverDraft('replace',picked.data_url,picked.path,`${picked.mime} · ${formatBytes(picked.bytes)}`)
+          }}>更换封面</button>
+        )}
+        {canEdit&&(coverSrc||song.cover?.present)&&(
+          <button type="button" className="mini-btn danger" onClick={()=>setCoverDraft('remove')}>移除</button>
+        )}
+        {canEdit&&activeDraft&&activeDraft.coverMode!=='keep'&&(
+          <button type="button" className="mini-btn" onClick={()=>setCoverDraft('keep')}>撤销</button>
+        )}
+      </div>
     </div>
+    {decisionByField.cover&&decisionByField.cover.weight>0&&(!activeDraft||activeDraft.coverMode==='keep')&&(
+      <div className="cover-tier"><em className={'tier-badge '+decisionByField.cover.tier}>{decisionByField.cover.tier} · 权重 {decisionByField.cover.weight} · {decisionByField.cover.source}</em></div>
+    )}
     {coverSrc?<div className="cover-box">
       <img src={coverSrc} alt="内嵌专辑封面"/>
       <div className="cover-meta">
-        <b>{song.cover?.present?`${song.cover.width?song.cover.width+'×'+song.cover.height+' · ':''}${song.cover.mime}`:(pivot?.cover_source||'候选封面')}</b>
-        <span>大小 · {formatBytes(song.cover?.bytes||pivot?.cover_bytes||0)}</span>
-        <span>类型 · {song.cover?.pic_type||'CoverFront'}</span>
-        <span>状态 · {song.cover?.present?'已内嵌于 MP3 文件':'预览（待写入）'}</span>
+        <b>{activeDraft?.coverMode==='replace'?(activeDraft.coverMeta||'已选新封面（待保存）'):(song.cover?.present?`${song.cover.width?song.cover.width+'×'+song.cover.height+' · ':''}${song.cover.mime}`:(pivot?.cover_source||'候选封面'))}</b>
+        {activeDraft?.coverMode==='replace'
+          ? <span>状态 · 手动替换封面（点击底部「保存写入文件」落盘）</span>
+          : <>
+              <span>大小 · {formatBytes(song.cover?.bytes||pivot?.cover_bytes||0)}</span>
+              <span>类型 · {song.cover?.pic_type||'CoverFront'}</span>
+              <span>状态 · {song.cover?.present?'已内嵌于 MP3 文件':'预览（待写入）'}</span>
+            </>}
       </div>
-    </div>:<p className="muted-line">当前音频文件未内嵌 APIC 封面图片</p>}
+    </div>:<p className="muted-line">{activeDraft?.coverMode==='remove'?'封面已标记移除（保存后将从音频文件删除 APIC 帧）':'当前音频文件未内嵌 APIC 封面图片'}</p>}
    </div>
 
    <div className="section-toolbar">
-     <span>文件结构化 ID3 字段</span>
+     <span>文件结构化 ID3 字段{canEdit?' · 点击任意项修改':''}</span>
      <button type="button" className="mini-btn" onClick={()=>setShowEmpty(!showEmpty)}>
        {showEmpty?'隐藏空白字段':'显示全部 34 项（含空槽位）'}
      </button>
    </div>
 
-   {/* All 4 Structured ID3 Tag Groups */}
+   {/* All 4 Structured ID3 Tag Groups (Click-to-Edit) */}
    {sections.map(sec=>{
      const entries=Object.entries(sec.map) as [keyof Tags,string][]
      const visibleEntries=entries.filter(([k])=>{
-       const val=t[k]||(!wr?.written&&result?.tags[k])||''
-       return showEmpty||sec.alwaysShow&&['title','artist','album','album_artist','track','disc','date','genre','isrc'].includes(k)||!!val
+       const val=effectiveValue(k)
+       const isDirty=!!(activeDraft&&k in activeDraft.patch)
+       return showEmpty||isDirty||(sec.alwaysShow&&['title','artist','album','album_artist','track','disc','date','genre','isrc'].includes(k))||!!val
      })
      if(!visibleEntries.length)return null
      return <div className="id3-group" key={sec.title}>
        <div className="group-head">{sec.title}</div>
        {visibleEntries.map(([k,label])=>{
-         const diskVal=t[k]
-         const resolvedVal=!wr?.written?result?.tags[k]:''
-         const displayVal=diskVal||resolvedVal||''
+         const baseVal=baseValue(k)
+         const displayVal=effectiveValue(k)
+         const isDirty=!!(activeDraft&&k in activeDraft.patch)
+         const isEditing=canEdit&&editingKey===k
          const dec=decisionByField[k]
-         const prevVal=result?.before_tags?.[k]
-         const changed=dec&&(dec.action==='added'||dec.action==='updated')
-         return <div key={k} className={'id3-row '+(changed?'changed':'')}>
+         const prevVal=isDirty?baseVal:result?.before_tags?.[k]
+         const changed=isDirty||(dec&&(dec.action==='added'||dec.action==='updated'))
+         return <div key={k} className={'id3-row'+(changed?' changed':'')+(isDirty?' manual-dirty':'')}>
            <div className="id3-key">
              <code>{frameCodeMap[k]}</code>
              <span>{label}</span>
            </div>
            <div className="id3-val">
-             <strong className={!displayVal?'empty':k==='track'&&song.issue==='曲号异常'?'bad':''}>
-               {displayVal||'—'}
-             </strong>
-             {changed&&prevVal&&prevVal!==displayVal&&<small className="prev-val">原值：{prevVal}</small>}
-             {dec&&dec.weight>0&&<small className="prov-line">
+             {isEditing?(
+               <div className="inline-edit-wrap">
+                 <input
+                   className="inline-edit"
+                   autoFocus
+                   value={displayVal}
+                   placeholder={`输入${label}（留空表示清除）`}
+                   onChange={e=>setFieldDraft(k,e.target.value)}
+                   onBlur={()=>setEditingKey(null)}
+                   onKeyDown={e=>{
+                     if(e.key==='Enter'){e.preventDefault();setEditingKey(null)}
+                     if(e.key==='Escape'){e.preventDefault();revertField(k);setEditingKey(null)}
+                   }}
+                 />
+               </div>
+             ):(
+               <div
+                 className={'id3-val-hit'+(canEdit?' editable':'')}
+                 role={canEdit?'button':undefined}
+                 tabIndex={canEdit?0:undefined}
+                 title={canEdit?`点击修改「${label}」`:'匹配中不可修改'}
+                 onClick={()=>{if(canEdit)setEditingKey(k)}}
+                 onKeyDown={e=>{if(canEdit&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setEditingKey(k)}}}
+               >
+                 <strong className={!displayVal?'empty':k==='track'&&song.issue==='曲号异常'?'bad':''}>
+                   {displayVal||(isDirty?'（已清空）':'—')}
+                 </strong>
+                 {canEdit&&<Pencil className="edit-pen"/>}
+               </div>
+             )}
+             {isDirty&&(
+               <small className="prev-val dirty-bar">
+                 <span>原值：{prevVal||'空'}</span>
+                 <button type="button" className="link-undo" onClick={()=>revertField(k)} title="撤销此字段修改"><Undo2/>撤销</button>
+               </small>
+             )}
+             {!isDirty&&changed&&prevVal&&prevVal!==displayVal&&<small className="prev-val">原值：{prevVal}</small>}
+             {!isDirty&&dec&&dec.weight>0&&<small className="prov-line">
                <em className={'tier-badge '+dec.tier}>{dec.tier} · {dec.weight}</em>
                <span>{dec.source} · {actionLabel[dec.action]||dec.action}</span>
              </small>}
@@ -191,14 +355,34 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
    })}
 
    {/* Embedded Lyrics Card (USLT) */}
-   <div className="id3-card">
+   <div className={'id3-card'+(lyricsDirty?' card-dirty':'')}>
     <div className="id3-card-head">
       <span><FileText/>内嵌歌词 (USLT) {lyricsText?`· ${lyricsText.split('\n').length} 行`:''}</span>
-      {decisionByField.lyrics&&decisionByField.lyrics.weight>0&&(
-        <em className={'tier-badge '+decisionByField.lyrics.tier}>{decisionByField.lyrics.tier} · 权重 {decisionByField.lyrics.weight} · {decisionByField.lyrics.source}</em>
-      )}
+      <div className="card-actions">
+        {canEdit&&(
+          <button type="button" className="mini-btn" onClick={()=>setEditingLyrics(!editingLyrics)}>
+            {editingLyrics?'完成编辑':'编辑歌词'}
+          </button>
+        )}
+        {canEdit&&lyricsDirty&&(
+          <button type="button" className="mini-btn" onClick={()=>{revertField('lyrics');setEditingLyrics(false)}}>撤销</button>
+        )}
+      </div>
     </div>
-    {lyricsText?<pre className="lyrics-box">{lyricsText}</pre>:<p className="muted-line">当前音频文件未包含 USLT 内嵌歌词帧</p>}
+    {!lyricsDirty&&decisionByField.lyrics&&decisionByField.lyrics.weight>0&&(
+      <div className="cover-tier"><em className={'tier-badge '+decisionByField.lyrics.tier}>{decisionByField.lyrics.tier} · 权重 {decisionByField.lyrics.weight} · {decisionByField.lyrics.source}</em></div>
+    )}
+    {editingLyrics&&canEdit?(
+      <textarea
+        className="lyrics-edit"
+        rows={8}
+        placeholder="粘贴或编辑 LRC 同步歌词 / 纯文本歌词（留空保存将清除 USLT 歌词帧）"
+        value={lyricsText}
+        onChange={e=>setFieldDraft('lyrics',e.target.value)}
+      />
+    ):(
+      lyricsText?<pre className="lyrics-box">{lyricsText}</pre>:<p className="muted-line">{lyricsDirty?'歌词已标记清空（保存后删除 USLT 帧）':'当前音频文件未包含 USLT 内嵌歌词帧'}</p>
+    )}
    </div>
 
    {/* Complete Raw Binary ID3 Frames Inspector */}
@@ -343,16 +527,203 @@ export function Inspector({song,result,autoWrite,lookup,restore,locked}:{song:So
   </>}
   </div>
   <footer>
-    {wr?.written&&wr?.backup_saved&&restore&&(
-      <button type="button" disabled={locked} onClick={restore} title="恢复自动写入前的原 ID3 标签与原封面">
-        <RotateCcw/>回滚备份
-      </button>
+    {dirtyCount>0&&onDraftChange&&onSaveManual?(
+      <>
+        <button type="button" disabled={locked} onClick={()=>{setEditingKey(null);setEditingLyrics(false);onDraftChange(null)}}>
+          <Undo2/>放弃修改
+        </button>
+        <button type="button" className="primary grow" disabled={locked} onClick={()=>{setEditingKey(null);setEditingLyrics(false);onSaveManual()}}>
+          <Save/>保存写入文件 ({dirtyCount})
+        </button>
+      </>
+    ):(
+      <>
+        {wr?.written&&wr?.backup_saved&&restore&&(
+          <button type="button" disabled={locked} onClick={restore} title="恢复自动/手动写入前的原 ID3 标签与原封面">
+            <RotateCcw/>回滚备份
+          </button>
+        )}
+        <button className="wide" disabled={locked||!!song.error} onClick={lookup}>
+          <ScanSearch/>{lookupButtonLabel()}
+        </button>
+      </>
     )}
-    <button className="wide" disabled={locked||!!song.error} onClick={lookup}>
-      <ScanSearch/>{lookupButtonLabel()}
-    </button>
   </footer>
  </aside>
+}
+
+export function BatchEditModal({
+  songs, locked, close, pickCover, onSubmit
+}:{
+  songs:Song[];
+  locked:boolean;
+  close:()=>void;
+  pickCover?:()=>Promise<CoverPick|null>;
+  onSubmit:(opts:{
+    fields:Record<string,string>;
+    coverMode:'keep'|'replace'|'remove';
+    coverPath:string;
+    coverPreview?:string;
+    autoTrackNumber:boolean;
+    onlyFillEmpty:boolean;
+  })=>Promise<void>;
+}){
+  // Compute initial uniform vs mixed values across selected songs (excluding song title)
+  const initialSummary=useMemo(()=>{
+    const out:Record<string,{mixed:boolean; value:string}>={}
+    for(const f of BATCH_EDIT_FIELDS){
+      const vals=songs.map(s=>(s.tags[f.key]||'').trim())
+      const first=vals[0]||''
+      const allSame=vals.every(v=>v===first)
+      out[f.key]={mixed:!allSame, value:allSame?first:''}
+    }
+    return out
+  },[songs])
+
+  const [edits,setEdits]=useState<Record<string,string>>({})
+  const [cleared,setCleared]=useState<Set<string>>(new Set())
+  const [autoTrack,setAutoTrack]=useState(false)
+  const [onlyEmpty,setOnlyEmpty]=useState(false)
+  const [coverMode,setCoverMode]=useState<'keep'|'replace'|'remove'>('keep')
+  const [coverPick,setCoverPick]=useState<CoverPick|null>(null)
+  const [submitting,setSubmitting]=useState(false)
+
+  const changedFieldCount=Object.keys(edits).length+cleared.size+(autoTrack?1:0)+(coverMode!=='keep'?1:0)
+
+  async function handleSubmit(e:React.FormEvent){
+    e.preventDefault()
+    if(locked||submitting||changedFieldCount===0)return
+    const fields:Record<string,string>={}
+    for(const [k,v] of Object.entries(edits))fields[k]=v
+    for(const k of cleared)fields[k]=''
+    setSubmitting(true)
+    try{
+      await onSubmit({
+        fields,
+        coverMode,
+        coverPath:coverPick?.path||'',
+        coverPreview:coverPick?.data_url,
+        autoTrackNumber:autoTrack,
+        onlyFillEmpty:onlyEmpty,
+      })
+      close()
+    }finally{
+      setSubmitting(false)
+    }
+  }
+
+  return <div className="shade" onMouseDown={e=>{if(e.target===e.currentTarget&&!submitting)close()}}>
+    <form className="modal modal-batch" role="dialog" aria-modal aria-label="批量编辑 ID3" onSubmit={handleSubmit}>
+      <div className="modal-head">
+        <div className="modal-head-brand">
+          <Layers/>
+          <h2>批量编辑 ID3（已选 {songs.length} 首）</h2>
+        </div>
+        <button aria-label="关闭" type="button" className="icon" disabled={submitting} onClick={close}><X/></button>
+      </div>
+
+      <div className="batch-body">
+        <div className="notice"><Info/>仅写入你改动或主动置空的字段，未动字段保持各曲原值；为防误覆盖，批量编辑已自动排除「歌曲名 (TIT2)」。</div>
+
+        <div className="batch-grid">
+          {BATCH_EDIT_FIELDS.map(f=>{
+            const init=initialSummary[f.key]
+            const isCleared=cleared.has(f.key)
+            const isEdited=f.key in edits
+            const displayVal=isCleared?'':(isEdited?edits[f.key]:init.value)
+            const ph=isCleared?'<保存后将清空此字段>':(init.mixed?'<多项不同值 · 留空保持各自原值>':f.placeholder)
+            return <div key={f.key} className={'batch-item'+(isCleared?' is-clear':isEdited?' is-dirty':'')}>
+              <div className="batch-label">
+                <span><code>{frameCodeMap[f.key]}</code> {f.label}</span>
+                <button
+                  type="button"
+                  className={'mini-btn'+(isCleared?' danger':'')}
+                  disabled={locked||submitting}
+                  onClick={()=>{
+                    const next=new Set(cleared)
+                    if(next.has(f.key)){
+                      next.delete(f.key)
+                    }else{
+                      next.add(f.key)
+                      setEdits(prev=>{const c={...prev};delete c[f.key];return c})
+                    }
+                    setCleared(next)
+                  }}
+                >
+                  {isCleared?'取消清空':'置空'}
+                </button>
+              </div>
+              <input
+                type="text"
+                disabled={locked||submitting||isCleared}
+                placeholder={ph}
+                value={displayVal}
+                onChange={e=>{
+                  const v=e.target.value
+                  setEdits(prev=>{
+                    const next={...prev}
+                    if(!init.mixed&&v===init.value){
+                      delete next[f.key]
+                    }else if(init.mixed&&v===''){
+                      delete next[f.key]
+                    }else{
+                      next[f.key]=v
+                    }
+                    return next
+                  })
+                }}
+              />
+            </div>
+          })}
+        </div>
+
+        <div className="batch-extras">
+          <label className="pref-switch-line">
+            <span className={'switch '+(autoTrack?'on':'')}>
+              <input type="checkbox" disabled={locked||submitting} checked={autoTrack} onChange={e=>setAutoTrack(e.target.checked)}/>
+              <i/>
+            </span>
+            <span>按当前列表顺序自动重编曲号（TRCK：1/{songs.length} … {songs.length}/{songs.length}）</span>
+          </label>
+          <label className="pref-switch-line">
+            <span className={'switch '+(onlyEmpty?'on':'')}>
+              <input type="checkbox" disabled={locked||submitting} checked={onlyEmpty} onChange={e=>setOnlyEmpty(e.target.checked)}/>
+              <i/>
+            </span>
+            <span>仅填充对应字段为空的歌曲（不覆盖已有内容）</span>
+          </label>
+        </div>
+
+        <div className="batch-cover">
+          <span><b>统一专辑封面 (APIC)</b> · {coverMode==='keep'?'保持各曲原封面不变':coverMode==='remove'?'保存后将移除所有选中歌曲的封面':`已选新封面（${coverPick?.mime||''}）`}</span>
+          <div className="card-actions">
+            {pickCover&&(
+              <button type="button" className="mini-btn" disabled={locked||submitting} onClick={async()=>{
+                const picked=await pickCover()
+                if(picked){setCoverPick(picked);setCoverMode('replace')}
+              }}>选择新封面</button>
+            )}
+            <button type="button" className={'mini-btn'+(coverMode==='remove'?' danger':'')} disabled={locked||submitting} onClick={()=>{
+              setCoverMode(coverMode==='remove'?'keep':'remove')
+            }}>{coverMode==='remove'?'取消移除':'统一移除封面'}</button>
+            {coverMode!=='keep'&&(
+              <button type="button" className="mini-btn" disabled={locked||submitting} onClick={()=>{setCoverMode('keep');setCoverPick(null)}}>保持不变</button>
+            )}
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <span className="pref-foot-hint">{changedFieldCount?`将修改 ${changedFieldCount} 项并原子写入 ${songs.length} 首（写前自动备份）`:'请至少修改或置空 1 个字段'}</span>
+        <div className="pref-foot-actions">
+          <button type="button" disabled={submitting} onClick={close}>取消</button>
+          <button className="primary" disabled={locked||submitting||changedFieldCount===0}>
+            <Save/>{submitting?'写入中…':`批量写入 ${songs.length} 首`}
+          </button>
+        </div>
+      </footer>
+    </form>
+  </div>
 }
 
 type LlmPreset = 'antdigital'|'off'|'groq'|'openai'|'deepseek'|'ollama'|'custom'
@@ -596,7 +967,7 @@ export function Preferences({
            <input
              type="text"
              disabled={!draft.save_as_new}
-             placeholder={defaultOutputDir||'D:/Downloads/ID3Agent（留空使用默认下载目录）'}
+             placeholder={defaultOutputDir||'D:/Downloads/ID3Genius（留空使用默认下载目录）'}
              value={draft.save_output_dir}
              onChange={e=>setDraft(d=>({...d,save_output_dir:e.target.value}))}
            />

@@ -1,6 +1,6 @@
-# ID3 Agent · Windows 桌面版
+# ID3Genius · Windows 桌面版
 
-**启动 [ID3-Agent-0.5.0-x64.exe](release/ID3-Agent-0.5.0-x64.exe)**。本机已安装 WebView2。程序为单文件便携 EXE，内置前端、纯 Rust L0–L6 分层识别引擎、Chromaprint 与完整纯 Rust ShazamIO 客户端，无需 Python、FFmpeg、本地 Web 服务或额外模型目录。
+**启动 [ID3Genius-0.5.0-x64.exe](release/ID3Genius-0.5.0-x64.exe)**。本机已安装 WebView2。程序为单文件便携 EXE，内置前端、纯 Rust 多路分层识别引擎、Chromaprint、纯 Rust ShazamIO、SpotAPI-Rust 与 7 源免 Key 公开搜索，无需 Python、FFmpeg、本地 Web 服务或额外模型目录。
 
 ## 0.5 分层多路识别、最高权重自动直写与全量 ID3 展示
 
@@ -15,7 +15,7 @@
 5. **L4 高清封面与时间戳歌词补全**：并发从 Cover Art Archive / iTunes 600px / Deezer 拉取封面（校验 JPEG/PNG 魔数），并从 **LRCLIB**（±2.5 秒时长核验，优先带时间戳的同步 `.lrc` 歌词）及 Shazam 补全内嵌歌词。
 6. **L5 字段级最高权重自动拍板 & L6 安全原子直写**：
    - 所有字段按 **E1（92–99，ID 互证）> E2（80–91，声纹+目录核验）> E3（66–79，权威目录/专项库）> E4（48–84，有效本地原标签）** 自动取最高权重值，零人工确认，且不会清空用户原有的合法备注或已有同步歌词；
-   - 写前自动将原标签备份至 `%LOCALAPPDATA%\local.id3.agent\results.sqlite` 的 `tag_backups` 表 → 同盘临时副本写入标签与封面/歌词（默认 **ID3v2.3 UTF-16** 兼容 Windows/iTunes/车机，可在设置切换 ID3v2.4 UTF-8，并自动清理易导致乱码截断的旧版 30 字节 ID3v1）→ 校验 MPEG 音频流时长与采样率不变 → 原子替换原文件并实时回读展示。
+   - 写前自动将原标签备份至 `%LOCALAPPDATA%\local.id3genius.desktop\results.sqlite` 的 `tag_backups` 表 → 同盘临时副本写入标签与封面/歌词（默认 **ID3v2.3 UTF-16** 兼容 Windows/iTunes/车机，可在设置切换 ID3v2.4 UTF-8，并自动清理易导致乱码截断的旧版 30 字节 ID3v1）→ 校验 MPEG 音频流时长与采样率不变 → 原子替换原文件并实时回读展示。
 
 ## 软件界面全量 ID3 检视
 
@@ -39,7 +39,7 @@
 
 ## 开发与构建
 
-前提为 Windows x64、WebView2、Visual Studio 2022 C++ x64 工具链、Rust stable MSVC、Node.js 及 npm。运行 `./build.ps1` 自动执行前端类型检查与打包、Rust 全量发布测试并生成 `release/ID3-Agent-0.5.0-x64.exe`。
+前提为 Windows x64、WebView2、Visual Studio 2022 C++ x64 工具链、Rust stable MSVC、Node.js 及 npm。运行 `./build.ps1` 自动执行前端类型检查与打包、Rust 全量发布测试并生成 `release/ID3Genius-0.5.0-x64.exe`。
 
 - [系统设计与字段优先级规范](design/architecture.md)
 - [项目状态与验证记录](design/PROJECT_STATUS.md)

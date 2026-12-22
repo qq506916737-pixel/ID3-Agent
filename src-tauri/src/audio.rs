@@ -1046,7 +1046,7 @@ fn write_tags_atomic_inner(
         .file_name()
         .unwrap_or_default()
         .to_string_lossy();
-    let tmp_path = parent.join(format!(".{stem}.id3agent-{}-{nonce}.tmp", std::process::id()));
+    let tmp_path = parent.join(format!(".{stem}.id3genius-{}-{nonce}.tmp", std::process::id()));
 
     fs::copy(&canonical, &tmp_path).map_err(|e| format!("创建临时写入副本失败 · {e}"))?;
 
@@ -1097,6 +1097,308 @@ fn write_tags_atomic_inner(
         written: true,
         id3_version: if use_id3v23 { "2.3".into() } else { "2.4".into() },
         frames_written: written_count,
+        fields_updated,
+        cover_written,
+        lyrics_written,
+        bytes_before,
+        bytes_after,
+        backup_saved: false,
+        output_path: String::new(),
+        renamed_to: String::new(),
+        error: String::new(),
+    })
+}
+
+/// Cover art edit instruction for manual single/batch ID3 editing.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum CoverEditAction {
+    Keep,
+    Remove,
+    Replace(Vec<u8>),
+}
+
+fn remove_user_text(tag: &mut Id3v2Tag, canonical_desc: &str, aliases: &[&str]) {
+    tag.retain(|f| match f {
+        Frame::UserText(ut) => {
+            !ut.description.trim().eq_ignore_ascii_case(canonical_desc)
+                && !aliases
+                    .iter()
+                    .any(|a| ut.description.trim().eq_ignore_ascii_case(a))
+        }
+        _ => true,
+    });
+}
+
+/// Applies one manual field edit onto `tag`. Empty values delete the corresponding ID3 frame(s);
+/// non-empty values upsert the frame cleanly.
+fn apply_manual_field_to_tag(
+    tag: &mut Id3v2Tag,
+    field: &str,
+    raw_value: &str,
+    lyrics_written: &mut bool,
+) -> Result<(), String> {
+    let val = raw_value.trim();
+    match field {
+        "title" | "subtitle" | "artist" | "album" | "album_artist" | "track" | "disc"
+        | "genre" | "composer" | "lyricist" | "conductor" | "remixer" | "publisher"
+        | "copyright" | "bpm" | "initial_key" | "language" | "media_format" | "compilation"
+        | "encoded_by" | "isrc" => {
+            let fid_str: &'static str = match field {
+                "title" => "TIT2",
+                "subtitle" => "TIT3",
+                "artist" => "TPE1",
+                "album" => "TALB",
+                "album_artist" => "TPE2",
+                "track" => "TRCK",
+                "disc" => "TPOS",
+                "genre" => "TCON",
+                "composer" => "TCOM",
+                "lyricist" => "TEXT",
+                "conductor" => "TPE3",
+                "remixer" => "TPE4",
+                "publisher" => "TPUB",
+                "copyright" => "TCOP",
+                "bpm" => "TBPM",
+                "initial_key" => "TKEY",
+                "language" => "TLAN",
+                "media_format" => "TMED",
+                "compilation" => "TCMP",
+                "encoded_by" => "TENC",
+                "isrc" => "TSRC",
+                _ => unreachable!(),
+            };
+            let fid = FrameId::Valid(Cow::Borrowed(fid_str));
+            let _ = tag.remove(&fid);
+            if !val.is_empty() {
+                upsert_text_frame(tag, fid_str, val);
+            }
+        }
+        "date" => {
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TDRC")));
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TYER")));
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TDAT")));
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TIME")));
+            if !val.is_empty() && !upsert_timestamp_frame(tag, "TDRC", val) {
+                return Err(format!("发行日期格式无效（请使用 YYYY 或 YYYY-MM-DD）：{val}"));
+            }
+        }
+        "original_date" => {
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TDOR")));
+            let _ = tag.remove(&FrameId::Valid(Cow::Borrowed("TORY")));
+            if !val.is_empty() && !upsert_timestamp_frame(tag, "TDOR", val) {
+                return Err(format!("原始发行日期格式无效（请使用 YYYY 或 YYYY-MM-DD）：{val}"));
+            }
+        }
+        "comment" => {
+            tag.retain(|f| !matches!(f, Frame::Comment(_)));
+            if !val.is_empty() {
+                tag.insert(Frame::Comment(CommentFrame::new(
+                    TextEncoding::UTF8,
+                    *b"eng",
+                    String::new(),
+                    val.to_string(),
+                )));
+            }
+        }
+        "lyrics" => {
+            tag.retain(|f| !matches!(f, Frame::UnsynchronizedText(_)));
+            if !val.is_empty() {
+                let has_cjk = val.chars().any(|c| ('\u{4E00}'..='\u{9FFF}').contains(&c));
+                let lang = if has_cjk { *b"zho" } else { *b"eng" };
+                tag.insert(Frame::UnsynchronizedText(UnsynchronizedTextFrame::new(
+                    TextEncoding::UTF8,
+                    lang,
+                    String::new(),
+                    val.to_string(),
+                )));
+                *lyrics_written = true;
+            }
+        }
+        "barcode" | "catalog_number" | "release_country" | "release_type" | "mb_release_id"
+        | "mb_release_group_id" | "mb_artist_id" | "acoustid_id" | "shazam_key" => {
+            let (desc, aliases): (&str, &[&str]) = match field {
+                "barcode" => ("BARCODE", &["UPC"]),
+                "catalog_number" => ("CATALOGNUMBER", &["CATALOG NUMBER"]),
+                "release_country" => ("MusicBrainz Album Release Country", &["RELEASECOUNTRY"]),
+                "release_type" => ("MusicBrainz Album Type", &["RELEASETYPE"]),
+                "mb_release_id" => ("MusicBrainz Album Id", &["MUSICBRAINZ_ALBUMID"]),
+                "mb_release_group_id" => {
+                    ("MusicBrainz Release Group Id", &["MUSICBRAINZ_RELEASEGROUPID"])
+                }
+                "mb_artist_id" => ("MusicBrainz Artist Id", &["MUSICBRAINZ_ARTISTID"]),
+                "acoustid_id" => ("Acoustid Id", &["ACOUSTID_ID"]),
+                "shazam_key" => ("SHAZAM_TRACK_KEY", &["Shazam Track Key"]),
+                _ => unreachable!(),
+            };
+            remove_user_text(tag, desc, aliases);
+            if !val.is_empty() {
+                upsert_user_text(tag, desc, aliases, val);
+            }
+        }
+        "mb_recording_id" => {
+            remove_user_text(
+                tag,
+                "MusicBrainz Release Track Id",
+                &["MusicBrainz Recording Id", "MUSICBRAINZ_TRACKID"],
+            );
+            tag.retain(|f| {
+                !matches!(
+                    f,
+                    Frame::UniqueFileIdentifier(uf) if uf.owner == "http://musicbrainz.org"
+                )
+            });
+            if !val.is_empty() {
+                upsert_user_text(
+                    tag,
+                    "MusicBrainz Release Track Id",
+                    &["MusicBrainz Recording Id", "MUSICBRAINZ_TRACKID"],
+                    val,
+                );
+                if val.len() <= 64 {
+                    tag.insert(Frame::UniqueFileIdentifier(UniqueFileIdentifierFrame::new(
+                        "http://musicbrainz.org".to_string(),
+                        val.as_bytes().to_vec(),
+                    )));
+                }
+            }
+        }
+        other => return Err(format!("不支持手动编辑字段：{other}")),
+    }
+    Ok(())
+}
+
+/// Atomically patches only the specified ID3 fields (supporting explicit field clearing and
+/// cover replacement/removal) while keeping all untouched frames and MPEG stream intact.
+pub fn write_manual_patch_atomic(
+    path: &Path,
+    patch: &std::collections::BTreeMap<String, String>,
+    cover_action: &CoverEditAction,
+    use_id3v23: bool,
+) -> Result<WriteReceipt, String> {
+    let canonical = path
+        .canonicalize()
+        .map_err(|e| format!("无法定位目标音频文件 · {e}"))?;
+    let bytes_before = canonical.metadata().map(|m| m.len()).unwrap_or(0);
+
+    let mut orig_file = File::open(&canonical).map_err(|e| format!("打开原文件失败 · {e}"))?;
+    let orig_mpeg = MpegFile::read_from(&mut orig_file, ParseOptions::new().read_cover_art(true))
+        .map_err(|e| format!("解析原 MP3 失败 · {e}"))?;
+    drop(orig_file);
+    let orig_dur = orig_mpeg.properties().duration().as_millis() as u64;
+    let orig_rate = orig_mpeg.properties().sample_rate();
+
+    let mut tag = {
+        let mut t = orig_mpeg.id3v2().cloned().unwrap_or_else(Id3v2Tag::new);
+        t.retain(|f| matches!(f.id(), FrameId::Valid(_)));
+        let normalized_pics: Vec<Frame<'static>> = t
+            .into_iter()
+            .map(|f| match f {
+                Frame::Picture(mut ap) if ap.picture.description().is_none() => {
+                    ap.encoding = TextEncoding::Latin1;
+                    Frame::Picture(ap)
+                }
+                other => other,
+            })
+            .collect();
+        let mut clean = Id3v2Tag::new();
+        for f in normalized_pics {
+            clean.insert(f);
+        }
+        clean
+    };
+
+    let mut lyrics_written = false;
+    for (field, value) in patch {
+        apply_manual_field_to_tag(&mut tag, field, value, &mut lyrics_written)?;
+    }
+
+    let mut cover_written = false;
+    match cover_action {
+        CoverEditAction::Keep => {}
+        CoverEditAction::Remove => {
+            tag.remove_picture_type(PictureType::CoverFront);
+            tag.retain(|f| !matches!(f, Frame::Picture(_)));
+        }
+        CoverEditAction::Replace(raw_img) => {
+            if raw_img.len() < 16 {
+                return Err("封面图片内容无效或过小".into());
+            }
+            let mut pic = Picture::from_reader(&mut Cursor::new(raw_img))
+                .map_err(|_| "无法解析所选封面图片（仅支持有效 JPG / PNG）".to_string())?;
+            pic.set_pic_type(PictureType::CoverFront);
+            tag.remove_picture_type(PictureType::CoverFront);
+            tag.insert(Frame::Picture(AttachedPictureFrame::new(
+                TextEncoding::Latin1,
+                pic,
+            )));
+            cover_written = true;
+        }
+    }
+
+    let frames_written = tag.len();
+    let fields_updated = patch.len() + usize::from(!matches!(cover_action, CoverEditAction::Keep));
+
+    let parent = canonical
+        .parent()
+        .ok_or_else(|| "无效的目标目录".to_string())?;
+    let nonce = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap_or_default()
+        .as_nanos();
+    let stem = canonical
+        .file_name()
+        .unwrap_or_default()
+        .to_string_lossy();
+    let tmp_path = parent.join(format!(
+        ".{stem}.id3genius-edit-{}-{nonce}.tmp",
+        std::process::id()
+    ));
+
+    fs::copy(&canonical, &tmp_path).map_err(|e| format!("创建临时写入副本失败 · {e}"))?;
+
+    let write_opts = WriteOptions::new()
+        .use_id3v23(use_id3v23)
+        .remove_others(true)
+        .preferred_padding(2048);
+
+    if let Err(e) = tag.save_to_path(&tmp_path, write_opts) {
+        let _ = fs::remove_file(&tmp_path);
+        return Err(format!("ID3 标签序列化失败 · {e}"));
+    }
+    if orig_mpeg.id3v1().is_some() {
+        let _ = TagType::Id3v1.remove_from_path(&tmp_path);
+    }
+
+    let verify_res = (|| -> Result<(), String> {
+        let mut vf = File::open(&tmp_path).map_err(|e| e.to_string())?;
+        let vmpeg = MpegFile::read_from(&mut vf, ParseOptions::new().read_cover_art(true))
+            .map_err(|e| format!("回读校验失败 · {e}"))?;
+        let vdur = vmpeg.properties().duration().as_millis() as u64;
+        let vrate = vmpeg.properties().sample_rate();
+        if vrate != orig_rate || vdur.abs_diff(orig_dur) > 10 {
+            return Err(format!(
+                "音频流完整性校验未通过（原时长 {orig_dur}ms/{orig_rate}Hz vs 新文件 {vdur}ms/{vrate}Hz）"
+            ));
+        }
+        Ok(())
+    })();
+
+    if let Err(e) = verify_res {
+        let _ = fs::remove_file(&tmp_path);
+        return Err(e);
+    }
+
+    if let Err(e) = fs::rename(&tmp_path, &canonical) {
+        let _ = fs::remove_file(&tmp_path);
+        return Err(format!("原子替换音频文件失败（文件可能被播放器占用或只读） · {e}"));
+    }
+
+    let bytes_after = canonical.metadata().map(|m| m.len()).unwrap_or(0);
+    Ok(WriteReceipt {
+        status: "written".into(),
+        written: true,
+        id3_version: if use_id3v23 { "2.3".into() } else { "2.4".into() },
+        frames_written,
         fields_updated,
         cover_written,
         lyrics_written,

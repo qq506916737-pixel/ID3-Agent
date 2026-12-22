@@ -200,6 +200,41 @@ export const statuses = {
 export type Phase = keyof typeof statuses
 export type Update = {id:string; phase:'running'|'done'; result:ResultData|null; song?:Song|null}
 
+export type CoverPick = {
+  path:string; data_url:string; mime:string; bytes:number
+}
+
+export type ManualEditItem = {
+  id:string; song:Song|null; receipt:WriteReceipt
+}
+
+export type ManualEditReport = {
+  updated:number; failed:number; items:ManualEditItem[]
+}
+
+export type SingleDraft = {
+  songId:string;
+  patch:Partial<Record<keyof Tags,string>>;
+  coverMode:'keep'|'replace'|'remove';
+  coverPreview?:string;
+  coverPath?:string;
+  coverMeta?:string;
+}
+
+export const BATCH_EDIT_FIELDS: {key:Exclude<keyof Tags,'title'|'lyrics'>; label:string; placeholder:string}[] = [
+  {key:'artist', label:'艺人', placeholder:'如 陳奕迅'},
+  {key:'album', label:'专辑', placeholder:'如 認了吧'},
+  {key:'album_artist', label:'专辑艺人', placeholder:'如 陳奕迅 / Various Artists'},
+  {key:'genre', label:'流派', placeholder:'如 國語流行樂 / Cantopop'},
+  {key:'date', label:'发行日期 / 年份', placeholder:'YYYY 或 YYYY-MM-DD'},
+  {key:'disc', label:'碟号', placeholder:'如 1/1'},
+  {key:'publisher', label:'唱片公司 / 厂牌', placeholder:'如 Cinepoly / Universal'},
+  {key:'composer', label:'作曲', placeholder:'如 Christopher Chak'},
+  {key:'lyricist', label:'作词', placeholder:'如 林夕'},
+  {key:'remixer', label:'混音', placeholder:'如 Tiësto'},
+  {key:'comment', label:'备注', placeholder:'可选备注信息'},
+]
+
 export const DEFAULT_LLM_BASE = 'https://maas-api.antdigital.com/v1'
 export const DEFAULT_LLM_MODEL = 'deepseek-v4.1-flash-1214'
 export const DEFAULT_LLM_KEY = 'sk-EfEiM1aw5566qHv7Ib8TIDDgu9B2KVz3FHGTRGYNwBcmyIFr'
