@@ -1,0 +1,24 @@
+[package]
+name = "shazamio-core-rust"
+version = "2.1.0"
+edition = "2021"
+rust-version = "1.87"
+license = "MIT"
+description = "Pure Rust Shazam signature core vendored from shazamio-core"
+repository = "https://github.com/shazamio/shazamio-core"
+
+[lib]
+name = "shazamio_core_rust"
+path = "src/lib.rs"
+
+[dependencies]
+base64 = "0.23"
+chfft = "0.3.4"
+crc32fast = "1.5"
+opus = "0.4"
+rubato = { version = "5.0.1", default-features = false }
+symphonia = { version = "0.6.1", features = ["all"] }
+
+[dev-dependencies]
+expect-test = "1.5.1"
+

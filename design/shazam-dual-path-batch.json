@@ -1,0 +1,4464 @@
+[
+  {
+    "song": {
+      "id": "be9e8f8ff3d3b0981125b352231078b4ccfe4055a26c5711b5a71d9dffeab4a0",
+      "name": "A State of Trance Episode 1110 [@astateoftrance].mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\A State of Trance Episode 1110 [@astateoftrance].mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 7294877,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "d12ca27e90e9a5c930a980bf063e5fc220ad8e00fef5c3e2acdb53839619032e",
+        "seconds": 7295,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          0,
+          1819,
+          3639,
+          5458,
+          6914
+        ],
+        "events": [
+          [
+            "Music",
+            0.6655
+          ],
+          [
+            "Speech",
+            0.1051
+          ],
+          [
+            "Electronic music",
+            0.0635
+          ],
+          [
+            "Trance music",
+            0.0563
+          ],
+          [
+            "Techno",
+            0.0327
+          ]
+        ],
+        "music": 0.6655,
+        "speech": 0.1051,
+        "singing": 0.0044,
+        "silence": 0.0001,
+        "language": "en",
+        "speech_tokens": 38,
+        "transcript_status": "decoded",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "multi_track_mix",
+        "track_key": "643299500",
+        "title": "Reflexion (Asot 2023 Anthem)",
+        "artist": "Armin van Buuren & Cosmic Gate",
+        "album": "Feel Again",
+        "label": "Armada Music Albums",
+        "released": "2023",
+        "genre": "Trance",
+        "isrc": "NLF712209178",
+        "artist_id": "17976294",
+        "apple_track_id": "1674012695",
+        "signature_ms": 12000,
+        "best_offset_ms": 3641438,
+        "windows_probed": 3,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 1,
+        "time_skew": -9.4771385e-6,
+        "frequency_skew": 0.00012087822,
+        "url": "https://www.shazam.com/track/643299500",
+        "apple_music_url": "https://music.apple.com/hk/album/reflexion-asot-2023-anthem/1674012282",
+        "spotify_uri": "spotify:search:Reflexion%20%28Asot%202023%20Anthem%29%20Armin%20van%20Buuren",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/643299500/youtube/video?q=Armin+van+Buuren+%26+Cosmic+Gate+%22Reflexion+%28Asot+2023+Anthem%29%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/a9/7f/0fa97f01-fc94-32b6-3d2b-0e0a986a192a/8718522393365.png/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:Reflexion%20%28Asot%202023%20Anthem%29%20Armin%20van%20Buuren"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27Reflexion+%28Asot+2023+Anthem%29%27%20artist%3A%27Armin+van+Buuren++Cosmic+Gate%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 3641438,
+            "signature_ms": 12000,
+            "rms": 0.2086,
+            "status": "matched",
+            "track_key": "643299500",
+            "title": "Reflexion (Asot 2023 Anthem)",
+            "artist": "Armin van Buuren & Cosmic Gate",
+            "match_count": 1,
+            "time_skew": -9.4771385e-6,
+            "frequency_skew": 0.00012087822,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          },
+          {
+            "window_index": 1,
+            "offset_ms": 1092432,
+            "signature_ms": 12000,
+            "rms": 0.2361,
+            "status": "skew_rejected",
+            "track_key": "654409331",
+            "title": "Transmission (Armin Van Buuren Extended Remix)",
+            "artist": "Eelke Kleijn",
+            "match_count": 1,
+            "time_skew": -0.0072420835,
+            "frequency_skew": -0.007742703,
+            "retry_ms": null,
+            "rejected_reason": "偏斜 0.00774 超过阈值 0.00500",
+            "error": ""
+          },
+          {
+            "window_index": 2,
+            "offset_ms": 6190445,
+            "signature_ms": 12000,
+            "rms": 0.1963,
+            "status": "skew_rejected",
+            "track_key": "650174877",
+            "title": "Celestial",
+            "artist": "LEONARD A",
+            "match_count": 1,
+            "time_skew": 0.0075312853,
+            "frequency_skew": 0.0012896061,
+            "retry_ms": null,
+            "rejected_reason": "偏斜 0.00753 超过阈值 0.00500",
+            "error": ""
+          }
+        ],
+        "skip_reason": "Shazam 命中的单曲时长远小于长音频总时长，属于节目/混音中的单曲片段",
+        "error_kind": "",
+        "error": ""
+      },
+      "adjudication": {
+        "winner": "none",
+        "agreement": "none",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "双路径均未产出可用标签。主路径：没有同时满足录音条件的候选；Shazam 路径：Shazam 命中的单曲时长远小于长音频总时长，属于节目/混音中的单曲片段。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "没有同时满足录音条件的候选",
+            "evidence_count": 6,
+            "top_url": "https://musicbrainz.org/recording/64cc86e5-864f-454f-8046-08a4abcd23b4",
+            "notes": [
+              "iTunes · 15 条候选",
+              "MusicBrainz · 12 条候选",
+              "Groq · HTTP 400",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "Shazam 命中的单曲时长远小于长音频总时长，属于节目/混音中的单曲片段",
+            "evidence_count": 0,
+            "top_url": "https://www.shazam.com/track/643299500",
+            "notes": [
+              "ShazamIO-Rust · 命中 Reflexion (Asot 2023 Anthem) - Armin van Buuren & Cosmic Gate（key 643299500，1 窗口共识，偏斜 0.00012）",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 0 条候选",
+              "ShazamIO-Rust · Shazam 命中的单曲时长远小于长音频总时长，属于节目/混音中的单曲片段"
+            ]
+          }
+        ]
+      },
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/recording/64cc86e5-864f-454f-8046-08a4abcd23b4",
+          "tags": {
+            "title": "A State of Trance Episode 1228: Residency Mix",
+            "artist": "Armin van Buuren & Ferry Corsten",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7295000,
+          "album_id": "",
+          "recording": "64cc86e5-864f-454f-8046-08a4abcd23b4",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/a-state-of-trance-intro/1449851450?i=1449851451&uo=4",
+          "tags": {
+            "title": "A State of Trance (Intro)",
+            "artist": "Armin van Buuren",
+            "album": "Asot 899 - A State of Trance Episode 899 (Who's Afraid of 138?! Special)",
+            "track": "1/35",
+            "disc": "1/1",
+            "date": "2019-01-17",
+            "genre": "迷幻舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 117641,
+          "album_id": "1449851450",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/d3e6c22c-cc85-45c3-aee5-83aa357b5870",
+          "tags": {
+            "title": "2011-12-15: A State of Trance #539",
+            "artist": "Armin van Buuren",
+            "album": "2011-12-15: A State of Trance #539",
+            "track": "1/1",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7294592,
+          "album_id": "d3e6c22c-cc85-45c3-aee5-83aa357b5870",
+          "recording": "9c56c08e-ee16-48a2-8602-d47b3dbe7076",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b2a6e5ed-9c3e-4f84-91b2-007d6597a6b3",
+          "tags": {
+            "title": "2023-03-02: A State of Trance #1110",
+            "artist": "Armin van Buuren, Ruben de Ronde & Ferry Corsten",
+            "album": "2023-03-02: A State of Trance #1110",
+            "track": "1/1",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7295346,
+          "album_id": "b2a6e5ed-9c3e-4f84-91b2-007d6597a6b3",
+          "recording": "7f10d478-c4d0-4937-8f7d-58e5351f584a",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/a83e8efa-ef24-440c-973d-872d5781b4d8",
+          "tags": {
+            "title": "2020-10-15: A State of Trance #986, \"AvB Back-to-Back Ferry Corsten Vinyl Set Special\"",
+            "artist": "Armin van Buuren",
+            "album": "2020-10-15: A State of Trance #986, \"AvB Back-to-Back Ferry Corsten Vinyl Set Special\"",
+            "track": "1/1",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7295947,
+          "album_id": "a83e8efa-ef24-440c-973d-872d5781b4d8",
+          "recording": "9f8ce1d0-467b-4921-ad75-625cb581f10a",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/15ddf729-1a83-41fa-b3fc-fb27ef163715",
+          "tags": {
+            "title": "2018-11-29: A State of Trance #892",
+            "artist": "Armin van Buuren",
+            "album": "2018-11-29: A State of Trance #892",
+            "track": "1/1",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7295986,
+          "album_id": "15ddf729-1a83-41fa-b3fc-fb27ef163715",
+          "recording": "d49d92ec-2e51-469e-a4d2-475a3d915745",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        }
+      ],
+      "notes": [
+        "iTunes · 15 条候选",
+        "MusicBrainz · 12 条候选",
+        "Groq · HTTP 400",
+        "ShazamIO-Rust · 命中 Reflexion (Asot 2023 Anthem) - Armin van Buuren & Cosmic Gate（key 643299500，1 窗口共识，偏斜 0.00012）",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 0 条候选",
+        "ShazamIO-Rust · Shazam 命中的单曲时长远小于长音频总时长，属于节目/混音中的单曲片段",
+        "裁决 · winner=none · agreement=none · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "42d1d63dce9d3f91d8e54add0051aacb752402043879fc6c718b52d6327f3cf5",
+      "name": "BLACK BOX - VALORANT.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\BLACK BOX - VALORANT.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 239804,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "2f2cbf18e7e17121be428641466171e170cce2aff099680083e56cca7918c38b",
+        "seconds": 240,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          27,
+          111,
+          195
+        ],
+        "events": [
+          [
+            "Music",
+            0.9658
+          ],
+          [
+            "Electronic dance music",
+            0.0533
+          ],
+          [
+            "Electronic music",
+            0.0399
+          ],
+          [
+            "Steelpan",
+            0.0226
+          ],
+          [
+            "House music",
+            0.0203
+          ]
+        ],
+        "music": 0.9658,
+        "speech": 0.0003,
+        "singing": 0.0009,
+        "silence": 0.0,
+        "language": "",
+        "speech_tokens": 0,
+        "transcript_status": "no_voice",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "matched",
+        "track_key": "636321476",
+        "title": "Mystery",
+        "artist": "Memory Lane & hoorainmusic",
+        "album": "",
+        "label": "",
+        "released": "",
+        "genre": "House",
+        "isrc": "",
+        "artist_id": "217472700",
+        "apple_track_id": "",
+        "signature_ms": 12000,
+        "best_offset_ms": 113884,
+        "windows_probed": 1,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 1,
+        "time_skew": 0.000093102455,
+        "frequency_skew": -0.000080525875,
+        "url": "https://www.shazam.com/track/636321476",
+        "apple_music_url": "https://music.apple.com/subscribe",
+        "spotify_uri": "spotify:search:Mystery%20Memory%20Lane",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/636321476/youtube/video?q=Memory+Lane+%26+hoorainmusic+%22Mystery%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7d/70/d6/7d70d6de-daf7-ac5f-4c62-c3c6b697d3c1/8445888168084.jpg/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:Mystery%20Memory%20Lane"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27Mystery%27%20artist%3A%27Memory+Lane++hoorainmusic%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 113884,
+            "signature_ms": 12000,
+            "rms": 0.137,
+            "status": "matched",
+            "track_key": "636321476",
+            "title": "Mystery",
+            "artist": "Memory Lane & hoorainmusic",
+            "match_count": 1,
+            "time_skew": 0.000093102455,
+            "frequency_skew": -0.000080525875,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          }
+        ],
+        "skip_reason": "",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-49a5e7e1-9a5e-4b62-85e9-5e0ced22e9ec",
+        "queries": [
+          "BLACK BOX VALORANT",
+          "Valorant Black Box music",
+          "\"Black Box\" Valorant soundtrack"
+        ],
+        "pages": [
+          {
+            "title": "BlackBox: Valorant Team Profile | VLR.gg",
+            "url": "https://www.vlr.gg/team/9169/blackbox"
+          },
+          {
+            "title": "BlackBox | VALORANT | THESPIKE.GG",
+            "url": "https://www.thespike.gg/team/blackbox/13421"
+          },
+          {
+            "title": "PlayValor - BlackBox Valorant Team: Roster, Matches & Stats",
+            "url": "https://playvalor.org/teams/9169"
+          },
+          {
+            "title": "BlackBox vs. Lotion G | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "url": "https://www.vlr.gg/105631/blackbox-vs-lotion-g-nerd-street-summer-championship-2022-chicago-scrims-lan-elim-e"
+          },
+          {
+            "title": "Native Gaming vs. BlackBox | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "url": "https://www.vlr.gg/105628/native-gaming-black-vs-blackbox-nerd-street-summer-championship-2022-chicago-scrims-lan-opening"
+          },
+          {
+            "title": "BlackBox: Valorant Team Profile | VLR.gg",
+            "url": "https://www.vlr.gg/team/22472/blackbox"
+          },
+          {
+            "title": "음악 |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304308"
+          },
+          {
+            "title": "BlackBox vs Lotion G | NSG Summer Champs  - Chicago Scrims | VALORANT Esports Match | THESPIKE.GG",
+            "url": "https://www.thespike.gg/match/blackbox-lotion-g/69942"
+          },
+          {
+            "title": "Gankster - The Social Play Network",
+            "url": "https://valorant.gankster.gg/teams/24812/blackbox"
+          },
+          {
+            "title": "PlayValor - BlackBox vs Lotion G - Nerd Street Summer Championship",
+            "url": "https://playvalor.org/matches/105631?seq=1"
+          },
+          {
+            "title": "통합검색(목록) |  공유 마당 - 공공누리",
+            "url": "https://gongu.copyright.or.kr/gongu/search/search/list.do?kwd=%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4&menuNo=200070"
+          },
+          {
+            "title": "BLACKBOX (작곡가)",
+            "url": "https://ko.wikipedia.org/wiki/BLACKBOX_(%EC%9E%91%EA%B3%A1%EA%B0%80)"
+          },
+          {
+            "title": "BLACKBOX - 프로필 - 브금저장소",
+            "url": "https://bgmstore.net/u/@user-fak2fyqza3"
+          },
+          {
+            "title": "Valorant OST Official Music Playlist | Riot Games - YouTube",
+            "url": "https://www.youtube.com/playlist?list=PL5j3sUVNbC0X38QERecaMCQ565MDYeSJf"
+          },
+          {
+            "title": "Stream VALORANT | Listen to VALORANT Creator-Safe Playlist playlist online for free on SoundCloud",
+            "url": "https://soundcloud.com/valorant/sets/valorant-creator-safe-playlist"
+          },
+          {
+            "title": "Listen to VALORANT Songs | Spotify",
+            "url": "https://open.spotify.com/artist/3wrFoI9EVjWg6m8xXeWr5t"
+          },
+          {
+            "title": "Valorant (OST) - YouTube",
+            "url": "https://www.youtube.com/playlist?list=PLxKgOL62ZcRLoMR2Dd_LHj42mra7wRmPm"
+          },
+          {
+            "title": "How It's Made - VALORANT's industrial, electronic beats set the right tone - ESPN",
+            "url": "https://www.espn.com/gaming/story/_/id/29172151/how-made-valorants-industrial-electronic-beats-set-right-tone"
+          },
+          {
+            "title": "Black Box- Soundtrack details - SoundtrackCollector.com",
+            "url": "https://www.soundtrackcollector.com/title/120191/Black+Box"
+          },
+          {
+            "title": "BLACK BOX - League Of Legends by BLACKBOX | Royalty-free Music - Pixabay",
+            "url": "https://pixabay.com/music/upbeat-black-box-league-of-legends-130392/"
+          },
+          {
+            "title": "BeatSaver - Playlist - 认证谱师曲包",
+            "url": "https://beatsaver.com/playlists/1037463"
+          },
+          {
+            "title": "Listen to Black Box VR (Original Game Soundtrack) - Album by Dara Crawford | Spotify",
+            "url": "https://open.spotify.com/album/1J6s1RB5Q2SXodaVNHKegC"
+          },
+          {
+            "title": "Black Box VR Original Video Game Soundtrack — Dara Crawford",
+            "url": "https://daracrawford.com/audio-blog/released-black-box-vr-original-soundtrack"
+          },
+          {
+            "title": "BLACK BOX - League Of Legends (신남, 일렉트로닉, 댄스, 게이밍 음악, 브금, 전자음악, edm, 일렉트로니카, 게이밍, 컴플렉스트로, 신남, 흥함, 경쾌) - 브금 - 브금저장소",
+            "url": "https://bgmstore.net/b/fg7eb/BLACK-BOX-League-Of-Legends-%EC%8B%A0%EB%82%A8-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%89-%EB%8C%84%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%9D%8C%EC%95%85-%EB%B8%8C%EA%B8%88-%EC%A0%84%EC%9E%90%EC%9D%8C%EC%95%85-edm-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%BB%B4%ED%94%8C%EB%A0%89%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EC%8B%A0%EB%82%A8-%ED%9D%A5%ED%95%A8-%EA%B2%BD%EC%BE%8C"
+          },
+          {
+            "title": "Black Box VR (Original Game Soundtrack) by Dara Crawford: Listen on Audiomack",
+            "url": "https://audiomack.com/dara-crawford/album/black-box-vr-original-game-soundtrack"
+          },
+          {
+            "title": "It's official! The Black Box Vr Soundtrack is now available on all major streaming platforms! | Dara Crawford",
+            "url": "https://www.linkedin.com/posts/dara-crawford-18507541_black-box-vr-original-game-soundtrack-activity-6964955654314725376-Sd4z"
+          },
+          {
+            "title": "Black Box VR: Epic Edition (Original Game Soundtrack) by Dara Crawford: Listen on Audiomack",
+            "url": "https://audiomack.com/dara-crawford/album/black-box-vr-epic-edition-original-game-soundtrack"
+          }
+        ],
+        "proposal": {
+          "title": "Black Box",
+          "artist": "",
+          "kind": "song"
+        },
+        "finish": "stop",
+        "video_checks": [],
+        "attempts": 1,
+        "source_checks": [
+          {
+            "source": "www.vlr.gg",
+            "url": "https://www.vlr.gg/team/9169/blackbox",
+            "title": "BlackBox: Valorant Team Profile | VLR.gg",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.thespike.gg",
+            "url": "https://www.thespike.gg/team/blackbox/13421",
+            "title": "BlackBox | VALORANT | THESPIKE.GG",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.vlr.gg",
+            "url": "https://www.vlr.gg/105631/blackbox-vs-lotion-g-nerd-street-summer-championship-2022-chicago-scrims-lan-elim-e",
+            "title": "BlackBox vs. Lotion G | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.vlr.gg",
+            "url": "https://www.vlr.gg/105628/native-gaming-black-vs-blackbox-nerd-street-summer-championship-2022-chicago-scrims-lan-opening",
+            "title": "Native Gaming vs. BlackBox | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "gongu.copyright.or.kr",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304308",
+            "title": "BLACK BOX - Valorant",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.thespike.gg",
+            "url": "https://www.thespike.gg/match/blackbox-lotion-g/69942",
+            "title": "BlackBox vs Lotion G - NSG Summer Champs  - Chicago Scrims | THESPIKE.GG",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "valorant.gankster.gg",
+            "url": "https://valorant.gankster.gg/teams/24812/blackbox",
+            "title": "Gankster - The Social Play Network",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "gongu.copyright.or.kr",
+            "url": "https://gongu.copyright.or.kr/gongu/search/search/list.do?kwd=%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4&menuNo=200070",
+            "title": "통합검색(목록) |  공유 마당",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "ko.wikipedia.org",
+            "url": "https://ko.wikipedia.org/wiki/BLACKBOX_(%EC%9E%91%EA%B3%A1%EA%B0%80)",
+            "title": "BLACKBOX (작곡가) - 위키백과, 우리 모두의 백과사전",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "bgmstore.net",
+            "url": "https://bgmstore.net/u/@user-fak2fyqza3",
+            "title": "BLACKBOX - 프로필 - 브금저장소",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/playlist?list=PL5j3sUVNbC0X38QERecaMCQ565MDYeSJf",
+            "title": "Valorant OST Official Music Playlist | Riot Games",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "soundcloud.com",
+            "url": "https://soundcloud.com/valorant/sets/valorant-creator-safe-playlist",
+            "title": "VALORANT Creator-Safe Playlist",
+            "creator": "",
+            "duration_ms": 214000,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "open.spotify.com",
+            "url": "https://open.spotify.com/artist/3wrFoI9EVjWg6m8xXeWr5t",
+            "title": "VALORANT",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/playlist?list=PLxKgOL62ZcRLoMR2Dd_LHj42mra7wRmPm",
+            "title": "Valorant (OST)",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.espn.com",
+            "url": "https://www.espn.com/gaming/story/_/id/29172151/how-made-valorants-industrial-electronic-beats-set-right-tone",
+            "title": "How It",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.soundtrackcollector.com",
+            "url": "https://www.soundtrackcollector.com/title/120191/Black+Box",
+            "title": "Black Box- Soundtrack details - SoundtrackCollector.com",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "beatsaver.com",
+            "url": "https://beatsaver.com/playlists/1037463",
+            "title": "BeatSaver.com",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "open.spotify.com",
+            "url": "https://open.spotify.com/album/1J6s1RB5Q2SXodaVNHKegC",
+            "title": "Listen to Black Box VR (Original Game Soundtrack) - Album by Dara Crawford | Spotify",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "daracrawford.com",
+            "url": "https://daracrawford.com/audio-blog/released-black-box-vr-original-soundtrack",
+            "title": "Black Box VR Original Video Game Soundtrack &mdash; Dara Crawford",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "bgmstore.net",
+            "url": "https://bgmstore.net/b/fg7eb/BLACK-BOX-League-Of-Legends-%EC%8B%A0%EB%82%A8-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%89-%EB%8C%84%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%9D%8C%EC%95%85-%EB%B8%8C%EA%B8%88-%EC%A0%84%EC%9E%90%EC%9D%8C%EC%95%85-edm-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%BB%B4%ED%94%8C%EB%A0%89%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EC%8B%A0%EB%82%A8-%ED%9D%A5%ED%95%A8-%EA%B2%BD%EC%BE%8C",
+            "title": "BLACK BOX - League Of Legends (신남, 일렉트로닉, 댄스, 게이밍 음악, 브금, 전자음악, edm, 일렉트로니카, 게이밍, 컴플렉스트로, 신남, 흥함, 경쾌) - 브금 - 브금저장소",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "audiomack.com",
+            "url": "https://audiomack.com/dara-crawford/album/black-box-vr-original-game-soundtrack",
+            "title": "Black Box VR (Original Game Soundtrack) by Dara Crawford: Listen on Audiomack",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "none",
+        "agreement": "conflict_unresolved",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "双路径识别结论冲突且证据强度相近：主路径「BLACK BOX - Valorant - 」(80分) vs Rust ShazamIO「Mystery - Memory Lane & hoorainmusic」(76分)，按保守原则保持未确定。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "partial",
+            "confidence": 80,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "BLACK BOX - Valorant",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "版权目录曲名完全一致 · 时长差 0.80 秒。登记作者未作为演唱者",
+            "evidence_count": 6,
+            "top_url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304308",
+            "notes": [
+              "iTunes · 5 条候选",
+              "MusicBrainz · 23 条候选",
+              "openai/gpt-oss-120b · 搜索 3 次 · 27 个页面",
+              "模型检索词 · Black Box",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 13 条候选",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "partial",
+            "confidence": 76,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "Mystery",
+              "artist": "Memory Lane & hoorainmusic",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "House",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "ShazamIO-Rust 声纹命中（偏斜 0.00009，1 窗口共识，目录未核实发行版）",
+            "evidence_count": 1,
+            "top_url": "https://www.shazam.com/track/636321476",
+            "notes": [
+              "ShazamIO-Rust · 命中 Mystery - Memory Lane & hoorainmusic（key 636321476，1 窗口共识，偏斜 0.00009）",
+              "iTunes · 0 条候选",
+              "MusicBrainz · HTTP 503"
+            ]
+          }
+        ]
+      },
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "双路径识别方案冲突，保守保留未确定",
+      "evidence": [
+        {
+          "source": "ShazamIO-Rust",
+          "url": "https://www.shazam.com/track/636321476",
+          "tags": {
+            "title": "Mystery",
+            "artist": "Memory Lane & hoorainmusic",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "House",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 239804,
+          "album_id": "",
+          "recording": "shazam:636321476",
+          "acoustic": true,
+          "rank": 136,
+          "reason": "ShazamIO-Rust 声纹命中（偏斜 0.00009，1 窗口共识，目录未核实发行版）"
+        },
+        {
+          "source": "韩国版权委员会 · 공유마당",
+          "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304308",
+          "tags": {
+            "title": "BLACK BOX - Valorant",
+            "artist": "",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 239000,
+          "album_id": "",
+          "recording": "",
+          "acoustic": false,
+          "rank": 110,
+          "reason": "版权目录曲名完全一致 · 时长差 0.80 秒。登记作者未作为演唱者"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/52a8596b-b0e8-465e-91b1-2aec39a8595b",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Mama Selita",
+            "album": "Materialiści",
+            "track": "12/14",
+            "disc": "1",
+            "date": "2014-10-06",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238000,
+          "album_id": "52a8596b-b0e8-465e-91b1-2aec39a8595b",
+          "recording": "23bee89e-5981-4716-9d72-c1025849fdf9",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "缺少艺人佐证"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/black-box/1819100783?i=1819100784&uo=4",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Automatic",
+            "album": "Is It Now?",
+            "track": "1/11",
+            "disc": "1/1",
+            "date": "2025-09-23",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 245321,
+          "album_id": "1819100783",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/4cbf797c-be4f-4d17-a712-7437a19ea4a3",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Queen City Kids",
+            "album": "The Best of Queen CIty Kids",
+            "track": "4/11",
+            "disc": "1",
+            "date": "1982",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 236093,
+          "album_id": "4cbf797c-be4f-4d17-a712-7437a19ea4a3",
+          "recording": "0419d6b5-d6af-47db-a637-42a16bf52d2a",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b18622b1-8bff-4172-8375-ad5273203ead",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Jason Rawhead",
+            "album": "Play It!: Highlights November ’92",
+            "track": "10/18",
+            "disc": "1",
+            "date": "1992-11",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 245000,
+          "album_id": "b18622b1-8bff-4172-8375-ad5273203ead",
+          "recording": "528b0692-3a2f-4346-b1fa-d7e59a39fc80",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/1753030531?i=1753030850&uo=4",
+          "tags": {
+            "title": "ブラックボックス",
+            "artist": "LiSA",
+            "album": "ブラックボックス - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2024-07-06",
+            "genre": "動畫",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 246224,
+          "album_id": "1753030531",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 5 条候选",
+        "MusicBrainz · 23 条候选",
+        "openai/gpt-oss-120b · 搜索 3 次 · 27 个页面",
+        "模型检索词 · Black Box",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 13 条候选",
+        "ShazamIO-Rust · 命中 Mystery - Memory Lane & hoorainmusic（key 636321476，1 窗口共识，偏斜 0.00009）",
+        "iTunes · 0 条候选",
+        "MusicBrainz · HTTP 503",
+        "裁决 · winner=none · agreement=conflict_unresolved · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "9a3e27421455034b809c6735747fafd9d4de9b0afa01698b0d265924fdb306d5",
+      "name": "Background Check.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Background Check.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 29806,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "91a1b20dda9113f1861ae73b722785c9504f2f459d38bb2b48d96baeb13fa3f8",
+        "seconds": 30,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          0
+        ],
+        "events": [
+          [
+            "Music",
+            0.9547
+          ],
+          [
+            "Percussion",
+            0.1892
+          ],
+          [
+            "Musical instrument",
+            0.1496
+          ],
+          [
+            "Drum",
+            0.1377
+          ],
+          [
+            "Cymbal",
+            0.1072
+          ]
+        ],
+        "music": 0.9547,
+        "speech": 0.0002,
+        "singing": 0.0016,
+        "silence": 0.0001,
+        "language": "",
+        "speech_tokens": 0,
+        "transcript_status": "no_voice",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "matched",
+        "track_key": "623990344",
+        "title": "As Long As You're There",
+        "artist": "Page One Two Three",
+        "album": "",
+        "label": "",
+        "released": "",
+        "genre": "Jazz",
+        "isrc": "",
+        "artist_id": "1635018272",
+        "apple_track_id": "",
+        "signature_ms": 12000,
+        "best_offset_ms": 8889,
+        "windows_probed": 3,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 2,
+        "time_skew": -0.0035429597,
+        "frequency_skew": 0.0004028082,
+        "url": "https://www.shazam.com/track/623990344",
+        "apple_music_url": "https://music.apple.com/subscribe",
+        "spotify_uri": "spotify:search:As%20Long%20As%20You%27re%20There%20Page%20One%20Two%20Three",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/623990344/youtube/video?q=Page+One+Two+Three+%22As+Long+As+You%27re+There%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/8d/cc/c78dcc0d-960e-60ea-cd05-c4cf18712851/cover.jpg/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:As%20Long%20As%20You%27re%20There%20Page%20One%20Two%20Three"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27As+Long+As+You%5C%27re+There%27%20artist%3A%27Page+One+Two+Three%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 8889,
+            "signature_ms": 12000,
+            "rms": 0.0431,
+            "status": "matched",
+            "track_key": "623990344",
+            "title": "As Long As You're There",
+            "artist": "Page One Two Three",
+            "match_count": 2,
+            "time_skew": -0.0035429597,
+            "frequency_skew": 0.0004028082,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          },
+          {
+            "window_index": 1,
+            "offset_ms": 1422,
+            "signature_ms": 12000,
+            "rms": 0.0398,
+            "status": "no_match",
+            "track_key": "",
+            "title": "",
+            "artist": "",
+            "match_count": 0,
+            "time_skew": 0.0,
+            "frequency_skew": 0.0,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          },
+          {
+            "window_index": 2,
+            "offset_ms": 16357,
+            "signature_ms": 12000,
+            "rms": 0.0738,
+            "status": "no_match",
+            "track_key": "",
+            "title": "",
+            "artist": "",
+            "match_count": 0,
+            "time_skew": 0.0,
+            "frequency_skew": 0.0,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          }
+        ],
+        "skip_reason": "",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-143c5871-11b4-4cfc-b1d7-21014e48152f",
+        "queries": [
+          "Background Check stock music"
+        ],
+        "pages": [
+          {
+            "title": "Background Check — Atomica Music album",
+            "url": "https://atomicamusic.com/albums/cat1278"
+          },
+          {
+            "title": "CAT1278 Background Check — APL Publishing album",
+            "url": "https://aplpublishing.com/albums/cat1278"
+          },
+          {
+            "title": "Background Check by David Robson - Royalty Free Music Download",
+            "url": "https://www.fesliyanstudios.com/royalty-free-music/download/background-check/2935"
+          },
+          {
+            "title": "Background Check by Various Artists: Listen on Audiomack",
+            "url": "https://audiomack.com/catapult-music/album/background-check"
+          },
+          {
+            "title": "Background Check — Motus Music album",
+            "url": "https://motus.music/albums/cat1278"
+          },
+          {
+            "title": "Background Check | Catapult Music｜Labels｜Groove Music Library",
+            "url": "https://www.groove-musicsearch.com/labels/detail/album/9516"
+          },
+          {
+            "title": "Telmore Musik - Background Check - Various Artists",
+            "url": "https://musik.telmore.dk/sang/372897103"
+          },
+          {
+            "title": "New release on our label Catapult Music: CAT1278 Background Check | Martin Häne",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7379904367417581568"
+          },
+          {
+            "title": "Beyond The Evidence | Background Check | Catapult Music｜Labels｜Groove Music Library",
+            "url": "https://groove-musicsearch.com/labels/detail/album/track/466544"
+          },
+          {
+            "title": "Background Inquiry - Royalty-Free Cinematic Music | Soundroll",
+            "url": "https://store.soundroll.com/tracks/background-inquiry/"
+          }
+        ],
+        "proposal": {
+          "title": "Background Check",
+          "artist": "David Robson",
+          "kind": "song"
+        },
+        "finish": "stop",
+        "video_checks": [],
+        "attempts": 1,
+        "source_checks": [
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/2022.10.16-rev-17-pt-i-background-check-on-babylon",
+            "title": "2022.10.16 Rev 17 Pt I \" Background Check On Babylon\"",
+            "creator": "Evergreen Community Church",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/uxequra8dihzrsblx7loexc82qppharbitmfq5ol",
+            "title": "What do IT companies check in a background check?",
+            "creator": "My life as a programmer",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/c4l3xxyoarwb4rxantibbeys1cfkdnan0ltfsw2b",
+            "title": "Weird Web | 60 Background Check",
+            "creator": "2000 Tales: Tabletop Horror",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/speech-2_202507",
+            "title": "Trusted Criminal Background Check Companies | Africhecks",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/A63_20160223122223398",
+            "title": "Uber says it's sticking with its background check policy",
+            "creator": "Rob LaFrentz and Gillian McGhee",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/c2ooil8qlutg52rmd21slnfxfrmifts2qeikrnjk",
+            "title": "What looks bad on a background check?",
+            "creator": "My life as a programmer",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/pny8e1mwfjkomvaoytv8xivmkxzyjfsjypscvsnl",
+            "title": "Ep. 348 - The Boulder Shooter Passed His Background Check",
+            "creator": "Conservative Daily Podcast",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/nvfkbu8vjvk96u5va1mxc3snotdteienzvqktt1r",
+            "title": "#4971 - \"Portland Crisis: With 120 Vacancies, Only 3 Out Of 60 Applicants Pass Police Background Check\" With Martin Brodel",
+            "creator": "(URR NYC) Underground Railroad Radio NYC",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/zbbbhh0mokjcjtq2ffk3gjfgbmb4vksfdxef34rc",
+            "title": "Ep. 08 - This Isn't Just a Background Check Bill...",
+            "creator": "Conservative Daily Podcast",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "Internet Archive",
+            "url": "https://archive.org/details/waleg-house-committee-280c028c-2005-audio",
+            "title": "Washington State House of Representatives, Criminal Background Check Processes, Joint Task Force, 2005",
+            "creator": "Washington State Legislature",
+            "duration_ms": 0,
+            "kind": "audio",
+            "matched": false,
+            "reason": ""
+          },
+          {
+            "source": "atomicamusic.com",
+            "url": "https://atomicamusic.com/albums/cat1278",
+            "title": "Background Check",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "aplpublishing.com",
+            "url": "https://aplpublishing.com/albums/cat1278",
+            "title": "CAT1278 Background Check",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.fesliyanstudios.com",
+            "url": "https://www.fesliyanstudios.com/royalty-free-music/download/background-check/2935",
+            "title": "Background Check by David Robson - Royalty Free Music Download",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "audiomack.com",
+            "url": "https://audiomack.com/catapult-music/album/background-check",
+            "title": "Background Check by Various Artists: Listen on Audiomack",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "motus.music",
+            "url": "https://motus.music/albums/cat1278",
+            "title": "Background Check",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.groove-musicsearch.com",
+            "url": "https://www.groove-musicsearch.com/labels/detail/album/9516",
+            "title": "Background Check | Catapult Music｜Labels｜Groove Music Library",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "musik.telmore.dk",
+            "url": "https://musik.telmore.dk/sang/372897103",
+            "title": "Darkest Horizon af Rebecca Reid - Telmore Musik",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.linkedin.com",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7379904367417581568",
+            "title": "#productionmusic #publishing #musicbusiness #musicformedia #music #musicforfilm #musicfortv #business #composerlife #composer #producer #producerlife #composerlifestyle #suspense #drama #filmscore… | Martin Häne",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "groove-musicsearch.com",
+            "url": "https://groove-musicsearch.com/labels/detail/album/track/466544",
+            "title": "Beyond The Evidence | Background Check | Catapult Music｜Labels｜Groove Music Library",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "store.soundroll.com",
+            "url": "https://store.soundroll.com/tracks/background-inquiry/",
+            "title": "Background Inquiry – Cinematic music | Soundroll",
+            "creator": "",
+            "duration_ms": 105000,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "shazam_rust",
+        "agreement": "single_path",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "主多模态路径未确定（短音乐片段，未找到可核实的同一录音），采纳 Rust ShazamIO 路径识别结果「As Long As You're There - Page One Two Three」。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "短音乐片段，未找到可核实的同一录音",
+            "evidence_count": 6,
+            "top_url": "https://music.apple.com/hk/album/background-check/1808036643?i=1808036935&uo=4",
+            "notes": [
+              "iTunes · 20 条候选",
+              "MusicBrainz · 14 条候选",
+              "openai/gpt-oss-120b · 搜索 1 次 · 10 个页面",
+              "模型检索词 · Background Check David Robson",
+              "iTunes · 14 条候选",
+              "MusicBrainz · 14 条候选",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "partial",
+            "confidence": 72,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "As Long As You're There",
+              "artist": "Page One Two Three",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "Jazz",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "ShazamIO-Rust 短片段声纹命中（偏斜 0.00354，1 窗口共识，录音级识别）",
+            "evidence_count": 1,
+            "top_url": "https://www.shazam.com/track/623990344",
+            "notes": [
+              "ShazamIO-Rust · 命中 As Long As You're There - Page One Two Three（key 623990344，1 窗口共识，偏斜 0.00354）",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 0 条候选"
+            ]
+          }
+        ]
+      },
+      "status": "partial",
+      "tags": {
+        "title": "As Long As You're There",
+        "artist": "Page One Two Three",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "Jazz",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "Agent 裁决采纳 Rust ShazamIO 路径 · ShazamIO-Rust 短片段声纹命中（偏斜 0.00354，1 窗口共识，录音级识别）",
+      "evidence": [
+        {
+          "source": "ShazamIO-Rust",
+          "url": "https://www.shazam.com/track/623990344",
+          "tags": {
+            "title": "As Long As You're There",
+            "artist": "Page One Two Three",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "Jazz",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 29806,
+          "album_id": "",
+          "recording": "shazam:623990344",
+          "acoustic": true,
+          "rank": 132,
+          "reason": "ShazamIO-Rust 短片段声纹命中（偏斜 0.00354，1 窗口共识，录音级识别）"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/background-check/1808036643?i=1808036935&uo=4",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Theodore Shapiro",
+            "album": "Another Simple Favor (Original Motion Picture Soundtrack)",
+            "track": "11/28",
+            "disc": "1/1",
+            "date": "2025-05-02",
+            "genre": "原創音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 47478,
+          "album_id": "1808036643",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/8e93dc6b-55c5-47be-b252-2eff0314e904",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Theodore Shapiro",
+            "album": "Another Simple Favor: Original Motion Picture Soundtrack",
+            "track": "11/28",
+            "disc": "1",
+            "date": "2025-05-02",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 47478,
+          "album_id": "8e93dc6b-55c5-47be-b252-2eff0314e904",
+          "recording": "0eeb8637-a104-4b9a-b826-85fca35f9e20",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/ba6a5476-ce85-4c40-8ce6-1db27863bd82",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Logic",
+            "album": "Psychological",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2009-12-24",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 55000,
+          "album_id": "ba6a5476-ce85-4c40-8ce6-1db27863bd82",
+          "recording": "619854be-5434-4246-811a-568ba72dbbdd",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/0b47b5c8-0104-4014-9f03-028f9cc81f41",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Logic",
+            "album": "Psychological",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2009",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 57000,
+          "album_id": "0b47b5c8-0104-4014-9f03-028f9cc81f41",
+          "recording": "619854be-5434-4246-811a-568ba72dbbdd",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/3f0ee1a7-09ee-4774-8f43-b0dba2c9aaaf",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Stephen Gallagher",
+            "album": "The Sorrows (Original Motion Picture Soundtrack)",
+            "track": "7/17",
+            "disc": "1",
+            "date": "2013-04-11",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 59876,
+          "album_id": "3f0ee1a7-09ee-4774-8f43-b0dba2c9aaaf",
+          "recording": "f4411d7d-eea5-4626-9aee-93a069ec3195",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/background-check/1788187915?i=1788187918&uo=4",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Atman True",
+            "album": "Background",
+            "track": "1/8",
+            "disc": "1/1",
+            "date": "2024-12-28",
+            "genre": "電子音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 71099,
+          "album_id": "1788187915",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 14 条候选",
+        "openai/gpt-oss-120b · 搜索 1 次 · 10 个页面",
+        "模型检索词 · Background Check David Robson",
+        "iTunes · 14 条候选",
+        "MusicBrainz · 14 条候选",
+        "ShazamIO-Rust · 命中 As Long As You're There - Page One Two Three（key 623990344，1 窗口共识，偏斜 0.00354）",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 0 条候选",
+        "裁决 · winner=shazam_rust · agreement=single_path · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "f72d6f4329c7aeb5cf80669fd40f2c3c19ff15fbae04334d116f08faa750d3e6",
+      "name": "Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+      "tags": {
+        "title": "Burn It All Down (ft. PVRIS) | Worlds 2021 - League of Legends",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 212114,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "81b5c5bd4f9e628b8ad42d50213514cbdf5bdbd9e8da45416173958016ec97c6",
+        "seconds": 212,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          24,
+          98,
+          171
+        ],
+        "events": [
+          [
+            "Music",
+            0.7833
+          ],
+          [
+            "Speech",
+            0.0272
+          ],
+          [
+            "Pop music",
+            0.0252
+          ],
+          [
+            "Music of Asia",
+            0.0215
+          ],
+          [
+            "Singing",
+            0.0183
+          ]
+        ],
+        "music": 0.7833,
+        "speech": 0.0272,
+        "singing": 0.0183,
+        "silence": 0.0002,
+        "language": "",
+        "speech_tokens": 50,
+        "transcript_status": "low_signal",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "matched",
+        "track_key": "585931701",
+        "title": "Burn It All Down",
+        "artist": "League of Legends Music & PVRIS",
+        "album": "Burn It All Down - Single",
+        "label": "Riot Games",
+        "released": "2021",
+        "genre": "Dance",
+        "isrc": "QZH6S1900404",
+        "artist_id": "960030338",
+        "apple_track_id": "1833372825",
+        "signature_ms": 12000,
+        "best_offset_ms": 100033,
+        "windows_probed": 1,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 1,
+        "time_skew": -2.8014183e-6,
+        "frequency_skew": 0.0,
+        "url": "https://www.shazam.com/track/585931701",
+        "apple_music_url": "https://music.apple.com/hk/album/burn-it-all-down/1833372824",
+        "spotify_uri": "spotify:search:Burn%20It%20All%20Down%20League%20of%20Legends%20Music",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/585931701/youtube/video?q=League+of+Legends+Music+%26+PVRIS+%22Burn+It+All+Down%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/4e/62/ac4e6215-cb01-9bf4-3bdf-313e7d7f69b4/00198704672439_Cover.jpg/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:Burn%20It%20All%20Down%20League%20of%20Legends%20Music"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27Burn+It+All+Down%27%20artist%3A%27League+of+Legends+Music++PVRIS%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 100033,
+            "signature_ms": 12000,
+            "rms": 0.0974,
+            "status": "matched",
+            "track_key": "585931701",
+            "title": "Burn It All Down",
+            "artist": "League of Legends Music & PVRIS",
+            "match_count": 1,
+            "time_skew": -2.8014183e-6,
+            "frequency_skew": 0.0,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          }
+        ],
+        "skip_reason": "",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-63479f96-6ab2-4949-8e90-6ce9a7c09570",
+        "queries": [
+          "Burn It All Down ft. PVRIS Worlds 2021 League of Legends"
+        ],
+        "pages": [
+          {
+            "title": "Burn It All Down (ft. PVRIS) | Worlds 2021 - League of Legends",
+            "url": "https://www.youtube.com/watch?v=1Z6CHioIn3s"
+          },
+          {
+            "title": "Stream Burn It All Down by League of Legends | Listen online for free on SoundCloud",
+            "url": "https://soundcloud.com/leagueoflegends/burn-it-all-down"
+          },
+          {
+            "title": "Burn It All Down - song and lyrics by League of Legends, PVRIS | Spotify",
+            "url": "https://open.spotify.com/track/4Xf9GooVicwy15aJakqVHH"
+          },
+          {
+            "title": "League of Legends’ Worlds song for 2021 is ‘Burn it All Down’ by Pvris",
+            "url": "https://www.polygon.com/22700245/league-of-legends-world-song-burn-it-all-down-video-players/"
+          },
+          {
+            "title": "Riot premieres Worlds 2021 official song 'Burn It All Down'",
+            "url": "https://dotesports.com/league-of-legends/news/riot-premieres-worlds-2021-official-song-burn-it-all-down"
+          }
+        ],
+        "proposal": {
+          "title": "Burn It All Down",
+          "artist": "PVRIS",
+          "kind": "song"
+        },
+        "finish": "stop",
+        "video_checks": [
+          {
+            "title": "Burn It All Down (ft. PVRIS) | Worlds 2021 - League of Legends",
+            "url": "https://www.youtube.com/watch?v=1Z6CHioIn3s",
+            "seconds": 212,
+            "channel": "League of Legends",
+            "published": "2021-09-28"
+          }
+        ],
+        "attempts": 1,
+        "source_checks": [
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=1Z6CHioIn3s",
+            "title": "Burn It All Down (ft. PVRIS) | Worlds 2021 - League of Legends",
+            "creator": "",
+            "duration_ms": 212000,
+            "kind": "page",
+            "matched": true,
+            "reason": "标题和时长吻合"
+          },
+          {
+            "source": "soundcloud.com",
+            "url": "https://soundcloud.com/leagueoflegends/burn-it-all-down",
+            "title": "Burn It All Down",
+            "creator": "",
+            "duration_ms": 201000,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "open.spotify.com",
+            "url": "https://open.spotify.com/track/4Xf9GooVicwy15aJakqVHH",
+            "title": "Burn It All Down",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.polygon.com",
+            "url": "https://www.polygon.com/22700245/league-of-legends-world-song-burn-it-all-down-video-players/",
+            "title": "League of Legends has a new song and animated hype video for Worlds 2021",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "consensus",
+        "agreement": "agree",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "两条歌曲识别路径均指向「Burn It All Down - League of Legends Music & PVRIS」，交叉验证一致并安全融合补充字段。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "partial",
+            "confidence": 85,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "Burn It All Down",
+              "artist": "League of Legends Music & PVRIS",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "视频页与本地时长差 0.11 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本",
+            "evidence_count": 6,
+            "top_url": "https://music.apple.com/hk/album/burn-it-all-down/1833372824?i=1833372825&uo=4",
+            "notes": [
+              "iTunes · 4 条候选",
+              "MusicBrainz · HTTP 503",
+              "openai/gpt-oss-120b · 搜索 1 次 · 5 个页面",
+              "模型检索词 · Burn It All Down PVRIS",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 18 条候选",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "partial",
+            "confidence": 82,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "Burn It All Down",
+              "artist": "League of Legends Music & PVRIS",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "Dance",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": "QZH6S1900404"
+            },
+            "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 10.27 秒，可能为视频/单曲版）",
+            "evidence_count": 1,
+            "top_url": "https://www.shazam.com/track/585931701",
+            "notes": [
+              "ShazamIO-Rust · 命中 Burn It All Down - League of Legends Music & PVRIS（key 585931701，1 窗口共识，偏斜 0.00000）",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 0 条候选"
+            ]
+          }
+        ]
+      },
+      "status": "partial",
+      "tags": {
+        "title": "Burn It All Down",
+        "artist": "League of Legends Music & PVRIS",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "Dance",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": "QZH6S1900404"
+      },
+      "reason": "双路径一致（主多模态路径 + Rust ShazamIO）· 视频页与本地时长差 0.11 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本",
+      "evidence": [
+        {
+          "source": "ShazamIO-Rust",
+          "url": "https://www.shazam.com/track/585931701",
+          "tags": {
+            "title": "Burn It All Down",
+            "artist": "League of Legends Music & PVRIS",
+            "album": "Burn It All Down - Single",
+            "track": "",
+            "disc": "",
+            "date": "2021",
+            "genre": "Dance",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": "QZH6S1900404"
+          },
+          "ms": 201840,
+          "album_id": "",
+          "recording": "shazam:585931701",
+          "acoustic": true,
+          "rank": 142,
+          "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 10.27 秒，可能为视频/单曲版）"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/burn-it-all-down/1833372824?i=1833372825&uo=4",
+          "tags": {
+            "title": "Burn It All Down",
+            "artist": "League of Legends Music & PVRIS",
+            "album": "Burn It All Down - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2021-09-28",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 201840,
+          "album_id": "1833372824",
+          "recording": "",
+          "acoustic": false,
+          "rank": 110,
+          "reason": "视频页与本地时长差 0.11 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/75ea3e54-4e30-42d9-b6a0-b215e572cb49",
+          "tags": {
+            "title": "Burn It All Down",
+            "artist": "VHS or Beta",
+            "album": "Burn It All Down",
+            "track": "B2",
+            "disc": "1",
+            "date": "2007",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 217000,
+          "album_id": "75ea3e54-4e30-42d9-b6a0-b215e572cb49",
+          "recording": "9b7a0c45-02fd-4864-a807-51ed06f8b96f",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/burn-it-all-down-denzel-curry-remix/1833372737?i=1833372738&uo=4",
+          "tags": {
+            "title": "Burn It All Down (Denzel Curry Remix)",
+            "artist": "League of Legends Music, PVRIS & Denzel Curry",
+            "album": "Burn It All Down (Denzel Curry Remix) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2021-10-19",
+            "genre": "電子音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 215122,
+          "album_id": "1833372737",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/burn-it-all-down-denzel-curry-remix/1833968002?i=1833968007&uo=4",
+          "tags": {
+            "title": "Burn It All Down (Denzel Curry Remix)",
+            "artist": "League of Legends Music & PVRIS",
+            "album": "Burn It All Down (Remix EP) - Single",
+            "track": "3/3",
+            "disc": "1/1",
+            "date": "2021-10-19",
+            "genre": "電子音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "League of Legends Music",
+            "isrc": ""
+          },
+          "ms": 215122,
+          "album_id": "1833968002",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/empty/1714828199?i=1714828209&uo=4",
+          "tags": {
+            "title": "Empty",
+            "artist": "PVRIS",
+            "album": "White Noise (Deluxe Version)",
+            "track": "2/13",
+            "disc": "1/1",
+            "date": "2014-11-04",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 208219,
+          "album_id": "1714828199",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/empty/1798499364?i=1798499374&uo=4",
+          "tags": {
+            "title": "Empty",
+            "artist": "PVRIS",
+            "album": "White Noise (10 Year Anniversary Edition)",
+            "track": "2/17",
+            "disc": "1/1",
+            "date": "2014-11-04",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 208219,
+          "album_id": "1798499364",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 4 条候选",
+        "MusicBrainz · HTTP 503",
+        "openai/gpt-oss-120b · 搜索 1 次 · 5 个页面",
+        "模型检索词 · Burn It All Down PVRIS",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 18 条候选",
+        "ShazamIO-Rust · 命中 Burn It All Down - League of Legends Music & PVRIS（key 585931701，1 窗口共识，偏斜 0.00000）",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 0 条候选",
+        "裁决 · winner=consensus · agreement=agree · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "be34d207d7e8f4ee33a463126ee1d1100a30d05cc4372f1b5f0566925bf708ad",
+      "name": "Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+      "tags": {
+        "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 218096,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "40702e2cd608c71f8b38f60d3599a1dbff40a31b3a3c93f0ea416c08b975c8be",
+        "seconds": 218,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          25,
+          101,
+          176
+        ],
+        "events": [
+          [
+            "Music",
+            0.878
+          ],
+          [
+            "Electronic music",
+            0.0422
+          ],
+          [
+            "Dubstep",
+            0.0388
+          ],
+          [
+            "Drum and bass",
+            0.0344
+          ],
+          [
+            "Independent music",
+            0.0232
+          ]
+        ],
+        "music": 0.878,
+        "speech": 0.0006,
+        "singing": 0.015,
+        "silence": 0.0002,
+        "language": "",
+        "speech_tokens": 0,
+        "transcript_status": "no_voice",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "matched",
+        "track_key": "594439710",
+        "title": "Die For You",
+        "artist": "VALORANT Music & Grabbitz",
+        "album": "Die For You - Single",
+        "label": "Riot Games",
+        "released": "2021",
+        "genre": "Dance",
+        "isrc": "QZH6S1900411",
+        "artist_id": "1572239459",
+        "apple_track_id": "1833372290",
+        "signature_ms": 12000,
+        "best_offset_ms": 103029,
+        "windows_probed": 1,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 1,
+        "time_skew": 0.000042557716,
+        "frequency_skew": 0.0,
+        "url": "https://www.shazam.com/track/594439710",
+        "apple_music_url": "https://music.apple.com/hk/album/die-for-you/1833372288",
+        "spotify_uri": "spotify:search:Die%20For%20You%20VALORANT%20Music",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/594439710/youtube/video?q=VALORANT+Music+%26+Grabbitz+%22Die+For+You%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9f/04/079f04c1-d7a6-e055-7b90-d8ec0a3dafb8/00198704675294_Cover.jpg/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:Die%20For%20You%20VALORANT%20Music"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27Die+For+You%27%20artist%3A%27VALORANT+Music++Grabbitz%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 103029,
+            "signature_ms": 12000,
+            "rms": 0.328,
+            "status": "matched",
+            "track_key": "594439710",
+            "title": "Die For You",
+            "artist": "VALORANT Music & Grabbitz",
+            "match_count": 1,
+            "time_skew": 0.000042557716,
+            "frequency_skew": 0.0,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          }
+        ],
+        "skip_reason": "",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-5ddf4d2c-f731-4e25-a70b-475c1012f9b4",
+        "queries": [
+          "Die For You ft. Grabbitz Official Music Video VALORANT Champions 2021"
+        ],
+        "pages": [
+          {
+            "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+            "url": "https://www.youtube.com/watch?v=h7MYJghRWt0"
+          },
+          {
+            "title": "Lore:DIE FOR YOU",
+            "url": "https://wiki.playvalorant.com/en-us/Lore:DIE_FOR_YOU"
+          },
+          {
+            "title": "Die For You ft. Grabbitz | Tracy Fu",
+            "url": "https://www.tracyfu.com/die-for-you"
+          },
+          {
+            "title": "Die For You ft. Grabbitz | VALORANT Champions 2021 – IGOR_PIWOWARCZYK",
+            "url": "https://igorpiw.com/portfolio/die-for-you/"
+          }
+        ],
+        "proposal": {
+          "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+          "artist": "K/DA",
+          "kind": "video"
+        },
+        "finish": "stop",
+        "video_checks": [
+          {
+            "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+            "url": "https://www.youtube.com/watch?v=h7MYJghRWt0",
+            "seconds": 218,
+            "channel": "VALORANT",
+            "published": "2021-11-22"
+          }
+        ],
+        "attempts": 1,
+        "source_checks": [
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=h7MYJghRWt0",
+            "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+            "creator": "",
+            "duration_ms": 218000,
+            "kind": "page",
+            "matched": true,
+            "reason": "标题和时长吻合"
+          },
+          {
+            "source": "wiki.playvalorant.com",
+            "url": "https://wiki.playvalorant.com/en-us/Lore:DIE_FOR_YOU",
+            "title": "Lore:DIE FOR YOU - VALORANT Wiki",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.tracyfu.com",
+            "url": "https://www.tracyfu.com/die-for-you",
+            "title": "Die For You ft. Grabbitz | Tracy Fu",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "igorpiw.com",
+            "url": "https://igorpiw.com/portfolio/die-for-you/",
+            "title": "Die For You ft. Grabbitz | VALORANT Champions 2021 &#8211; IGOR_PIWOWARCZYK",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "consensus",
+        "agreement": "agree",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "两条歌曲识别路径均指向「Die For You - VALORANT Music & Grabbitz」，交叉验证一致并安全融合补充字段。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "partial",
+            "confidence": 85,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "Die For You",
+              "artist": "VALORANT Music & Grabbitz",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "视频页与本地时长差 0.10 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本",
+            "evidence_count": 6,
+            "top_url": "https://music.apple.com/hk/album/die-for-you/1833372288?i=1833372290&uo=4",
+            "notes": [
+              "iTunes · 4 条候选",
+              "MusicBrainz · HTTP 503",
+              "openai/gpt-oss-120b · 搜索 1 次 · 4 个页面",
+              "模型检索词 · Die For You Grabbitz",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 21 条候选",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "partial",
+            "confidence": 82,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "Die For You",
+              "artist": "VALORANT Music & Grabbitz",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "Dance",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": "QZH6S1900411"
+            },
+            "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 5.17 秒，可能为视频/单曲版）",
+            "evidence_count": 1,
+            "top_url": "https://www.shazam.com/track/594439710",
+            "notes": [
+              "ShazamIO-Rust · 命中 Die For You - VALORANT Music & Grabbitz（key 594439710，1 窗口共识，偏斜 0.00004）",
+              "iTunes · 10 条候选",
+              "MusicBrainz · 0 条候选"
+            ]
+          }
+        ]
+      },
+      "status": "partial",
+      "tags": {
+        "title": "Die For You",
+        "artist": "VALORANT Music & Grabbitz",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "Dance",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": "QZH6S1900411"
+      },
+      "reason": "双路径一致（主多模态路径 + Rust ShazamIO）· 视频页与本地时长差 0.10 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本",
+      "evidence": [
+        {
+          "source": "ShazamIO-Rust",
+          "url": "https://www.shazam.com/track/594439710",
+          "tags": {
+            "title": "Die For You",
+            "artist": "VALORANT Music & Grabbitz",
+            "album": "Die For You - Single",
+            "track": "",
+            "disc": "",
+            "date": "2021",
+            "genre": "Dance",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": "QZH6S1900411"
+          },
+          "ms": 212927,
+          "album_id": "",
+          "recording": "shazam:594439710",
+          "acoustic": true,
+          "rank": 142,
+          "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 5.17 秒，可能为视频/单曲版）"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you/1833372288?i=1833372290&uo=4",
+          "tags": {
+            "title": "Die For You",
+            "artist": "VALORANT Music & Grabbitz",
+            "album": "Die For You - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2021-11-22",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 212927,
+          "album_id": "1833372288",
+          "recording": "",
+          "acoustic": false,
+          "rank": 110,
+          "reason": "视频页与本地时长差 0.10 秒 · 曲名、参与艺人与音乐目录一致，保留视频版本"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/c428bda7-a94d-441b-8f59-25cdcaf8c08c",
+          "tags": {
+            "title": "At Night (Grabbitz remix)",
+            "artist": "3LAU & Shaun Frank",
+            "album": "At Night (Remixes)",
+            "track": "4/4",
+            "disc": "1",
+            "date": "2020-07-24",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 218710,
+          "album_id": "c428bda7-a94d-441b-8f59-25cdcaf8c08c",
+          "recording": "7b96590b-8219-4e47-8d82-5bddc83149ab",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "版本线索不一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/the-fate-of-ophelia/6819818261?i=6819818481&uo=4",
+          "tags": {
+            "title": "The Fate of Ophelia",
+            "artist": "Our Last Night",
+            "album": "The Fate of Ophelia - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2025-11-14",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 217863,
+          "album_id": "6819818261",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/hero-pt-ii/6815180947?i=6815180948&uo=4",
+          "tags": {
+            "title": "Hero Pt. II",
+            "artist": "Grabbitz",
+            "album": "Hero Pt. II - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2024-10-31",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 216000,
+          "album_id": "6815180947",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/hero-pt-ii/6815152395?i=6815152396&uo=4",
+          "tags": {
+            "title": "Hero Pt. II",
+            "artist": "Grabbitz",
+            "album": "Big Epic Nothing",
+            "track": "1/11",
+            "disc": "1/1",
+            "date": "2024-10-31",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 216000,
+          "album_id": "6815152395",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you/1833131982?i=1833132377&uo=4",
+          "tags": {
+            "title": "Die For You",
+            "artist": "VALORANT Music & Grabbitz",
+            "album": "VALORANT Sounds, Vol. 1",
+            "track": "10/12",
+            "disc": "1/1",
+            "date": "2021-11-22",
+            "genre": "流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "VALORANT Music",
+            "isrc": ""
+          },
+          "ms": 212927,
+          "album_id": "1833131982",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 4 条候选",
+        "MusicBrainz · HTTP 503",
+        "openai/gpt-oss-120b · 搜索 1 次 · 4 个页面",
+        "模型检索词 · Die For You Grabbitz",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 21 条候选",
+        "ShazamIO-Rust · 命中 Die For You - VALORANT Music & Grabbitz（key 594439710，1 窗口共识，偏斜 0.00004）",
+        "iTunes · 10 条候选",
+        "MusicBrainz · 0 条候选",
+        "裁决 · winner=consensus · agreement=agree · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "9c400f7837ec3e1024059642170360c585dfaf8a2ff814b6b8e6a8d6f64110bc",
+      "name": "MetaLabz.gg  Space.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\MetaLabz.gg  Space.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 1839840,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 48000,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "eeca55fdc54ff5fbd73e8db5fe1cfa623f13ef86d169ec0e4bc7c304991afe41",
+        "seconds": 1840,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "speech",
+        "at_seconds": [
+          0,
+          455,
+          911,
+          1367,
+          1731
+        ],
+        "events": [
+          [
+            "Speech",
+            0.7012
+          ],
+          [
+            "Silence",
+            0.2669
+          ],
+          [
+            "Narration, monologue",
+            0.0112
+          ],
+          [
+            "Speech synthesizer",
+            0.0103
+          ],
+          [
+            "Pig",
+            0.0032
+          ]
+        ],
+        "music": 0.0003,
+        "speech": 0.7012,
+        "singing": 0.0,
+        "silence": 0.2669,
+        "language": "en",
+        "speech_tokens": 50,
+        "transcript_status": "decoded",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "skipped_non_music",
+        "track_key": "",
+        "title": "",
+        "artist": "",
+        "album": "",
+        "label": "",
+        "released": "",
+        "genre": "",
+        "isrc": "",
+        "artist_id": "",
+        "apple_track_id": "",
+        "signature_ms": 0,
+        "best_offset_ms": 0,
+        "windows_probed": 0,
+        "consensus_votes": 0,
+        "distinct_tracks": 0,
+        "match_count": 0,
+        "time_skew": 0.0,
+        "frequency_skew": 0.0,
+        "url": "",
+        "apple_music_url": "",
+        "spotify_uri": "",
+        "youtube_link": "",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [],
+        "warnings": [],
+        "windows": [],
+        "skip_reason": "本机内容识别为 speech（非音乐曲目），跳过 Shazam 声纹识别",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-0f88e028-3e1d-4f4a-aee3-357a92a1a231",
+        "queries": [
+          "MetaLabz.gg Space",
+          "\"MetaLabz\" \"Space\" music"
+        ],
+        "pages": [
+          {
+            "title": "Spaces hosted by @Meta_labz",
+            "url": "https://spacesdashboard.com/u/Meta_labz"
+          },
+          {
+            "title": "Live chat with  @Meta_labz by @Meta_labz",
+            "url": "https://spacesdashboard.com/space/1dRJZlQkbrMKB/live-chat-with-at-meta-labz"
+          },
+          {
+            "title": "Meta Monday! by @Meta_labz",
+            "url": "https://spacesdashboard.com/space/1dRKZlZWMpMJB/meta-monday"
+          },
+          {
+            "title": "MetaLabz - Web3 Development Agency",
+            "url": "https://www.metalabz.gg/"
+          },
+          {
+            "title": "MetaMonday MBC update by @Meta_labz",
+            "url": "https://spacesdashboard.com/space/1YqKDqezoNzGV/metamonday-mbc-update"
+          },
+          {
+            "title": "Telegram: Contact @MetaBusdCoin",
+            "url": "https://t.me/MetaBusdCoin"
+          },
+          {
+            "title": "MetaLabz.gg — Discord member count & stats · GuildRegister",
+            "url": "https://guildregister.com/guild/913264078078759014"
+          },
+          {
+            "title": "MetaLabz.gg Discord Server Invite · 755 members · Disdex",
+            "url": "https://disdex.io/server/913264078078759014"
+          },
+          {
+            "title": "MetaLabz - Couch Sky",
+            "url": "https://couchsky.app/u/metalabz.bsky.social"
+          },
+          {
+            "title": "MetaLabz | Boda Docs",
+            "url": "https://boda-token.gitbook.io/boda-docs/tokens-whitelisted-on-bodaswap/metalabz"
+          },
+          {
+            "title": "MetaCaptain",
+            "url": "https://nitter.gq/Meta_Captain_"
+          },
+          {
+            "title": "darksol Farcaster Profile - Web3.bio",
+            "url": "https://web3.bio/darksol.farcaster"
+          },
+          {
+            "title": "Spaces hosted by @Meta_Captain_",
+            "url": "https://spacesdashboard.com/u/Meta_Captain_"
+          },
+          {
+            "title": "Kush Kriminals Crypto: NFT Project, Price and Review - Pointed Editorial",
+            "url": "https://pointededitorial.com/kush-kriminals-crypto/"
+          },
+          {
+            "title": "Sam Humphries",
+            "url": "https://linkedin.com/in/samhumphries"
+          }
+        ],
+        "proposal": {
+          "title": "Space",
+          "artist": "",
+          "kind": "song"
+        },
+        "finish": "stop",
+        "video_checks": [],
+        "attempts": 2,
+        "source_checks": [
+          {
+            "source": "t.me",
+            "url": "https://t.me/MetaBusdCoin",
+            "title": "MetaLabz.gg",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "guildregister.com",
+            "url": "https://guildregister.com/guild/913264078078759014",
+            "title": "MetaLabz.gg — Discord member count & stats",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "disdex.io",
+            "url": "https://disdex.io/server/913264078078759014",
+            "title": "MetaLabz.gg · 755 members",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "couchsky.app",
+            "url": "https://couchsky.app/u/metalabz.bsky.social",
+            "title": "Couch Sky",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "nitter.gq",
+            "url": "https://nitter.gq/Meta_Captain_",
+            "title": "MetaCaptain (@Meta_Captain_)",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "web3.bio",
+            "url": "https://web3.bio/darksol.farcaster",
+            "title": "darksol Farcaster Profile",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "linkedin.com",
+            "url": "https://linkedin.com/in/samhumphries",
+            "title": "Checking your browser - reCAPTCHA",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "none",
+        "agreement": "none",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "双路径均未产出可用标签。主路径：采样以语音为主，无法确定具体节目、场次或说话者；Shazam 路径：本机内容识别为 speech（非音乐曲目），跳过 Shazam 声纹识别。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "采样以语音为主，无法确定具体节目、场次或说话者",
+            "evidence_count": 6,
+            "top_url": "https://musicbrainz.org/release/5e83ec0d-33a0-4ceb-897d-c6f0678075ba",
+            "notes": [
+              "iTunes · 0 条候选",
+              "MusicBrainz · 15 条候选",
+              "openai/gpt-oss-120b · 搜索 2 次 · 15 个页面",
+              "模型检索词 · Space",
+              "iTunes · 20 条候选",
+              "MusicBrainz · 14 条候选",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "skipped",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "本机内容识别为 speech（非音乐曲目），跳过 Shazam 声纹识别",
+            "evidence_count": 0,
+            "top_url": "",
+            "notes": [
+              "ShazamIO-Rust · 本机内容识别为 speech（非音乐曲目），跳过 Shazam 声纹识别"
+            ]
+          }
+        ]
+      },
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "采样以语音为主，无法确定具体节目、场次或说话者",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/5e83ec0d-33a0-4ceb-897d-c6f0678075ba",
+          "tags": {
+            "title": "Space to Space",
+            "artist": "Ken Martin",
+            "album": "Electra",
+            "track": "1/5",
+            "disc": "1",
+            "date": "2019-03-03",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1374990,
+          "album_id": "5e83ec0d-33a0-4ceb-897d-c6f0678075ba",
+          "recording": "5be88486-d112-4757-85fa-c8aa93915429",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E9%82%A3%E8%A3%A1%E6%B2%92%E6%9C%89%E6%88%91/957362587?i=957362624&uo=4",
+          "tags": {
+            "title": "那裡沒有我",
+            "artist": "HUSH",
+            "album": "Everyone's Gonna Miss You",
+            "track": "18/18",
+            "disc": "1/1",
+            "date": "2015-01-16",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 326655,
+          "album_id": "957362587",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/c42a48de-8bf8-44c9-8baa-98292b359237",
+          "tags": {
+            "title": "Space On Space",
+            "artist": "Michael Cosmic",
+            "album": "Cosmic Paradise - Peace In The World - Cosmic Records",
+            "track": "3/4",
+            "disc": "1",
+            "date": "2017",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1305000,
+          "album_id": "c42a48de-8bf8-44c9-8baa-98292b359237",
+          "recording": "1d3f6aa4-02eb-410a-bf7d-23db12ab4dff",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b8a7e842-aa90-4d79-ade9-14b84d1bc3b3",
+          "tags": {
+            "title": "Space on Space",
+            "artist": "Hüseyin Ertunç Trio",
+            "album": "Mûsikî",
+            "track": "B",
+            "disc": "1",
+            "date": "1974",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1245000,
+          "album_id": "b8a7e842-aa90-4d79-ade9-14b84d1bc3b3",
+          "recording": "fbead882-0185-42ba-8627-583c737d2468",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b5528d7f-3f40-45a3-8447-b84b8d6b473b",
+          "tags": {
+            "title": "space in space",
+            "artist": "sevenism",
+            "album": "sporal loops",
+            "track": "4/7",
+            "disc": "1",
+            "date": "2023-09-01",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1102670,
+          "album_id": "b5528d7f-3f40-45a3-8447-b84b8d6b473b",
+          "recording": "9c51fdc9-763b-43a2-af95-08157ccd32c0",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/c6dd9cfa-1636-47a2-a4a6-2ce1c1f56048",
+          "tags": {
+            "title": "Space Within Space",
+            "artist": "Ken Martin",
+            "album": "Abstracts",
+            "track": "5/7",
+            "disc": "1",
+            "date": "2018-12-01",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 522837,
+          "album_id": "c6dd9cfa-1636-47a2-a4a6-2ce1c1f56048",
+          "recording": "1996f099-d42d-415f-bccc-b9d9b92b10e0",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 0 条候选",
+        "MusicBrainz · 15 条候选",
+        "openai/gpt-oss-120b · 搜索 2 次 · 15 个页面",
+        "模型检索词 · Space",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 14 条候选",
+        "ShazamIO-Rust · 本机内容识别为 speech（非音乐曲目），跳过 Shazam 声纹识别",
+        "裁决 · winner=none · agreement=none · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "1c4ce226fb3fed593950fa3a693fd7d491632a83ff5849bcc67572defd1be8d6",
+      "name": "POP STARS.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\POP STARS.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 202945,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "c5504415aaed4c879f6ed68467611163cfed8eaa22fd569e80c16283559275fc",
+        "seconds": 203,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "music",
+        "at_seconds": [
+          23,
+          93,
+          162
+        ],
+        "events": [
+          [
+            "Music",
+            0.8714
+          ],
+          [
+            "Pop music",
+            0.0495
+          ],
+          [
+            "Electronic music",
+            0.027
+          ],
+          [
+            "Dubstep",
+            0.0238
+          ],
+          [
+            "Exciting music",
+            0.0229
+          ]
+        ],
+        "music": 0.8714,
+        "speech": 0.0026,
+        "singing": 0.0157,
+        "silence": 0.0001,
+        "language": "",
+        "speech_tokens": 0,
+        "transcript_status": "no_voice",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "matched",
+        "track_key": "444379383",
+        "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+        "artist": "K/DA, Madison Beer & i-dle",
+        "album": "POP/STARS (feat. Jaira Burns & League of Legends Music) - Single",
+        "label": "Riot Games",
+        "released": "2018",
+        "genre": "K-Pop",
+        "isrc": "NLRD51859885",
+        "artist_id": "1439420229",
+        "apple_track_id": "1831861474",
+        "signature_ms": 12000,
+        "best_offset_ms": 95448,
+        "windows_probed": 1,
+        "consensus_votes": 1,
+        "distinct_tracks": 1,
+        "match_count": 2,
+        "time_skew": 0.00001859665,
+        "frequency_skew": -0.00004029274,
+        "url": "https://www.shazam.com/track/444379383",
+        "apple_music_url": "https://music.apple.com/hk/album/pop-stars-feat-jaira-burns-league-of-legends-music/1831861471",
+        "spotify_uri": "spotify:search:POP%2FSTARS%20%28feat.%20Jaira%20Burns%20%26%20League%20of%20Legends%20Music%29%20K%2FDA",
+        "youtube_link": "https://cdn.shazam.com/video/v3/-/GB/iphone/444379383/youtube/video?q=K%2FDA%2C+Madison+Beer+%26+i-dle+%22POP%2FSTARS+%28feat.+Jaira+Burns+%26+League+of+Legends+Music%29%22",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/f8/8a/93f88a32-342c-b650-ef1c-ebc1c9f804c3/00198704643309_Cover.jpg/400x400cc.jpg",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [
+          {
+            "caption": "Open in Spotify",
+            "provider_type": "SPOTIFY",
+            "uri": "spotify:search:POP%2FSTARS%20%28feat.%20Jaira%20Burns%20%26%20League%20of%20Legends%20Music%29%20K%2FDA"
+          },
+          {
+            "caption": "Open in Deezer",
+            "provider_type": "DEEZER",
+            "uri": "deezer-query://www.deezer.com/play?query=%7Btrack%3A%27POP%2FSTARS+%28feat.+Jaira+Burns++League+of+Legends+Music%29%27%20artist%3A%27K%2FDA%2C+Madison+Beer++i-dle%27%7D"
+          }
+        ],
+        "warnings": [],
+        "windows": [
+          {
+            "window_index": 0,
+            "offset_ms": 95448,
+            "signature_ms": 12000,
+            "rms": 0.2747,
+            "status": "matched",
+            "track_key": "444379383",
+            "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+            "artist": "K/DA, Madison Beer & i-dle",
+            "match_count": 2,
+            "time_skew": 0.00001859665,
+            "frequency_skew": -0.00004029274,
+            "retry_ms": null,
+            "rejected_reason": "",
+            "error": ""
+          }
+        ],
+        "skip_reason": "",
+        "error_kind": "",
+        "error": ""
+      },
+      "adjudication": {
+        "winner": "shazam_rust",
+        "agreement": "single_path",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "主多模态路径未确定（没有同时满足录音条件的候选），采纳 Rust ShazamIO 路径识别结果「POP/STARS (feat. Jaira Burns & League of Legends Music) - K/DA, Madison Beer & i-dle」。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "没有同时满足录音条件的候选",
+            "evidence_count": 6,
+            "top_url": "https://music.apple.com/hk/album/pop-stars-feat-tre-watson/1700752658?i=1700752837&uo=4",
+            "notes": [
+              "iTunes · 20 条候选",
+              "MusicBrainz · 11 条候选",
+              "Groq · HTTP 400",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "partial",
+            "confidence": 82,
+            "evidence_tier": 3,
+            "tags": {
+              "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+              "artist": "K/DA, Madison Beer & i-dle",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "K-Pop",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": "NLRD51859885"
+            },
+            "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 11.85 秒，可能为视频/单曲版）",
+            "evidence_count": 1,
+            "top_url": "https://www.shazam.com/track/444379383",
+            "notes": [
+              "ShazamIO-Rust · 命中 POP/STARS (feat. Jaira Burns & League of Legends Music) - K/DA, Madison Beer & i-dle（key 444379383，1 窗口共识，偏斜 0.00004）",
+              "iTunes · 5 条候选",
+              "MusicBrainz · HTTP 503"
+            ]
+          }
+        ]
+      },
+      "status": "partial",
+      "tags": {
+        "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+        "artist": "K/DA, Madison Beer & i-dle",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "K-Pop",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": "NLRD51859885"
+      },
+      "reason": "Agent 裁决采纳 Rust ShazamIO 路径 · ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 11.85 秒，可能为视频/单曲版）",
+      "evidence": [
+        {
+          "source": "ShazamIO-Rust",
+          "url": "https://www.shazam.com/track/444379383",
+          "tags": {
+            "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+            "artist": "K/DA, Madison Beer & i-dle",
+            "album": "POP/STARS (feat. Jaira Burns & League of Legends Music) - Single",
+            "track": "",
+            "disc": "",
+            "date": "2018",
+            "genre": "K-Pop",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": "NLRD51859885"
+          },
+          "ms": 191100,
+          "album_id": "",
+          "recording": "shazam:444379383",
+          "acoustic": true,
+          "rank": 142,
+          "reason": "ShazamIO-Rust 声纹命中并与 iTunes 曲目一致（时长差 11.85 秒，可能为视频/单曲版）"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars-feat-tre-watson/1700752658?i=1700752837&uo=4",
+          "tags": {
+            "title": "Pop/Stars (feat. Tre Watson)",
+            "artist": "Jonathan Young",
+            "album": "Young's Old Covers (2019-2021)",
+            "track": "7/50",
+            "disc": "1/1",
+            "date": "2021-12-14",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206309,
+          "album_id": "1700752658",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/ea9901d6-9ebd-4a4e-8a6c-1b6548fbc460",
+          "tags": {
+            "title": "Pop/Stars",
+            "artist": "Man on the Internet",
+            "album": "Pop/Stars",
+            "track": "1/1",
+            "disc": "1",
+            "date": "2021-03-17",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 194469,
+          "album_id": "ea9901d6-9ebd-4a4e-8a6c-1b6548fbc460",
+          "recording": "eb991a90-380d-41f8-80d1-ed77e43800cc",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars/1648267488?i=1648267500&uo=4",
+          "tags": {
+            "title": "Pop / Stars",
+            "artist": "Lollia",
+            "album": "Level 01",
+            "track": "12/13",
+            "disc": "1/1",
+            "date": "2019-08-23",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 197110,
+          "album_id": "1648267488",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars-feat-cristina-vee/1742109855?i=1742110129&uo=4",
+          "tags": {
+            "title": "Pop/Stars (feat. Cristina Vee)",
+            "artist": "RichaadEB",
+            "album": "Pop/Stars (feat. Cristina Vee) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2019-03-27",
+            "genre": "硬搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 193765,
+          "album_id": "1742109855",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars/1531287130?i=1531287135&uo=4",
+          "tags": {
+            "title": "Pop/Stars",
+            "artist": "Shin Giwon",
+            "album": "Kpop Piano #19",
+            "track": "5/10",
+            "disc": "1/1",
+            "date": "2020-09-17",
+            "genre": "New Age",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 192706,
+          "album_id": "1531287130",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars-from-league-of-legends-feat-rena/1486398205?i=1486398206&uo=4",
+          "tags": {
+            "title": "POP/STARS (From \"League of Legends\") [feat. Rena]",
+            "artist": "FalKKonE",
+            "album": "Intense Symphonic Metal Covers, Vol. 20",
+            "track": "1/18",
+            "disc": "1/1",
+            "date": "2019-11-05",
+            "genre": "金屬樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 192324,
+          "album_id": "1486398205",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 11 条候选",
+        "Groq · HTTP 400",
+        "ShazamIO-Rust · 命中 POP/STARS (feat. Jaira Burns & League of Legends Music) - K/DA, Madison Beer & i-dle（key 444379383，1 窗口共识，偏斜 0.00004）",
+        "iTunes · 5 条候选",
+        "MusicBrainz · HTTP 503",
+        "裁决 · winner=shazam_rust · agreement=single_path · deterministic_rules"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "f8e31e7aa49e3ecf1b74227e354a5e9049a4f715bbbc68c7153b652a2696d2ec",
+      "name": "cat1.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\cat1.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 262191,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "fingerprint": {
+        "status": "missing_key",
+        "sha256": "2ef0d9caccbb90a1865375a2e149860aef815011d1193252d9584faf70666722",
+        "seconds": 262,
+        "matches": 0,
+        "recordings": 0,
+        "top_score": null,
+        "ids": [],
+        "message": ""
+      },
+      "content": {
+        "status": "ok",
+        "kind": "animal",
+        "at_seconds": [
+          30,
+          123,
+          215
+        ],
+        "events": [
+          [
+            "Animal",
+            0.3795
+          ],
+          [
+            "Domestic animals, pets",
+            0.345
+          ],
+          [
+            "Cat",
+            0.3009
+          ],
+          [
+            "Meow",
+            0.1841
+          ],
+          [
+            "Speech",
+            0.1017
+          ]
+        ],
+        "music": 0.0027,
+        "speech": 0.1017,
+        "singing": 0.0015,
+        "silence": 0.0035,
+        "language": "",
+        "speech_tokens": 0,
+        "transcript_status": "no_voice",
+        "error": "",
+        "local_agreement": []
+      },
+      "shazam": {
+        "status": "skipped_non_music",
+        "track_key": "",
+        "title": "",
+        "artist": "",
+        "album": "",
+        "label": "",
+        "released": "",
+        "genre": "",
+        "isrc": "",
+        "artist_id": "",
+        "apple_track_id": "",
+        "signature_ms": 0,
+        "best_offset_ms": 0,
+        "windows_probed": 0,
+        "consensus_votes": 0,
+        "distinct_tracks": 0,
+        "match_count": 0,
+        "time_skew": 0.0,
+        "frequency_skew": 0.0,
+        "url": "",
+        "apple_music_url": "",
+        "spotify_uri": "",
+        "youtube_link": "",
+        "youtube_title": "",
+        "youtube_video_url": "",
+        "photo_url": "",
+        "has_lyrics": false,
+        "lyrics_lines": 0,
+        "lyrics_provider": "",
+        "providers": [],
+        "warnings": [],
+        "windows": [],
+        "skip_reason": "本机内容识别为 animal（非音乐曲目），跳过 Shazam 声纹识别",
+        "error_kind": "",
+        "error": ""
+      },
+      "research": {
+        "model": "openai/gpt-oss-120b",
+        "request_id": "chatcmpl-807c9235-75eb-4bd5-96bc-65cee405cbe6",
+        "queries": [
+          "cat meow field recording 4 minutes 22 seconds",
+          "cat sounds 4 minutes",
+          "cat meowing 4:22",
+          "262 seconds cat sound",
+          "cat meowing 4:22 archive.org"
+        ],
+        "pages": [
+          {
+            "title": "Freesound - Adult female cat - Perran Meow 2 by Sadiquecat",
+            "url": "https://freesound.org/people/Sadiquecat/sounds/814891/"
+          },
+          {
+            "title": "Cat Voices | Eye of Beloved",
+            "url": "https://eyeofbeloved.bandcamp.com/album/cat-voices"
+          },
+          {
+            "title": "Freesound - Cat purr meow.wav by mukuh",
+            "url": "https://freesound.org/people/mukuh/sounds/150099/"
+          },
+          {
+            "title": "Freesound - 00_cat(whole audio).wav by tovje_amma",
+            "url": "https://freesound.org/people/tovje_amma/sounds/461177/"
+          },
+          {
+            "title": "☊ Sound - Cat - Loki Quick Moan #animal #cat #field recording #meow...",
+            "url": "https://www.101soundboards.com/sounds/26887967-sound-cat-loki-quick-moan-animal-cat-field-recording-meow-moan-at-arctura"
+          },
+          {
+            "title": "Funny Cat Always Grumpy Kitty - Free Sound Effect | SoundSpool",
+            "url": "https://soundspool.com/sounds/funny-cat-always-grumpy-kitty"
+          },
+          {
+            "title": "Freesound - Mother cat and her six kittens, part 4 by TheHarmonicRainbow",
+            "url": "https://freesound.org/people/TheHarmonicRainbow/sounds/530038/"
+          },
+          {
+            "title": "🔊Maine Coon Cat Sounds (Meows, Chirps, Mrrps, Purr, Hiss, ASMR)🎶 - YouTube",
+            "url": "https://www.youtube.com/playlist?list=PLTiLErd10d7IdVJgQyN849RfPUlGuSbnc"
+          },
+          {
+            "title": "Cat Meowing | Animal Sounds with Peter Baeten",
+            "url": "https://www.youtube.com/watch?v=xpntGZMZYjw"
+          },
+          {
+            "title": "30 Free Cat Sound Effects · MP3 + AI Generator",
+            "url": "https://sonilo.com/royalty-free-sound-effects/cat"
+          },
+          {
+            "title": "Cat Meow Sounds — Angry Meowing & Bobcat Calls — Free Download",
+            "url": "https://sounddino.com/en/effects/cat-meows/"
+          },
+          {
+            "title": "Cat Sounds: Eight Free Recordings to Play and Download | SFX Jar",
+            "url": "https://sfxjar.com/animals/cat/"
+          },
+          {
+            "title": "Mad Cat Sounds: Free MP3 Downloads of Angry Cat Noises and Voices - Pixabay",
+            "url": "https://pixabay.com/sound-effects/search/angry-cats/"
+          },
+          {
+            "title": "How to Keep Your Cat from Waking You Up | Zoetis Petcare",
+            "url": "https://www.zoetispetcare.com/blog/article/keep-cat-waking-up"
+          },
+          {
+            "title": "Why Do Cats Meow?",
+            "url": "https://vcahospitals.com/resources/behavior-cat/communication/why-do-cats-meow"
+          },
+          {
+            "title": "Why Is My Cat Meowing So Much? | PetMD",
+            "url": "https://www.petmd.com/cat/behavior/cat-meowing"
+          },
+          {
+            "title": "Cat Behavior Problems - Vocalization | VCA Animal Hospitals",
+            "url": "https://vcahospitals.com/know-your-pet/cat-behavior-problems---vocalization"
+          },
+          {
+            "title": "Tips to keep cat calm and quiet during the early morning - Peninsula Humane Society & SPCA",
+            "url": "https://phs-spca.org/tips-to-keep-cat-calm-and-quiet-during-the-early-morning/"
+          },
+          {
+            "title": "How To Stop Your Cat From Waking You Up at 4am Meowing! - Modern Cat",
+            "url": "https://moderncat.com/articles/how-to-stop-your-cat-from-waking-you-up-at-4am/"
+          },
+          {
+            "title": "Why does my cat wake me up so early, and what can I do about it?",
+            "url": "https://theconversation.com/why-does-my-cat-wake-me-up-so-early-and-what-can-i-do-about-it-180959"
+          },
+          {
+            "title": "Meowing and Yowling | ASPCA",
+            "url": "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/meowing-and-yowling"
+          },
+          {
+            "title": "Why Does My Cat Meow So Much? | Best Friends Animal Society",
+            "url": "https://bestfriends.org/pet-care-resources/why-does-my-cat-meow-so-much"
+          },
+          {
+            "title": "Why does my cat keep meowing loudly at 4am and won’t settle down? Should I be worried about her health or is she just bored? | Dial A Vet",
+            "url": "https://www.dialavet.com/vet-answers/cat-meowing-loudly-at-4am-144516"
+          },
+          {
+            "title": "Freesound - Cat Miauw.wav by finnurhansen",
+            "url": "https://freesound.org/people/finnurhansen/sounds/131153/"
+          },
+          {
+            "title": "Long Drawn-Out Cat Meowing (3.7 s) – Free Sound Effect #52 | SFXMint",
+            "url": "https://sfxmint.com/sounds/animal-cat-meow-52"
+          },
+          {
+            "title": "Animal Sounds: Dog Barking, Cat Sounds & Animal Noises",
+            "url": "https://pranksters.com/animal-sounds"
+          },
+          {
+            "title": "Freesound - Cat purring .wav by pickleparade",
+            "url": "https://freesound.org/people/pickleparade/sounds/262955/"
+          },
+          {
+            "title": "Persian cat meowing sound effect download free | DeadSounds",
+            "url": "https://deadsounds.com/persian-cat-meowing-sound"
+          },
+          {
+            "title": "Cat meow early evening.: Free Sound Effect (14:50) | WavStock",
+            "url": "https://wavstock.com/sound/81344/"
+          },
+          {
+            "title": "Cat purring #2 — Free Download WAV & MP3 | BigSoundBank",
+            "url": "https://bigsoundbank.com/cat-purring-2-s0981.html"
+          },
+          {
+            "title": "Long Cat Purring | MP3 Download",
+            "url": "https://hugesounds.com/en/animal-sounds/sounds-of-purring-cats/1038-long-sound-of-cat-purring.html"
+          },
+          {
+            "title": "Cat meowing Sound Effect - Download FREE - ZapSplat",
+            "url": "https://www.zapsplat.com/music/cat-meowing/"
+          },
+          {
+            "title": "GOLD TAPE: 12 Animals : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/GOLD_TAPE_12_Animals"
+          },
+          {
+            "title": "cat meow meow : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/xsonyvideos"
+          },
+          {
+            "title": "CATS : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/78_cats_gbia3012015a"
+          },
+          {
+            "title": "Category:Audio files of cats meowing",
+            "url": "https://commons.wikimedia.org/wiki/Category:Audio_files_of_cats_meowing"
+          },
+          {
+            "title": "Sound Ideas - The Best of Animals and Birds Sound Effects : Sound Ideas : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/animals-and-birds-sound-effects"
+          },
+          {
+            "title": "ANIMAL SOUNDS : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/78_animal-sounds_gbia0409016a"
+          },
+          {
+            "title": "Freesound - cat meowing by lotrdinonerd",
+            "url": "https://freesound.org/people/lotrdinonerd/sounds/185438/"
+          },
+          {
+            "title": "Share or Embed This Item",
+            "url": "https://archive.org/embed/CorneliustheCatASMR-asmr-fastest-ear-licks-sleep-meow"
+          }
+        ],
+        "proposal": {
+          "title": "Cat Meowing",
+          "artist": "",
+          "kind": "clip"
+        },
+        "finish": "stop",
+        "video_checks": [],
+        "attempts": 1,
+        "source_checks": [
+          {
+            "source": "freesound.org",
+            "url": "https://freesound.org/people/Sadiquecat/sounds/814891/",
+            "title": "Adult female cat - Perran Meow 2 by Sadiquecat",
+            "creator": "",
+            "duration_ms": 692,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "eyeofbeloved.bandcamp.com",
+            "url": "https://eyeofbeloved.bandcamp.com/album/cat-voices",
+            "title": "Cat Voices, by Eye of Beloved",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "freesound.org",
+            "url": "https://freesound.org/people/mukuh/sounds/150099/",
+            "title": "Cat purr meow.wav by mukuh",
+            "creator": "",
+            "duration_ms": 221355,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "freesound.org",
+            "url": "https://freesound.org/people/tovje_amma/sounds/461177/",
+            "title": "00_cat(whole audio).wav by tovje_amma",
+            "creator": "",
+            "duration_ms": 193245,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "freesound.org",
+            "url": "https://freesound.org/people/TheHarmonicRainbow/sounds/530038/",
+            "title": "Mother cat and her six kittens, part 4 by TheHarmonicRainbow",
+            "creator": "",
+            "duration_ms": 6292620,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/playlist?list=PLTiLErd10d7IdVJgQyN849RfPUlGuSbnc",
+            "title": "🔊Maine Coon Cat Sounds (Meows, Chirps, Mrrps, Purr, Hiss, ASMR)🎶",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.youtube.com",
+            "url": "https://www.youtube.com/watch?v=xpntGZMZYjw",
+            "title": "Cat Meowing | Animal Sounds with Peter Baeten",
+            "creator": "",
+            "duration_ms": 36001000,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "sonilo.com",
+            "url": "https://sonilo.com/royalty-free-sound-effects/cat",
+            "title": "30 Free Cat Sound Effects · MP3 + AI Generator",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "sounddino.com",
+            "url": "https://sounddino.com/en/effects/cat-meows/",
+            "title": "Cat Meow Sounds — Angry Meowing & Bobcat Calls — Free Download",
+            "creator": "",
+            "duration_ms": 4000,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "sfxjar.com",
+            "url": "https://sfxjar.com/animals/cat/",
+            "title": "Cat Sounds: Eight Free Recordings to Play and Download",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.zoetispetcare.com",
+            "url": "https://www.zoetispetcare.com/blog/article/keep-cat-waking-up",
+            "title": "How to Keep Your Cat from Waking You Up",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "vcahospitals.com",
+            "url": "https://vcahospitals.com/resources/behavior-cat/communication/why-do-cats-meow",
+            "title": "Why Do Cats Meow? ",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.petmd.com",
+            "url": "https://www.petmd.com/cat/behavior/cat-meowing",
+            "title": "Why Is My Cat Meowing So Much? | PetMD",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "vcahospitals.com",
+            "url": "https://vcahospitals.com/know-your-pet/cat-behavior-problems---vocalization",
+            "title": "Cat Behavior Problems - Vocalization | VCA Animal Hospitals ",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "phs-spca.org",
+            "url": "https://phs-spca.org/tips-to-keep-cat-calm-and-quiet-during-the-early-morning/",
+            "title": "Tips to keep cat calm and quiet during the early morning - Peninsula Humane Society & SPCA",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "moderncat.com",
+            "url": "https://moderncat.com/articles/how-to-stop-your-cat-from-waking-you-up-at-4am/",
+            "title": "How To Stop Your Cat From Waking You Up at 4am Meowing! - Modern Cat",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "theconversation.com",
+            "url": "https://theconversation.com/why-does-my-cat-wake-me-up-so-early-and-what-can-i-do-about-it-180959",
+            "title": "Why does my cat wake me up so early, and what can I do about it?",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.aspca.org",
+            "url": "https://www.aspca.org/pet-care/cat-care/common-cat-behavior-issues/meowing-and-yowling",
+            "title": "Meowing and Yowling",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "bestfriends.org",
+            "url": "https://bestfriends.org/pet-care-resources/why-does-my-cat-meow-so-much",
+            "title": "Why Does My Cat Meow So Much?",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "www.dialavet.com",
+            "url": "https://www.dialavet.com/vet-answers/cat-meowing-loudly-at-4am-144516",
+            "title": "Why does my cat keep meowing loudly at 4am and won’t settle",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "freesound.org",
+            "url": "https://freesound.org/people/finnurhansen/sounds/131153/",
+            "title": "Cat Miauw.wav by finnurhansen",
+            "creator": "",
+            "duration_ms": 64842,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          },
+          {
+            "source": "sfxmint.com",
+            "url": "https://sfxmint.com/sounds/animal-cat-meow-52",
+            "title": "Long Drawn-Out Cat Meowing (3.7 s) – Free Sound Effect #52",
+            "creator": "",
+            "duration_ms": 0,
+            "kind": "page",
+            "matched": false,
+            "reason": "仅为搜索来源，未通过时长核验"
+          }
+        ]
+      },
+      "adjudication": {
+        "winner": "none",
+        "agreement": "none",
+        "strategy": "deterministic_rules",
+        "llm_used": false,
+        "llm_request_id": "",
+        "summary": "双路径均未产出可用标签。主路径：采样以动物声为主，缺少可核实的来源或录音编号；Shazam 路径：本机内容识别为 animal（非音乐曲目），跳过 Shazam 声纹识别。",
+        "schemes": [
+          {
+            "path_id": "primary",
+            "label": "主多模态路径（AcoustID + 目录 + 网页）",
+            "status": "unresolved",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "采样以动物声为主，缺少可核实的来源或录音编号",
+            "evidence_count": 6,
+            "top_url": "https://music.apple.com/hk/album/1/1865539712?i=1865539713&uo=4",
+            "notes": [
+              "iTunes · 20 条候选",
+              "MusicBrainz · 2 条候选",
+              "openai/gpt-oss-120b · 搜索 5 次 · 40 个页面",
+              "AcoustID 状态 · missing_key"
+            ]
+          },
+          {
+            "path_id": "shazam_rust",
+            "label": "Rust ShazamIO 独立识别路径",
+            "status": "skipped",
+            "confidence": 0,
+            "evidence_tier": 0,
+            "tags": {
+              "title": "",
+              "artist": "",
+              "album": "",
+              "track": "",
+              "disc": "",
+              "date": "",
+              "genre": "",
+              "composer": "",
+              "lyricist": "",
+              "album_artist": "",
+              "isrc": ""
+            },
+            "reason": "本机内容识别为 animal（非音乐曲目），跳过 Shazam 声纹识别",
+            "evidence_count": 0,
+            "top_url": "",
+            "notes": [
+              "ShazamIO-Rust · 本机内容识别为 animal（非音乐曲目），跳过 Shazam 声纹识别"
+            ]
+          }
+        ]
+      },
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "采样以动物声为主，缺少可核实的来源或录音编号",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/1/1865539712?i=1865539713&uo=4",
+          "tags": {
+            "title": "(1)",
+            "artist": "MAN B & ITACHI20",
+            "album": "(1) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2025-12-30",
+            "genre": "Hip-Hop/Rap",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 230042,
+          "album_id": "1865539712",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/a8189015-cf49-4abf-8522-39d1e1f58c2f",
+          "tags": {
+            "title": "VOCAT1ON",
+            "artist": "BilliumMoto feat. sonniet",
+            "album": "1KIGAI",
+            "track": "3/5",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 172000,
+          "album_id": "a8189015-cf49-4abf-8522-39d1e1f58c2f",
+          "recording": "b5a46456-edc8-4770-9c6e-b86e9538d9f9",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/careless-whisper/429945575?i=429945616&uo=4",
+          "tags": {
+            "title": "Careless Whisper",
+            "artist": "George Michael",
+            "album": "Ladies & Gentlemen",
+            "track": "3/14",
+            "disc": "1/2",
+            "date": "1984-07-24",
+            "genre": "流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 300107,
+          "album_id": "429945575",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/wish-you-were-gay/1450695723?i=1450695871&uo=4",
+          "tags": {
+            "title": "wish you were gay",
+            "artist": "Billie Eilish",
+            "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+            "track": "6/14",
+            "disc": "1/1",
+            "date": "2019-03-03",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 221543,
+          "album_id": "1450695723",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/paris/1207120422?i=1207120538&uo=4",
+          "tags": {
+            "title": "Paris",
+            "artist": "The Chainsmokers",
+            "album": "Memories...Do Not Open",
+            "track": "8/12",
+            "disc": "1/1",
+            "date": "2017-01-13",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 221509,
+          "album_id": "1207120422",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/as-if-its-your-last/1251249729?i=1251249891&uo=4",
+          "tags": {
+            "title": "As If It's Your Last",
+            "artist": "BLACKPINK",
+            "album": "AS IF IT'S YOUR LAST - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2017-06-22",
+            "genre": "韓國流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 215250,
+          "album_id": "1251249729",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 2 条候选",
+        "openai/gpt-oss-120b · 搜索 5 次 · 40 个页面",
+        "ShazamIO-Rust · 本机内容识别为 animal（非音乐曲目），跳过 Shazam 声纹识别",
+        "裁决 · winner=none · agreement=none · deterministic_rules"
+      ]
+    }
+  }
+]

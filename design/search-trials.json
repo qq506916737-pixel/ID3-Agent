@@ -1,0 +1,459 @@
+[
+  [
+    "A State of Trance Episode 1110 [@astateoftrance].mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-4152eee3-be6a-4a49-9550-4c930c4db3d5",
+        "queries": [
+          "A State of Trance Episode 1110"
+        ],
+        "pages": [
+          {
+            "title": "ASOT 1110 — A State of Trance",
+            "url": "https://www.astateoftrance.com/asot-1110/"
+          },
+          {
+            "title": "Armin van Buuren - ASOT 1110 - A State of Trance Episode 1110 | Armada Music",
+            "url": "https://www.armadamusic.com/music/asot-1110-a-state-of-trance-episode-1110"
+          },
+          {
+            "title": "‎Asot 1110 - A State of Trance Episode 1110 (DJ Mix) - Album by Armin van Buuren - Apple Music",
+            "url": "https://music.apple.com/us/album/asot-1110-a-state-of-trance-episode-1110-dj-mix/1675019008"
+          },
+          {
+            "title": "A State of Trance Episode 1110 - Armin van Buuren by Armin van Buuren | Mixcloud",
+            "url": "https://www.mixcloud.com/arminvanbuuren/a-state-of-trance-episode-1110-armin-van-buuren/"
+          },
+          {
+            "title": "A State Of Trance 1110 – Stream & Tracklist | ASOT Live",
+            "url": "https://astateoftrancelive.com/asot/a-state-of-trance-1110/"
+          },
+          {
+            "title": "A State Of Trance 1110 - Top DJ Mixes",
+            "url": "https://www.topdjmixes.com/a-state-of-trance-1110/"
+          },
+          {
+            "title": "Armin van Buuren - Live @ A State Of Trance Episode 1110 (#ASOT1110) 2023 | Live DJ Set Video, Tracklist | WatchTheDJ",
+            "url": "https://watchthedj.com/djvideos/armin-van-buuren-live-at-a-state-of-trance-episode-1110-asot1110-2023"
+          },
+          {
+            "title": "A State of Trance - Episode 1110 #ASOT1110 Listen/Download! - MiroPPB",
+            "url": "https://miroppb.com/ASOT/1110"
+          },
+          {
+            "title": "Armin van Buuren - A State Of Trance ASOT 1110 (02 March 2023) - Download MP3 & Tracklist",
+            "url": "https://globaldjmix.com/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-asot-1110-2023-march-02/"
+          },
+          {
+            "title": "1110 Tracklist, A State Of Trance, Armin van Buuren – Música Trance by Solotrance",
+            "url": "https://solotrance.com/1110-tracklist-state-of-trance-armin-van-buuren-youtube"
+          }
+        ],
+        "proposal": {
+          "title": "A State of Trance Episode 1110",
+          "artist": "",
+          "kind": "episode"
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  [
+    "BLACK BOX - VALORANT.mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-2541d614-d69e-4fe0-85fe-515876b1136d",
+        "queries": [
+          "BLACK BOX - VALORANT",
+          "\"Black Box\" Valorant soundtrack",
+          "Black Box Valorant music",
+          "Black Box song",
+          "Valorant soundtrack black box"
+        ],
+        "pages": [
+          {
+            "title": "BlackBox: Valorant Team Profile | VLR.gg",
+            "url": "https://www.vlr.gg/team/9169/blackbox"
+          },
+          {
+            "title": "BlackBox | VALORANT | THESPIKE.GG",
+            "url": "https://www.thespike.gg/team/blackbox/13421"
+          },
+          {
+            "title": "PlayValor - BlackBox Valorant Team: Roster, Matches & Stats",
+            "url": "https://playvalor.org/teams/9169"
+          },
+          {
+            "title": "BlackBox: Valorant Team Profile | VLR.gg",
+            "url": "https://www.vlr.gg/team/22472/blackbox"
+          },
+          {
+            "title": "BlackBox vs. Lotion G | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "url": "https://www.vlr.gg/105631/blackbox-vs-lotion-g-nerd-street-summer-championship-2022-chicago-scrims-lan-elim-e"
+          },
+          {
+            "title": "Native Gaming vs. BlackBox | Nerd Street Summer Championship 2022 - Chicago Scrims LAN | Group Stage | Valorant match | VLR.gg",
+            "url": "https://www.vlr.gg/105628/native-gaming-black-vs-blackbox-nerd-street-summer-championship-2022-chicago-scrims-lan-opening"
+          },
+          {
+            "title": "BlackBox vs Lotion G | NSG Summer Champs  - Chicago Scrims | VALORANT Esports Match | THESPIKE.GG",
+            "url": "https://www.thespike.gg/match/blackbox-lotion-g/69942"
+          },
+          {
+            "title": "Native Gaming Black vs BlackBox | NSG Summer Champs  - Chicago Scrims | VALORANT Esports Match | THESPIKE.GG",
+            "url": "https://www.thespike.gg/match/native-gaming-black-blackbox/69939"
+          },
+          {
+            "title": "Gankster - The Social Play Network",
+            "url": "https://valorant.gankster.gg/teams/24812/blackbox"
+          },
+          {
+            "title": "PlayValor - BlackBox Valorant Team: Roster, Matches & Stats",
+            "url": "https://playvalor.org/teams/22472"
+          },
+          {
+            "title": "음악 |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304308"
+          },
+          {
+            "title": "통합검색(목록) |  공유 마당 - 공공누리",
+            "url": "https://gongu.copyright.or.kr/gongu/search/search/list.do?kwd=%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4&menuNo=200070"
+          },
+          {
+            "title": "BLACKBOX - 프로필 - 브금저장소",
+            "url": "https://bgmstore.net/u/@user-fak2fyqza3"
+          },
+          {
+            "title": "음악 |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13288300"
+          },
+          {
+            "title": "BLACKBOX (작곡가)",
+            "url": "https://ko.wikipedia.org/wiki/BLACKBOX_(%EC%9E%91%EA%B3%A1%EA%B0%80)"
+          },
+          {
+            "title": "BLACK BOX - League Of Legends (신남, 일렉트로닉, 댄스, 게이밍 음악, 브금, 전자음악, edm, 일렉트로니카, 게이밍, 컴플렉스트로, 신남, 흥함, 경쾌) - 브금 - 브금저장소",
+            "url": "https://bgmstore.net/b/fg7eb/BLACK-BOX-League-Of-Legends-%EC%8B%A0%EB%82%A8-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%89-%EB%8C%84%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%9D%8C%EC%95%85-%EB%B8%8C%EA%B8%88-%EC%A0%84%EC%9E%90%EC%9D%8C%EC%95%85-edm-%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A1%9C%EB%8B%88%EC%B9%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%BB%B4%ED%94%8C%EB%A0%89%EC%8A%A4%ED%8A%B8%EB%A1%9C-%EC%8B%A0%EB%82%A8-%ED%9D%A5%ED%95%A8-%EA%B2%BD%EC%BE%8C"
+          },
+          {
+            "title": "추천 저작물(목록) |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/planng/recomendThema/themaClList.do?curationSeDp1=1&curationSeDp2=2&curationSeDp3=12&curationSn=51&menuNo=200196"
+          },
+          {
+            "title": "음악(목록) |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrtCl/listWrtSound.do?depth2ClSn=10030&genreCdStr=&licenseCd=&menuNo=200020&moodCdStr=&nclsrCdStr=&pageIndex=1&pageUnit=24&searchWrd=&selTabId=moodCd"
+          },
+          {
+            "title": "Listen to Black Box VR (Original Game Soundtrack) - Album by Dara Crawford | Spotify",
+            "url": "https://open.spotify.com/album/1J6s1RB5Q2SXodaVNHKegC"
+          },
+          {
+            "title": "음악 |  공유 마당",
+            "url": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13304316"
+          },
+          {
+            "title": "BLACK BOX - League Of Legends by BLACKBOX | Royalty-free Music - Pixabay",
+            "url": "https://pixabay.com/music/upbeat-black-box-league-of-legends-130392/"
+          },
+          {
+            "title": "Stream VALORANT | Listen to VALORANT Creator-Safe Playlist playlist online for free on SoundCloud",
+            "url": "https://soundcloud.com/valorant/sets/valorant-creator-safe-playlist"
+          },
+          {
+            "title": "No copyright music for Valorant edits · NCS",
+            "url": "https://ncs.io/music-for/valorant-edits"
+          },
+          {
+            "title": "VALORANT | Game Music - playlist by GamingBigBrain | Spotify",
+            "url": "https://open.spotify.com/playlist/346ftqjgTwy7MEsl3oHUlk"
+          },
+          {
+            "title": "Valorant (OST) - YouTube",
+            "url": "https://www.youtube.com/playlist?list=PLxKgOL62ZcRLoMR2Dd_LHj42mra7wRmPm"
+          }
+        ],
+        "proposal": {
+          "title": "Black Box",
+          "artist": "",
+          "kind": "unknown"
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  [
+    "Background Check.mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-3180938c-e5df-45c6-ae0a-db64409e011a",
+        "queries": [
+          "Background Check song",
+          "Background Check 29 seconds"
+        ],
+        "pages": [
+          {
+            "title": "Background Check - song and lyrics by Adam Calhoun, Struggle Jennings | Spotify",
+            "url": "https://open.spotify.com/track/03Jbj9is8vE8kTPyWYeaWA"
+          },
+          {
+            "title": "Background Check - song and lyrics by Since99 | Spotify",
+            "url": "https://open.spotify.com/track/6GKV3Qq4ifuM3qCw6OrPPP"
+          },
+          {
+            "title": "Background Check - song and lyrics by Stormie Leigh | Spotify",
+            "url": "https://open.spotify.com/track/43QR6XuVo2uDW7Dc2PpwDa"
+          },
+          {
+            "title": "Background Check - song and lyrics by Display Homes | Spotify",
+            "url": "https://open.spotify.com/track/3A8w0e0vj2VBhCWTrDnw2m"
+          },
+          {
+            "title": "Background Check - song and lyrics by Khalid Meyer | Spotify",
+            "url": "https://open.spotify.com/track/1ESCyTgU18T8xtQ38XcgZK"
+          },
+          {
+            "title": "Since99 - Background Check Lyrics",
+            "url": "https://www.songlyrics.com/since99/background-check-lyrics/"
+          },
+          {
+            "title": "Background Check - song and lyrics by Cutty Banks, Lazy-Boy | Spotify",
+            "url": "https://open.spotify.com/track/7GCWYE94rHsCFJbq8dBEHy"
+          },
+          {
+            "title": "Esther Graf Background Check Lyrics English Translation",
+            "url": "https://lyricfluent.com/lyrics_translation/esther_graf_background_check_lyrics_english_translation"
+          },
+          {
+            "title": "BACKGROUND CHECK by FEVER on TIDAL",
+            "url": "https://tidal.com/track/447321760"
+          },
+          {
+            "title": "Logic - Background Check lyrics | LyricsFreak",
+            "url": "https://www.lyricsfreak.com/l/logic/background+check_21497263.html"
+          },
+          {
+            "title": "How Long Does a Background Check Take? By Check Type | Authenticate Blog",
+            "url": "https://authenticate.com/resources/blog/how-long-does-a-background-check-take/"
+          },
+          {
+            "title": "How to Run Employment Background Checks",
+            "url": "https://clearcheck.app/2026/03/run-employment-background-checks/"
+          },
+          {
+            "title": "8 Best Background Check Sites of December 2026 | Money",
+            "url": "https://money.com/best-background-check-sites/"
+          },
+          {
+            "title": "How Fast Can Background Checks Be Done? | BackgroundChecks.com",
+            "url": "https://www.backgroundchecks.com/background-screening-101/how-fast-can-background-checks-be-done"
+          },
+          {
+            "title": "Background Check Online: Search Public Records | Instant Checkmate",
+            "url": "https://www.instantcheckmate.com/background-check/"
+          },
+          {
+            "title": "Cheap Background Check - $0.02 Per Search | ScraperCity",
+            "url": "https://scrapercity.com/cheap-background-check"
+          },
+          {
+            "title": "How Long Does a Background Check Take?",
+            "url": "https://thejusticecollaborative.com/background-check-time/"
+          },
+          {
+            "title": "How Long Do Background Checks Take? | Checkr",
+            "url": "https://checkr.com/resources/articles/how-long-does-a-background-check-take"
+          },
+          {
+            "title": "Best Background Check Services of 2026 [Updated]",
+            "url": "https://www.consumersadvocate.org/background-checks"
+          },
+          {
+            "title": "Top 10 Background Check Companies for Instant Results - HireShield",
+            "url": "https://hireshield.com/blog/top-10-instant-background-check-companies-complete-2025-guide/"
+          }
+        ],
+        "proposal": {
+          "title": "Background Check",
+          "artist": "Adam Calhoun",
+          "kind": "song"
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  [
+    "Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+    {
+      "Err": "HTTP 429"
+    }
+  ],
+  [
+    "Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-e2a0ba79-19e4-404d-be57-83876c092456",
+        "queries": [
+          "Die For You ft. Grabbitz Official Music Video VALORANT Champions 2021"
+        ],
+        "pages": [
+          {
+            "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+            "url": "https://www.youtube.com/watch?v=h7MYJghRWt0"
+          },
+          {
+            "title": "Lore:DIE FOR YOU",
+            "url": "https://wiki.playvalorant.com/en-us/Lore:DIE_FOR_YOU"
+          },
+          {
+            "title": "Die For You ft. Grabbitz | Tracy Fu",
+            "url": "https://www.tracyfu.com/die-for-you"
+          },
+          {
+            "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+            "url": "https://vidiq.com/youtube-stats/channel/@valorant/videos/h7MYJghRWt0/"
+          },
+          {
+            "title": "Riot Games reveals VCT Champs song: \"Die For You\" Ft. Grabbitz - Inven Global",
+            "url": "https://www.invenglobal.com/articles/15790/riot-games-reveals-vct-champs-song-die-for-you-ft-grabbitz"
+          }
+        ],
+        "proposal": {
+          "title": "Die For You",
+          "artist": "Grabbitz",
+          "kind": "video"
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  [
+    "MetaLabz.gg  Space.mp3",
+    {
+      "Err": "HTTP 429"
+    }
+  ],
+  [
+    "POP STARS.mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-bf80837e-31aa-48c3-bdd8-dbe2fe430f70",
+        "queries": [
+          "POP STARS song"
+        ],
+        "pages": [
+          {
+            "title": "K/DA - POP/STARS (ft. Madison Beer, (G)I-DLE, Jaira Burns) | Music Video - League of Legends",
+            "url": "https://www.youtube.com/watch?v=UOxkGD8qRB4"
+          },
+          {
+            "title": "POP/STARS - song and lyrics by K/DA, Madison Beer, i-dle, Jaira Burns, League of Legends | Spotify",
+            "url": "https://open.spotify.com/track/3em2uN4cCWHcCXhjMzJ8ps"
+          },
+          {
+            "title": "POP/STARS - Universe of League of Legends",
+            "url": "https://universe.leagueoflegends.com/en_US/story/popstars-lyrics/"
+          },
+          {
+            "title": "Stream K/DA - POP/STARS (ft Madison Beer, (G)I-DLE, Jaira Burns) by League of Legends | Listen online for free on SoundCloud",
+            "url": "https://soundcloud.com/leagueoflegends/kda-popstars-ft-madison-beer-gi-dle-jaira-burns"
+          },
+          {
+            "title": "Pop/Stars",
+            "url": "https://en.wikipedia.org/wiki/Pop/Stars"
+          },
+          {
+            "title": "‎POP/STARS (feat. Jaira Burns & League of Legends Music) - Song with Lyrics by K/DA, Madison Beer & i-dle - Apple Music",
+            "url": "https://music.apple.com/us/song/pop-stars-feat-jaira-burns-league-of-legends-music/1831861474"
+          },
+          {
+            "title": "Universe:POP/STARS",
+            "url": "https://wiki.leagueoflegends.com/en-us/Universe:POP/STARS"
+          },
+          {
+            "title": "POP/STARS (feat. Madison Beer, (G)I-DLE & Jaira Burns) (Lyrics in English) - K/DA",
+            "url": "https://www.letras.com/kda-league-of-legends/popstars-2/english.html"
+          },
+          {
+            "title": "K/DA - POP/STARS Lyrics, Meaning and Song Credit - KbizoOm",
+            "url": "https://kbizoom.com/k-da-pop-stars-lyrics-meaning-and-song-credit/"
+          },
+          {
+            "title": "K/DA - POP/STARS Lyrics (Romanized) - UtaTime",
+            "url": "https://www.utatime.com/global/lyrics/kda/popstars/"
+          }
+        ],
+        "proposal": {
+          "title": "POP/STARS",
+          "artist": "K/DA",
+          "kind": "song"
+        },
+        "finish": "stop"
+      }
+    }
+  ],
+  [
+    "cat1.mp3",
+    {
+      "Ok": {
+        "model": "openai/gpt-oss-20b",
+        "request_id": "chatcmpl-c921848c-29dd-433a-a45e-c07fc8ecdefd",
+        "queries": [
+          "cat1.mp3 audio"
+        ],
+        "pages": [
+          {
+            "title": "Freesound - Cat 1 by DiegoAngelGaming",
+            "url": "https://freesound.org/s/476485/"
+          },
+          {
+            "title": "Freesound - Cat1.mp3 by Taira Komori",
+            "url": "https://freesound.org/people/Taira%20Komori/sounds/211687/"
+          },
+          {
+            "title": "Freesound - cat-1.mp3 by klankschap",
+            "url": "https://freesound.org/people/klankschap/sounds/37185/"
+          },
+          {
+            "title": "Meow cat #1 — Free Download WAV & MP3 | BigSoundBank",
+            "url": "https://bigsoundbank.com/meow-cat-1-s1889.html"
+          },
+          {
+            "title": "Grand Theft Auto III - Steam : Rockstar Games : Free Download, Borrow, and Streaming : Internet Archive",
+            "url": "https://archive.org/details/grand-theft-auto-iii-steam"
+          },
+          {
+            "title": "Little Meow of a Cat #1 — Free Download WAV & MP3 | BigSoundBank",
+            "url": "https://bigsoundbank.com/little-meow-of-a-cat-s0494.html"
+          },
+          {
+            "title": "ANIMALS(dog,cat,bird) TK'S FREE SOUND FX",
+            "url": "https://taira-komori.net/animals01en.html"
+          },
+          {
+            "title": "Freesound - Animal_Cat_Meow1.mp3 by CGEffex",
+            "url": "https://freesound.org/people/CGEffex/sounds/89501/"
+          },
+          {
+            "title": "Download Cat Meow 1 by Nick Q | Listen MP3 320 KBPS & WAV for FREE on Audio.com",
+            "url": "https://audio.com/anaiagent/audio/catmeow1"
+          },
+          {
+            "title": "I'm so Sorry for this: SoMeowNos",
+            "url": "https://imsosorryforthis.blogspot.com/2007/06/someownos.html"
+          }
+        ],
+        "proposal": {
+          "title": "Cat 1",
+          "artist": "DiegoAngelGaming",
+          "kind": "clip"
+        },
+        "finish": "stop"
+      }
+    }
+  ]
+]

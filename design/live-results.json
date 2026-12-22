@@ -1,0 +1,2994 @@
+[
+  {
+    "song": {
+      "id": "890a9106b4b5469bae83c6c044f51b506a98093c055213aadf3fdc059164339b",
+      "name": "一絲不掛.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\一絲不掛.mp3",
+      "tags": {
+        "title": "一絲不掛",
+        "artist": "陳奕迅",
+        "album": "Time Flies",
+        "track": "一絲不掛",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 242338,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "一絲不掛",
+        "artist": "陳奕迅",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.06 秒。发行版本未唯一确定",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%B8%80%E7%B5%B2%E4%B8%8D%E6%8E%9B/1443717418?i=1443717740&uo=4",
+          "tags": {
+            "title": "一絲不掛",
+            "artist": "陳奕迅",
+            "album": "Time Flies 2010 - EP",
+            "track": "3/6",
+            "disc": "1/1",
+            "date": "2009-07-29",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 242280,
+          "album_id": "1443717418",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.06 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%AE%8A%E8%89%B2%E9%BE%8D/1462039068?i=1462039499&uo=4",
+          "tags": {
+            "title": "變色龍",
+            "artist": "陳奕迅",
+            "album": "Listen to Eason Chan",
+            "track": "8/10",
+            "disc": "1/2",
+            "date": "2007-10-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 226600,
+          "album_id": "1462039068",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%AE%8A%E8%89%B2%E9%BE%8D/1490821997?i=1490822007&uo=4",
+          "tags": {
+            "title": "變色龍",
+            "artist": "陳奕迅",
+            "album": "Listen to Eason Chan (Remastered 2019)",
+            "track": "8/10",
+            "disc": "1/1",
+            "date": "2007-10-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 226547,
+          "album_id": "1490821997",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E9%86%AB%E7%94%9F/1660219191?i=1660219199&uo=4",
+          "tags": {
+            "title": "醫生",
+            "artist": "李昂星",
+            "album": "良心",
+            "track": "7/11",
+            "disc": "1/1",
+            "date": "2022-09-20",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 214477,
+          "album_id": "1660219191",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E9%86%AB%E7%94%9F/1646407752?i=1646407753&uo=4",
+          "tags": {
+            "title": "醫生",
+            "artist": "李昂星",
+            "album": "醫生 - Single",
+            "track": "1/2",
+            "disc": "1/1",
+            "date": "2022-09-20",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 214477,
+          "album_id": "1646407752",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%B8%80%E7%B5%B2%E4%B8%8D%E6%8E%9B-live/1442966677?i=1442967322&uo=4",
+          "tags": {
+            "title": "一絲不掛 (Live)",
+            "artist": "陳奕迅",
+            "album": "陳奕迅2010 Duo演唱會",
+            "track": "5/13",
+            "disc": "3/3",
+            "date": "2010-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 284693,
+          "album_id": "1442966677",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 14 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "5d2d4bd1ea2db73f588ce1c749a48eb5672fcb08765871e46d2790736ec7c120",
+      "name": "你的背包 國.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\你的背包 國.mp3",
+      "tags": {
+        "title": "你的背包 (國)",
+        "artist": "陳奕迅",
+        "album": "七 (新歌+精選)",
+        "track": "你的背包 (國)",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 237949,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "你的背包",
+        "artist": "陳奕迅",
+        "album": "七",
+        "track": "1/9",
+        "disc": "2",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f6c084a3-beeb-4dbf-a0bc-076223e0d17a",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "七",
+            "track": "1/9",
+            "disc": "2",
+            "date": "2014-07-18",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238000,
+          "album_id": "f6c084a3-beeb-4dbf-a0bc-076223e0d17a",
+          "recording": "8889e2ca-6846-4293-886a-f975d259e305",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/9c154b03-65bf-42ba-a884-3074bc5abab1",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "七",
+            "track": "1/9",
+            "disc": "2",
+            "date": "2003-11-18",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238000,
+          "album_id": "9c154b03-65bf-42ba-a884-3074bc5abab1",
+          "recording": "8889e2ca-6846-4293-886a-f975d259e305",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%BD%A0%E7%9A%84%E8%83%8C%E5%8C%85/667921627?i=667921992&uo=4",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "2013 陳奕迅 Music Life 精選",
+            "track": "4/18",
+            "disc": "3/4",
+            "date": "2013-05-22",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238693,
+          "album_id": "667921627",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.74 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/feefcae1-7e94-41c5-ade5-3f85496c52e6",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "The Best Moment",
+            "track": "4/16",
+            "disc": "3",
+            "date": "2008-09-06",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 237973,
+          "album_id": "feefcae1-7e94-41c5-ade5-3f85496c52e6",
+          "recording": "8889e2ca-6846-4293-886a-f975d259e305",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.02 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/85bd0bff-7a9a-4588-a588-bf51f1b4c795",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "Special Thanks To…",
+            "track": "2/14",
+            "disc": "1",
+            "date": "2002-04",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238000,
+          "album_id": "85bd0bff-7a9a-4588-a588-bf51f1b4c795",
+          "recording": "8889e2ca-6846-4293-886a-f975d259e305",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/9e3a3a86-12a2-4c4a-ae0c-96ce8da164b0",
+          "tags": {
+            "title": "你的背包",
+            "artist": "陳奕迅",
+            "album": "Special Thanks To...",
+            "track": "2/14",
+            "disc": "1",
+            "date": "2002",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238000,
+          "album_id": "9e3a3a86-12a2-4c4a-ae0c-96ce8da164b0",
+          "recording": "8889e2ca-6846-4293-886a-f975d259e305",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 14 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "1e34e366cb7489edfa3d6807166eba9ccf8446fc7648547a04a87b90bb6920c9",
+      "name": "你給我聽好.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\你給我聽好.mp3",
+      "tags": {
+        "title": "你給我聽好",
+        "artist": "陳奕迅",
+        "album": "rice & shine",
+        "track": "你給我聽好",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 288444,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "matched",
+      "tags": {
+        "title": "你給我聽好",
+        "artist": "陳奕迅",
+        "album": "rice & shine",
+        "track": "5/5",
+        "disc": "2",
+        "date": "2014-05-15",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.04 秒 · 专辑一致 · 曲序取自同一发行条目",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/02324b0c-0f17-4d93-bd4a-c8858996f1b3",
+          "tags": {
+            "title": "你給我聽好",
+            "artist": "陳奕迅",
+            "album": "rice & shine",
+            "track": "5/5",
+            "disc": "2",
+            "date": "2014-05-15",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 288400,
+          "album_id": "02324b0c-0f17-4d93-bd4a-c8858996f1b3",
+          "recording": "6ff491f6-57f2-4ff4-99e3-a2f753086473",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.04 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%BD%A0%E7%B5%A6%E6%88%91%E8%81%BD%E5%A5%BD/1422694136?i=1422694843&uo=4",
+          "tags": {
+            "title": "你給我聽好",
+            "artist": "陳奕迅",
+            "album": "rice & shine",
+            "track": "10/11",
+            "disc": "1/1",
+            "date": "2014-05-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 293293,
+          "album_id": "1422694136",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/lonely-christmas/542910172?i=542910179&uo=4",
+          "tags": {
+            "title": "Lonely Christmas",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "7/15",
+            "disc": "1/3",
+            "date": "2002-12-05",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280211,
+          "album_id": "542910172",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E9%96%8B%E4%B8%8D%E4%BA%86%E5%BF%83/542910172?i=542910213&uo=4",
+          "tags": {
+            "title": "開不了心",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "6/14",
+            "disc": "3/3",
+            "date": "2005-06-07",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 279387,
+          "album_id": "542910172",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%BB%BB%E6%88%91%E8%A1%8C/1386714588?i=1386714597&uo=4",
+          "tags": {
+            "title": "任我行",
+            "artist": "陳奕迅",
+            "album": "The Key",
+            "track": "4/8",
+            "disc": "1/1",
+            "date": "2013-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 278640,
+          "album_id": "1386714588",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%8B%A6%E7%93%9C/1443711302?i=1443711694&uo=4",
+          "tags": {
+            "title": "苦瓜",
+            "artist": "陳奕迅",
+            "album": "Stranger Under My Skin",
+            "track": "4/6",
+            "disc": "1/2",
+            "date": "2011-02-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 278160,
+          "album_id": "1443711302",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 1 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "e4a7064efca248aff4a57b1a51fc8da75fe38556e37f9b01681145842d8ff873",
+      "name": "兄妹 國.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\兄妹 國.mp3",
+      "tags": {
+        "title": "兄妹 (國)",
+        "artist": "陳奕迅",
+        "album": "七 (新歌+精選)",
+        "track": "兄妹/",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 210051,
+      "version": "2.3",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "兄妹",
+        "artist": "陳奕迅",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.05 秒。发行版本未唯一确定",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/667921627?i=667921989&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "2013 陳奕迅 Music Life 精選",
+            "track": "1/18",
+            "disc": "3/4",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210000,
+          "album_id": "667921627",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/651455891?i=651456019&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "陳奕迅 國語精選",
+            "track": "2/17",
+            "disc": "1/1",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210000,
+          "album_id": "651455891",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/542923554?i=542923716&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "黑.白.灰",
+            "track": "3/10",
+            "disc": "1/1",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210141,
+          "album_id": "542923554",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.09 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/542922079?i=542922094&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "你的陳奕迅國語精選",
+            "track": "1/13",
+            "disc": "1/2",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210141,
+          "album_id": "542922079",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.09 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9-%E5%9C%8B/775762902?i=775763044&uo=4",
+          "tags": {
+            "title": "兄妹 (國)",
+            "artist": "陳奕迅",
+            "album": "尋找‧音樂精選: 悲傷戀歌",
+            "track": "12/15",
+            "disc": "1/2",
+            "date": "2003-04-15",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 209947,
+          "album_id": "775762902",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.10 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437&uo=4",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "11/11",
+            "disc": "1/1",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207852,
+          "album_id": "542676848",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "91d67bc2ca23b2233adb7e084f8a474a1524e0b31c9a28d7282fed37eb3b9c68",
+      "name": "十年 國.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\十年 國.mp3",
+      "tags": {
+        "title": "十年 (國)",
+        "artist": "陳奕迅",
+        "album": "七 (新歌+精選)",
+        "track": "十年 (國)",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 204696,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "十年",
+        "artist": "陳奕迅",
+        "album": "七",
+        "track": "7/9",
+        "disc": "1",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f6c084a3-beeb-4dbf-a0bc-076223e0d17a",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "七",
+            "track": "7/9",
+            "disc": "1",
+            "date": "2014-07-18",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205000,
+          "album_id": "f6c084a3-beeb-4dbf-a0bc-076223e0d17a",
+          "recording": "2cb0f1e8-0cd3-442c-8c9a-1d5d8ae05970",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.30 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/9c154b03-65bf-42ba-a884-3074bc5abab1",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "七",
+            "track": "7/9",
+            "disc": "1",
+            "date": "2003-11-18",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205000,
+          "album_id": "9c154b03-65bf-42ba-a884-3074bc5abab1",
+          "recording": "2cb0f1e8-0cd3-442c-8c9a-1d5d8ae05970",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.30 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%8D%81%E5%B9%B4/542923554?i=542923776&uo=4",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "黑.白.灰",
+            "track": "4/10",
+            "disc": "1/1",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205424,
+          "album_id": "542923554",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.73 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/9cea8819-7edd-402d-8385-e68f37fe0df7",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "你的陳奕迅國語精選",
+            "track": "2/15",
+            "disc": "1",
+            "date": "2007-10-23",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205000,
+          "album_id": "9cea8819-7edd-402d-8385-e68f37fe0df7",
+          "recording": "2cb0f1e8-0cd3-442c-8c9a-1d5d8ae05970",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.30 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/d7024a7c-d04f-4236-8074-62aaf4b70868",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "黑白灰",
+            "track": "4/10",
+            "disc": "1",
+            "date": "2003-04-15",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 204240,
+          "album_id": "d7024a7c-d04f-4236-8074-62aaf4b70868",
+          "recording": "2cb0f1e8-0cd3-442c-8c9a-1d5d8ae05970",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.46 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/feefcae1-7e94-41c5-ade5-3f85496c52e6",
+          "tags": {
+            "title": "十年",
+            "artist": "陳奕迅",
+            "album": "The Best Moment",
+            "track": "6/16",
+            "disc": "3",
+            "date": "2008-09-06",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205253,
+          "album_id": "feefcae1-7e94-41c5-ade5-3f85496c52e6",
+          "recording": "2cb0f1e8-0cd3-442c-8c9a-1d5d8ae05970",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.56 秒"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 24 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "505da856ff0748aedcf8f33d48fa1c1322d76b96bad4a60540c99396a3d3e96b",
+      "name": "十面埋伏.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\十面埋伏.mp3",
+      "tags": {
+        "title": "十面埋伏",
+        "artist": "陳奕迅",
+        "album": "Live For Today",
+        "track": "十面埋伏",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 232202,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "十面埋伏",
+        "artist": "陳奕迅",
+        "album": "Live for Today",
+        "track": "3/11",
+        "disc": "1",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/542676848?i=542677237&uo=4",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "3/11",
+            "disc": "1/1",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 232133,
+          "album_id": "542676848",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/93e4cc1b-ef61-4fce-b365-adaaab5cb199",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "3/11",
+            "disc": "1",
+            "date": "2003-07-22",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 232106,
+          "album_id": "93e4cc1b-ef61-4fce-b365-adaaab5cb199",
+          "recording": "3198f69a-2032-4169-a4dd-a2165ddd9b10",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.10 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/e60f1e67-72ee-4d7d-a07d-74b2cdfe9840",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "3/11",
+            "disc": "1",
+            "date": "2007",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 232106,
+          "album_id": "e60f1e67-72ee-4d7d-a07d-74b2cdfe9840",
+          "recording": "3198f69a-2032-4169-a4dd-a2165ddd9b10",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.10 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/667400277?i=667400718&uo=4",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "愛.回憶 108精選",
+            "track": "6/18",
+            "disc": "5/6",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 232227,
+          "album_id": "667400277",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.03 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/542910172?i=542910174&uo=4",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "2/15",
+            "disc": "1/3",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 232133,
+          "album_id": "542910172",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/542693388?i=542693522&uo=4",
+          "tags": {
+            "title": "十面埋伏",
+            "artist": "陳奕迅",
+            "album": "Great 5000 Secs (新曲+精選)",
+            "track": "5/18",
+            "disc": "1/1",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 232133,
+          "album_id": "542693388",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 20 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "17fcfcbab9e9d38ee0d701e647300ef2849a6bbe4e00a5bb01a349ef808c80fe",
+      "name": "喜歡一個人.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\喜歡一個人.mp3",
+      "tags": {
+        "title": "喜歡一個人",
+        "artist": "陳奕迅",
+        "album": "準備中",
+        "track": "喜歡一個人",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 273476,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "喜歡一個人",
+        "artist": "陳奕迅",
+        "album": "準備中",
+        "track": "6",
+        "disc": "1",
+        "date": "2015",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/708e75f6-3fea-4cba-ba05-e27695d71e1e",
+          "tags": {
+            "title": "喜歡一個人",
+            "artist": "陳奕迅",
+            "album": "準備中",
+            "track": "6/11",
+            "disc": "1",
+            "date": "2015-07",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 273413,
+          "album_id": "708e75f6-3fea-4cba-ba05-e27695d71e1e",
+          "recording": "212ec7d1-0a49-4d8b-9555-6ba5758ed9c5",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.06 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%96%9C%E6%AD%A1%E4%B8%80%E5%80%8B%E4%BA%BA/1422674966?i=1422675252&uo=4",
+          "tags": {
+            "title": "喜歡一個人",
+            "artist": "陳奕迅",
+            "album": "準備中",
+            "track": "6/10",
+            "disc": "1/1",
+            "date": "2015-07-03",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 274403,
+          "album_id": "1422674966",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.93 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/cbb5113b-5685-4e6f-be74-38e350e5d1cb",
+          "tags": {
+            "title": "喜歡一個人",
+            "artist": "陳奕迅",
+            "album": "準備中",
+            "track": "6/11",
+            "disc": "1",
+            "date": "2015-07-10",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 273413,
+          "album_id": "cbb5113b-5685-4e6f-be74-38e350e5d1cb",
+          "recording": "212ec7d1-0a49-4d8b-9555-6ba5758ed9c5",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.06 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f230c870-ba89-453e-9c73-e99ed6266d8d",
+          "tags": {
+            "title": "喜歡一個人",
+            "artist": "陳奕迅",
+            "album": "準備中",
+            "track": "6/10",
+            "disc": "1",
+            "date": "2015-09-14",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 273413,
+          "album_id": "f230c870-ba89-453e-9c73-e99ed6266d8d",
+          "recording": "212ec7d1-0a49-4d8b-9555-6ba5758ed9c5",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.06 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/45321b6a-016c-44b6-80cf-3662ef369bae",
+          "tags": {
+            "title": "喜歡一個人",
+            "artist": "陳奕迅",
+            "album": "準備中",
+            "track": "6/10",
+            "disc": "1",
+            "date": "2015-09-14",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 273000,
+          "album_id": "45321b6a-016c-44b6-80cf-3662ef369bae",
+          "recording": "212ec7d1-0a49-4d8b-9555-6ba5758ed9c5",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.48 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/1f4c843c-6bbd-4ac5-8494-0fbaa9c584fe",
+          "tags": {
+            "title": "喜欢一个人",
+            "artist": "陳奕迅",
+            "album": "准备中",
+            "track": "6/10",
+            "disc": "1",
+            "date": "2015-07-10",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 273413,
+          "album_id": "1f4c843c-6bbd-4ac5-8494-0fbaa9c584fe",
+          "recording": "212ec7d1-0a49-4d8b-9555-6ba5758ed9c5",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 6 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "e9dc70ff91c4a2549d09fe62d633c6355bdd9bd02f991e4c18b496f7f5b1e7ad",
+      "name": "囍帖街.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\囍帖街.mp3",
+      "tags": {
+        "title": "囍帖街",
+        "artist": "陳奕迅",
+        "album": "Eason Chan Duo Concert 2010",
+        "track": "囍帖街",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 267624,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "囍帖街 (Live)",
+        "artist": "陳奕迅",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.06 秒。发行版本未唯一确定",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%9B%8D%E5%B8%96%E8%A1%97-live/1442966677?i=1442967080&uo=4",
+          "tags": {
+            "title": "囍帖街 (Live)",
+            "artist": "陳奕迅",
+            "album": "陳奕迅2010 Duo演唱會",
+            "track": "4/12",
+            "disc": "1/3",
+            "date": "2010-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 267560,
+          "album_id": "1442966677",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.06 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/bbd2c44b-a6bb-44ed-b201-c064dad73265",
+          "tags": {
+            "title": "囍帖街",
+            "artist": "陳奕迅",
+            "album": "紅館40系列 - DUO 陳奕迅2010演唱會 3CD",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2023-12-01",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 267000,
+          "album_id": "bbd2c44b-a6bb-44ed-b201-c064dad73265",
+          "recording": "094afb1f-ffd9-48a3-91bc-1434e307d774",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.62 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b7c37ebf-a1bd-4334-beb4-096ba137eb4f",
+          "tags": {
+            "title": "囍帖街",
+            "artist": "陳奕迅",
+            "album": "DUO 陳奕迅2010演唱會",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2010-07-02",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 267000,
+          "album_id": "b7c37ebf-a1bd-4334-beb4-096ba137eb4f",
+          "recording": "094afb1f-ffd9-48a3-91bc-1434e307d774",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.62 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%B8%83%E7%99%BE%E5%B9%B4%E5%BE%8C-live/1831490372?i=1831491139&uo=4",
+          "tags": {
+            "title": "七百年後 (Live)",
+            "artist": "陳奕迅",
+            "album": "FEAR and DREAMS (Live)",
+            "track": "12/15",
+            "disc": "2/2",
+            "date": "2025-08-25",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 267000,
+          "album_id": "1831490372",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%B8%83%E7%99%BE%E5%B9%B4%E5%BE%8C/1442556582?i=1442556693&uo=4",
+          "tags": {
+            "title": "七百年後",
+            "artist": "陳奕迅",
+            "album": "Love 09",
+            "track": "1/13",
+            "disc": "1/1",
+            "date": "2009-03-23",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 264547,
+          "album_id": "1442556582",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "版本线索不一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E4%B8%83%E7%99%BE%E5%B9%B4%E5%BE%8C/1490822198?i=1490822208&uo=4",
+          "tags": {
+            "title": "七百年後",
+            "artist": "陳奕迅",
+            "album": "H3M (Remastered 2019)",
+            "track": "6/10",
+            "disc": "1/1",
+            "date": "2009-03-23",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 262720,
+          "album_id": "1490822198",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "版本线索不一致"
+        }
+      ],
+      "notes": [
+        "iTunes · 9 条候选",
+        "MusicBrainz · 2 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "5e6d831f969bd660fdc626f8d99e801d4e41dd1041f4c955f7c5f2f39f61cb5d",
+      "name": "四季.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\四季.mp3",
+      "tags": {
+        "title": "四季",
+        "artist": "陳奕迅",
+        "album": "四季",
+        "track": "四季",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 244898,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "四季",
+        "artist": "陳奕迅",
+        "album": "四季 - Single",
+        "track": "1/1",
+        "disc": "1",
+        "date": "2016",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%9B%9B%E5%AD%A3/1445302735?i=1445302741&uo=4",
+          "tags": {
+            "title": "四季",
+            "artist": "陳奕迅",
+            "album": "四季 - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2016-09-29",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 244829,
+          "album_id": "1445302735",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f3d45876-4856-43ee-b5d4-a110c6a1a93e",
+          "tags": {
+            "title": "四季",
+            "artist": "陳奕迅",
+            "album": "四季",
+            "track": "1/1",
+            "disc": "1",
+            "date": "2016-09-21",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 244000,
+          "album_id": "f3d45876-4856-43ee-b5d4-a110c6a1a93e",
+          "recording": "757dd721-290d-4192-9499-1be037e3e3aa",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.90 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%88%87%E6%88%91%E5%B8%B8%E5%9C%A8/892735096?i=892735125&uo=4",
+          "tags": {
+            "title": "與我常在",
+            "artist": "陳奕迅",
+            "album": "與我常在",
+            "track": "2/11",
+            "disc": "1/1",
+            "date": "1997-09-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 242667,
+          "album_id": "892735096",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410&uo=4",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "Life Continues",
+            "track": "5/7",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 237533,
+          "album_id": "1442912707",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "Life Continues",
+            "track": "3/7",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 233560,
+          "album_id": "1442912707",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%B9%B8%E7%A6%8F%E6%91%A9%E5%A4%A9%E8%BC%AA/892514705?i=892514706&uo=4",
+          "tags": {
+            "title": "幸福摩天輪",
+            "artist": "陳奕迅",
+            "album": "幸福",
+            "track": "1/12",
+            "disc": "1/1",
+            "date": "1999-11-24",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 257920,
+          "album_id": "892514705",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 3 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "4a44fec259c5c13725c0d9f4a9e113c24a19934751e5aba614d7bac60397f1a9",
+      "name": "於心有愧.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\於心有愧.mp3",
+      "tags": {
+        "title": "於心有愧",
+        "artist": "陳奕迅",
+        "album": "H3M",
+        "track": "於心有愧",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 238132,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "matched",
+      "tags": {
+        "title": "於心有愧",
+        "artist": "陳奕迅",
+        "album": "H3M",
+        "track": "3/10",
+        "disc": "1/1",
+        "date": "2009-03-23",
+        "genre": "廣東歌/香港流行樂",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.05 秒 · 专辑一致 · 曲序取自同一发行条目",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%96%BC%E5%BF%83%E6%9C%89%E6%84%A7/1443774258?i=1443774275&uo=4",
+          "tags": {
+            "title": "於心有愧",
+            "artist": "陳奕迅",
+            "album": "H3M",
+            "track": "3/10",
+            "disc": "1/1",
+            "date": "2009-03-23",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 238080,
+          "album_id": "1443774258",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%96%BC%E5%BF%83%E6%9C%89%E6%84%A7/1490822198?i=1490822203&uo=4",
+          "tags": {
+            "title": "於心有愧",
+            "artist": "陳奕迅",
+            "album": "H3M (Remastered 2019)",
+            "track": "3/10",
+            "disc": "1/1",
+            "date": "2009-03-23",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 237933,
+          "album_id": "1490822198",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.20 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/542923554?i=542923716&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "黑.白.灰",
+            "track": "3/10",
+            "disc": "1/1",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210141,
+          "album_id": "542923554",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/542922079?i=542922094&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "你的陳奕迅國語精選",
+            "track": "1/13",
+            "disc": "1/2",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210141,
+          "album_id": "542922079",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/667921627?i=667921989&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "2013 陳奕迅 Music Life 精選",
+            "track": "1/18",
+            "disc": "3/4",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210000,
+          "album_id": "667921627",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%85%84%E5%A6%B9/651455891?i=651456019&uo=4",
+          "tags": {
+            "title": "兄妹",
+            "artist": "陳奕迅",
+            "album": "陳奕迅 國語精選",
+            "track": "2/17",
+            "disc": "1/1",
+            "date": "2003-04-15",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 210000,
+          "album_id": "651455891",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 10 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "041a5dd0fd3ae0e27798305993589d5959a41131cb8007df99bcf89859af473a",
+      "name": "明年今日.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\明年今日.mp3",
+      "tags": {
+        "title": "明年今日",
+        "artist": "陳奕迅",
+        "album": "The Line Up",
+        "track": "明年今日",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 206184,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "matched",
+      "tags": {
+        "title": "明年今日",
+        "artist": "陳奕迅",
+        "album": "The Line-Up",
+        "track": "3/10",
+        "disc": "1/1",
+        "date": "2000-01-01",
+        "genre": "廣東歌/香港流行樂",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.07 秒 · 专辑一致 · 曲序取自同一发行条目",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%98%8E%E5%B9%B4%E4%BB%8A%E6%97%A5/542611601?i=542611606&uo=4",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "The Line-Up",
+            "track": "3/10",
+            "disc": "1/1",
+            "date": "2000-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206117,
+          "album_id": "542611601",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b86143eb-85f9-41c8-9aea-1e141950e727",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "4/15",
+            "disc": "1",
+            "date": "2006-02-09",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206117,
+          "album_id": "b86143eb-85f9-41c8-9aea-1e141950e727",
+          "recording": "b545ee1a-8159-489b-92b9-a8c9cd284994",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%98%8E%E5%B9%B4%E4%BB%8A%E6%97%A5/542910172?i=542910176&uo=4",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "4/15",
+            "disc": "1/3",
+            "date": "2000-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206117,
+          "album_id": "542910172",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%98%8E%E5%B9%B4%E4%BB%8A%E6%97%A5/542693388?i=542693523&uo=4",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "Great 5000 Secs (新曲+精選)",
+            "track": "6/18",
+            "disc": "1/1",
+            "date": "2000-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206117,
+          "album_id": "542693388",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%98%8E%E5%B9%B4%E4%BB%8A%E6%97%A5/667921627?i=667921833&uo=4",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "2013 陳奕迅 Music Life 精選",
+            "track": "3/18",
+            "disc": "1/4",
+            "date": "2000-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205253,
+          "album_id": "667921627",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.93 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%98%8E%E5%B9%B4%E4%BB%8A%E6%97%A5/651449675?i=651449678&uo=4",
+          "tags": {
+            "title": "明年今日",
+            "artist": "陳奕迅",
+            "album": "陳奕迅 廣東精選",
+            "track": "2/17",
+            "disc": "1/1",
+            "date": "2000-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205253,
+          "album_id": "651449675",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.93 秒"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 13 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "9e2a0ce3e23e4e794c2d98446f97a908b40466cbb5b17f23ac7b8e61258066bc",
+      "name": "最佳損友.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\最佳損友.mp3",
+      "tags": {
+        "title": "最佳損友",
+        "artist": "陳奕迅",
+        "album": "Life Continues",
+        "track": "最佳損友",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 233639,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "matched",
+      "tags": {
+        "title": "最佳損友",
+        "artist": "陳奕迅",
+        "album": "Life Continues",
+        "track": "3/7",
+        "disc": "1/1",
+        "date": "2006-02-18",
+        "genre": "廣東歌/香港流行樂",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.08 秒 · 专辑一致 · 曲序取自同一发行条目",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1442912707?i=1442913348&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "Life Continues",
+            "track": "3/7",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 233560,
+          "album_id": "1442912707",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1568641027?i=1568641042&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "最愛情歌集",
+            "track": "8/8",
+            "disc": "1/3",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 235467,
+          "album_id": "1568641027",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 1.83 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1761751178?i=1761751554&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "Eric Kwok's Leet Collection",
+            "track": "7/12",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 235760,
+          "album_id": "1761751178",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 2.12 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1466582135?i=1466582337&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "我最喜愛的Eric Kwok作品展",
+            "track": "5/15",
+            "disc": "2/2",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 235933,
+          "album_id": "1466582135",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 2.29 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B/1733399056?i=1733399575&uo=4",
+          "tags": {
+            "title": "最佳損友",
+            "artist": "陳奕迅",
+            "album": "我最喜愛的Eric Kwok作品展",
+            "track": "5/15",
+            "disc": "2/2",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 235933,
+          "album_id": "1733399056",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 2.29 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%9C%80%E4%BD%B3%E6%90%8D%E5%8F%8B-single-version/1442547718?i=1442547972&uo=4",
+          "tags": {
+            "title": "最佳損友 (Single Version)",
+            "artist": "陳奕迅",
+            "album": "Eric Kwok's Leet Collection",
+            "track": "7/12",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 235760,
+          "album_id": "1442547718",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "a77a5b6d84a75ef4183c4ad3f2bdb910ea1ebb229a2bff64b6e4c377240816f2",
+      "name": "歲月如歌.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\歲月如歌.mp3",
+      "tags": {
+        "title": "歲月如歌",
+        "artist": "陳奕迅",
+        "album": "Live For Today",
+        "track": "歲月如歌",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 207935,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "歲月如歌",
+        "artist": "陳奕迅",
+        "album": "Live for Today",
+        "track": "11/11",
+        "disc": "1",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542676848?i=542677437&uo=4",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "11/11",
+            "disc": "1/1",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207852,
+          "album_id": "542676848",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/93e4cc1b-ef61-4fce-b365-adaaab5cb199",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "11/11",
+            "disc": "1",
+            "date": "2003-07-22",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207840,
+          "album_id": "93e4cc1b-ef61-4fce-b365-adaaab5cb199",
+          "recording": "7cf24ddd-2f5b-4410-8437-16a8d64e21bc",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.10 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/e60f1e67-72ee-4d7d-a07d-74b2cdfe9840",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "Live for Today",
+            "track": "11/11",
+            "disc": "1",
+            "date": "2007",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207840,
+          "album_id": "e60f1e67-72ee-4d7d-a07d-74b2cdfe9840",
+          "recording": "7cf24ddd-2f5b-4410-8437-16a8d64e21bc",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.10 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542910172?i=542910175&uo=4",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "3/15",
+            "disc": "1/3",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207852,
+          "album_id": "542910172",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%AD%B2%E6%9C%88%E5%A6%82%E6%AD%8C/542693388?i=542693521&uo=4",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "Great 5000 Secs (新曲+精選)",
+            "track": "4/18",
+            "disc": "1/1",
+            "date": "2003-07-22",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207852,
+          "album_id": "542693388",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b86143eb-85f9-41c8-9aea-1e141950e727",
+          "tags": {
+            "title": "歲月如歌",
+            "artist": "陳奕迅",
+            "album": "我的最好時代",
+            "track": "3/15",
+            "disc": "1",
+            "date": "2006-02-09",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207852,
+          "album_id": "b86143eb-85f9-41c8-9aea-1e141950e727",
+          "recording": "ca7c8ef3-884c-432f-b5f2-018c1a3e7e40",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 20 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "7abe928eabc1f34fccbbf11e1d47bb0e4dedbd4b84c273e18df445a3d5b5e232",
+      "name": "淘汰.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\淘汰.mp3",
+      "tags": {
+        "title": "淘汰",
+        "artist": "陳奕迅",
+        "album": "認了吧",
+        "track": "淘汰",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 283690,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "淘汰 (國)",
+        "artist": "陳奕迅",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "歌名与艺人匹配 · 时长差 0.05 秒。发行版本未唯一确定",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%B7%98%E6%B1%B0-%E5%9C%8B/1443816775?i=1443816782&uo=4",
+          "tags": {
+            "title": "淘汰 (國)",
+            "artist": "陳奕迅",
+            "album": "認了吧 (Hong Kong Version)",
+            "track": "2/11",
+            "disc": "1/1",
+            "date": "2007-04-24",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 283640,
+          "album_id": "1443816775",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 0.05 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%B7%98%E6%B1%B0/1442420013?i=1442420020&uo=4",
+          "tags": {
+            "title": "淘汰",
+            "artist": "陳奕迅",
+            "album": "國語情歌集",
+            "track": "2/11",
+            "disc": "1/1",
+            "date": "2007-04-24",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 284867,
+          "album_id": "1442420013",
+          "recording": "",
+          "acoustic": false,
+          "rank": 80,
+          "reason": "歌名与艺人匹配 · 时长差 1.18 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%B7%98%E6%B1%B0-%E5%9C%8B/1443826314?i=1443826321&uo=4",
+          "tags": {
+            "title": "淘汰 (國)",
+            "artist": "陳奕迅",
+            "album": "The 1st Eleven Years 然後呢?",
+            "track": "1/8",
+            "disc": "1/1",
+            "date": "2007-04-24",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 284987,
+          "album_id": "1443826314",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 1.30 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%B7%98%E6%B1%B0/1568640664?i=1568640883&uo=4",
+          "tags": {
+            "title": "淘汰",
+            "artist": "陳奕迅",
+            "album": "LOVE 07情歌集壓軸篇",
+            "track": "1/13",
+            "disc": "1/1",
+            "date": "2007-04-24",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 285413,
+          "album_id": "1568640664",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 1.72 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E6%B7%98%E6%B1%B0-%E5%9C%8B/1443061560?i=1443061702&uo=4",
+          "tags": {
+            "title": "淘汰(國)",
+            "artist": "陳奕迅",
+            "album": "嚐味‧人生百味華語作品集",
+            "track": "9/12",
+            "disc": "1/1",
+            "date": "2007-04-24",
+            "genre": "國語流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 285760,
+          "album_id": "1443061560",
+          "recording": "",
+          "acoustic": false,
+          "rank": 76,
+          "reason": "歌名与艺人匹配 · 时长差 2.07 秒"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%8B/1443345687?i=1443346107&uo=4",
+          "tags": {
+            "title": "富士山下",
+            "artist": "陳奕迅",
+            "album": "What's Going On...?",
+            "track": "5/10",
+            "disc": "1/1",
+            "date": "2006-01-01",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 259133,
+          "album_id": "1443345687",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 16 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "e175ac9246f5001238644395dab1e80e3ad49659e72c8f4350e20e0a42e484ca",
+      "name": "落花流水.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\落花流水.mp3",
+      "tags": {
+        "title": "落花流水",
+        "artist": "陳奕迅",
+        "album": "Life Continues",
+        "track": "落花流水",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 237610,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "落花流水",
+        "artist": "陳奕迅",
+        "album": "Life Continues",
+        "track": "5/7",
+        "disc": "1",
+        "date": "2006",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1442912707?i=1442913410&uo=4",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "Life Continues",
+            "track": "5/7",
+            "disc": "1/1",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 237533,
+          "album_id": "1442912707",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.08 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f91ce70e-c8bb-42a0-843b-608525a09e20",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "Life Continues…",
+            "track": "5/7",
+            "disc": "1",
+            "date": "2006-04",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 239573,
+          "album_id": "f91ce70e-c8bb-42a0-843b-608525a09e20",
+          "recording": "0ae00d91-dafb-4814-a552-c8642bd6f262",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 1.96 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/8b2c93e7-e397-3b2f-baef-592eef1d96f4",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "Life Continues…",
+            "track": "5/7",
+            "disc": "1",
+            "date": "2006-02-17",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 239573,
+          "album_id": "8b2c93e7-e397-3b2f-baef-592eef1d96f4",
+          "recording": "0ae00d91-dafb-4814-a552-c8642bd6f262",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 1.96 秒 · 专辑一致"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4-single-version/1443329881?i=1443330161&uo=4",
+          "tags": {
+            "title": "落花流水 (Single Version)",
+            "artist": "陳奕迅",
+            "album": "最愛情歌集 2",
+            "track": "4/12",
+            "disc": "2/2",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 240253,
+          "album_id": "1443329881",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1466582135?i=1466582338&uo=4",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "我最喜愛的Eric Kwok作品展",
+            "track": "6/15",
+            "disc": "2/2",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 240613,
+          "album_id": "1466582135",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4/1733399056?i=1733399576&uo=4",
+          "tags": {
+            "title": "落花流水",
+            "artist": "陳奕迅",
+            "album": "我最喜愛的Eric Kwok作品展",
+            "track": "6/15",
+            "disc": "2/2",
+            "date": "2006-02-18",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "Eric Kwok",
+            "isrc": ""
+          },
+          "ms": 240613,
+          "album_id": "1733399056",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 13 条候选",
+        "MusicBrainz · 11 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "a2bf06d9311fb470fea97f228a8c015f67f06e81bf39981fc616c896ed2871a7",
+      "name": "葡萄成熟時.mp3",
+      "path": "D:\\Users\\admin\\Desktop\\Ghidra-project\\ID3-Agent\\葡萄成熟時.mp3",
+      "tags": {
+        "title": "葡萄成熟時",
+        "artist": "陳奕迅",
+        "album": "U 87",
+        "track": "葡萄成熟時",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 277107,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "曲号异常",
+      "error": ""
+    },
+    "result": {
+      "status": "partial",
+      "tags": {
+        "title": "葡萄成熟時",
+        "artist": "陳奕迅",
+        "album": "U 87",
+        "track": "6/12",
+        "disc": "1",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "同名专辑包含多个发行条目，仅保留一致的字段",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%99%82/1443374875?i=1443375474&uo=4",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U 87",
+            "track": "6/12",
+            "disc": "1/1",
+            "date": "2005-06-07",
+            "genre": "廣東歌/香港流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 277040,
+          "album_id": "1443374875",
+          "recording": "",
+          "acoustic": false,
+          "rank": 100,
+          "reason": "歌名与艺人匹配 · 时长差 0.07 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f7e0d166-2328-409c-9d2f-b5ebe2a4f468",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U87",
+            "track": "6/12",
+            "disc": "1",
+            "date": "2018",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280000,
+          "album_id": "f7e0d166-2328-409c-9d2f-b5ebe2a4f468",
+          "recording": "bf35e0a1-5377-448e-9658-098515bacf06",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 2.89 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/e6472b5e-6d82-42de-a3d5-906af710feeb",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U87",
+            "track": "6/12",
+            "disc": "1",
+            "date": "2016-09-27",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280000,
+          "album_id": "e6472b5e-6d82-42de-a3d5-906af710feeb",
+          "recording": "bf35e0a1-5377-448e-9658-098515bacf06",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 2.89 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/ad5d597a-5ebb-46c1-b007-f09baf0062bf",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U87",
+            "track": "6/12",
+            "disc": "1",
+            "date": "2005-06-07",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280000,
+          "album_id": "ad5d597a-5ebb-46c1-b007-f09baf0062bf",
+          "recording": "bf35e0a1-5377-448e-9658-098515bacf06",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 2.89 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/fa9043fb-a1d1-4262-b3ef-59b7d2acf70c",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U87",
+            "track": "A6",
+            "disc": "1",
+            "date": "2012",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280000,
+          "album_id": "fa9043fb-a1d1-4262-b3ef-59b7d2acf70c",
+          "recording": "bf35e0a1-5377-448e-9658-098515bacf06",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 2.89 秒 · 专辑一致"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/1d0991b2-0a6d-3f9f-b04b-e9ca2f8a836b",
+          "tags": {
+            "title": "葡萄成熟時",
+            "artist": "陳奕迅",
+            "album": "U87",
+            "track": "6/12",
+            "disc": "1",
+            "date": "2005-08",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 280000,
+          "album_id": "1d0991b2-0a6d-3f9f-b04b-e9ca2f8a836b",
+          "recording": "bf35e0a1-5377-448e-9658-098515bacf06",
+          "acoustic": false,
+          "rank": 96,
+          "reason": "歌名与艺人匹配 · 时长差 2.89 秒 · 专辑一致"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 22 条候选"
+      ]
+    }
+  }
+]

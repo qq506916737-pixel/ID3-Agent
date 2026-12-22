@@ -1,0 +1,1456 @@
+[
+  {
+    "song": {
+      "id": "be9e8f8ff3d3b0981125b352231078b4ccfe4055a26c5711b5a71d9dffeab4a0",
+      "name": "A State of Trance Episode 1110 [@astateoftrance].mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\A State of Trance Episode 1110 [@astateoftrance].mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 7294877,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b2a6e5ed-9c3e-4f84-91b2-007d6597a6b3",
+          "tags": {
+            "title": "2023-03-02: A State of Trance #1110",
+            "artist": "Armin van Buuren,Ruben de Ronde&Ferry Corsten",
+            "album": "2023-03-02: A State of Trance #1110",
+            "track": "1/1",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 7295346,
+          "album_id": "b2a6e5ed-9c3e-4f84-91b2-007d6597a6b3",
+          "recording": "7f10d478-c4d0-4937-8f7d-58e5351f584a",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "标题缺少依据"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/a-state-of-trance-intro/1449851450?i=1449851451&uo=4",
+          "tags": {
+            "title": "A State of Trance (Intro)",
+            "artist": "Armin van Buuren",
+            "album": "Asot 899 - A State of Trance Episode 899 (Who's Afraid of 138?! Special)",
+            "track": "1/35",
+            "disc": "1/1",
+            "date": "2019-01-17",
+            "genre": "迷幻舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 117641,
+          "album_id": "1449851450",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/89ffec11-1382-41b5-ab04-0886b4d3a5ab",
+          "tags": {
+            "title": "State of Trance",
+            "artist": "Pattronix",
+            "album": "State of Trance",
+            "track": "1/1",
+            "disc": "1",
+            "date": "2022-09-29",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 331500,
+          "album_id": "89ffec11-1382-41b5-ab04-0886b4d3a5ab",
+          "recording": "1d4fa9fc-9a10-475b-be7c-31dbd18b4518",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f6d3dd05-e84e-47a6-8d94-5f1dfde1171b",
+          "tags": {
+            "title": "State of Trance",
+            "artist": "Shamanic Drumming World",
+            "album": "Drums Trance of World: Ritual Native Drumming, Ancient Sounds, Ethnic Journey, Healing Meditation",
+            "track": "22/30",
+            "disc": "1",
+            "date": "2018-08-14",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 222453,
+          "album_id": "f6d3dd05-e84e-47a6-8d94-5f1dfde1171b",
+          "recording": "4d773b70-ef0d-4fdd-a2cc-11f8eab03562",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/d979f2f5-a6db-4307-822b-179e07958390",
+          "tags": {
+            "title": "A State of Trance – A State of Trance 2017",
+            "artist": "Armin van Buuren",
+            "album": "A State of Trance 806",
+            "track": "13/37",
+            "disc": "1",
+            "date": "2017-03-23",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 109838,
+          "album_id": "d979f2f5-a6db-4307-822b-179e07958390",
+          "recording": "e55cbec7-1614-4621-b1bb-ac3af8af54f0",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/a-state-of-trance-intro/1343275561?i=1343275640&uo=4",
+          "tags": {
+            "title": "A State of Trance (Intro)",
+            "artist": "Armin van Buuren",
+            "album": "A State of Trance Episode 850, Pt. 2 (+ Xxl Guest Mix: Gareth Emery & Ashley Wallbridge)",
+            "track": "1/32",
+            "disc": "1/2",
+            "date": "2018-02-01",
+            "genre": "迷幻舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 103938,
+          "album_id": "1343275561",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 15 条候选",
+        "MusicBrainz · 12 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "42d1d63dce9d3f91d8e54add0051aacb752402043879fc6c718b52d6327f3cf5",
+      "name": "BLACK BOX - VALORANT.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\BLACK BOX - VALORANT.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 239804,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you-feat-the-midnight/6810390150?i=6810390326&uo=4",
+          "tags": {
+            "title": "Die for You (feat. the Midnight)",
+            "artist": "From Ashes to New & The Midnight",
+            "album": "Reflections (Deluxe)",
+            "track": "16/16",
+            "disc": "1/1",
+            "date": "2026-11-13",
+            "genre": "金屬樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "From Ashes to New",
+            "isrc": ""
+          },
+          "ms": 260833,
+          "album_id": "6810390150",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/bfd97c70-190a-4ecd-a08e-90ae31ddf0f0",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Telepath",
+            "album": "Fire One",
+            "track": "3/11",
+            "disc": "1",
+            "date": "2006",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 277026,
+          "album_id": "bfd97c70-190a-4ecd-a08e-90ae31ddf0f0",
+          "recording": "3720c048-8801-4c7a-8342-b78f6c9c2e3b",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you/1860126452?i=1860126456&uo=4",
+          "tags": {
+            "title": "Die for You",
+            "artist": "From Ashes to New",
+            "album": "Reflections",
+            "track": "4/12",
+            "disc": "1/1",
+            "date": "2026-03-06",
+            "genre": "硬搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207345,
+          "album_id": "1860126452",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you-feat-neoni/6796448624?i=6796448625&uo=4",
+          "tags": {
+            "title": "Die for You (feat. Neoni)",
+            "artist": "From Ashes to New & Neoni",
+            "album": "Die for You (feat. Neoni) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2026-08-21",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 207345,
+          "album_id": "6796448624",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/2c1dcb42-621a-4c0f-82b7-56f44c1990a8",
+          "tags": {
+            "title": "Black Box",
+            "artist": "Hospital Bombers",
+            "album": "Footnotes",
+            "track": "9/13",
+            "disc": "1",
+            "date": "2007-12",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 197333,
+          "album_id": "2c1dcb42-621a-4c0f-82b7-56f44c1990a8",
+          "recording": "8e593575-bc9a-4094-bc86-fc8920d3dd8c",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/d0c431f2-1973-43ec-81e8-2566ceac75f2",
+          "tags": {
+            "title": "SUPERPOWER (VALORANT)",
+            "artist": "8-Bit Arcade",
+            "album": "By Request, Vol. 273",
+            "track": "63/80",
+            "disc": "1",
+            "date": "2024-08-27",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 173000,
+          "album_id": "d0c431f2-1973-43ec-81e8-2566ceac75f2",
+          "recording": "c8661b4f-608e-40be-b014-9a9ffb546141",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 5 条候选",
+        "MusicBrainz · 13 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "9a3e27421455034b809c6735747fafd9d4de9b0afa01698b0d265924fdb306d5",
+      "name": "Background Check.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Background Check.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 29806,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/background-check/1808036643?i=1808036935&uo=4",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Theodore Shapiro",
+            "album": "Another Simple Favor (Original Motion Picture Soundtrack)",
+            "track": "11/28",
+            "disc": "1/1",
+            "date": "2025-05-02",
+            "genre": "原創音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 47478,
+          "album_id": "1808036643",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/8e93dc6b-55c5-47be-b252-2eff0314e904",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Theodore Shapiro",
+            "album": "Another Simple Favor: Original Motion Picture Soundtrack",
+            "track": "11/28",
+            "disc": "1",
+            "date": "2025-05-02",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 47478,
+          "album_id": "8e93dc6b-55c5-47be-b252-2eff0314e904",
+          "recording": "0eeb8637-a104-4b9a-b826-85fca35f9e20",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/ba6a5476-ce85-4c40-8ce6-1db27863bd82",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Logic",
+            "album": "Psychological",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2009-12-24",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 55000,
+          "album_id": "ba6a5476-ce85-4c40-8ce6-1db27863bd82",
+          "recording": "619854be-5434-4246-811a-568ba72dbbdd",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/0b47b5c8-0104-4014-9f03-028f9cc81f41",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Logic",
+            "album": "Psychological",
+            "track": "4/12",
+            "disc": "1",
+            "date": "2009",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 57000,
+          "album_id": "0b47b5c8-0104-4014-9f03-028f9cc81f41",
+          "recording": "619854be-5434-4246-811a-568ba72dbbdd",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/3f0ee1a7-09ee-4774-8f43-b0dba2c9aaaf",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Stephen Gallagher",
+            "album": "The Sorrows (Original Motion Picture Soundtrack)",
+            "track": "7/17",
+            "disc": "1",
+            "date": "2013-04-11",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 59876,
+          "album_id": "3f0ee1a7-09ee-4774-8f43-b0dba2c9aaaf",
+          "recording": "f4411d7d-eea5-4626-9aee-93a069ec3195",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/background-check/1788187915?i=1788187918&uo=4",
+          "tags": {
+            "title": "Background Check",
+            "artist": "Atman True",
+            "album": "Background",
+            "track": "1/8",
+            "disc": "1/1",
+            "date": "2024-12-28",
+            "genre": "電子音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 71099,
+          "album_id": "1788187915",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 14 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "f72d6f4329c7aeb5cf80669fd40f2c3c19ff15fbae04334d116f08faa750d3e6",
+      "name": "Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+      "tags": {
+        "title": "Burn It All Down (ft. PVRIS) | Worlds 2021 - League of Legends",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 212114,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/know-my-name-feat-coco-jones-soyeon-i-dle/6808424295?i=6808424296&uo=4",
+          "tags": {
+            "title": "Know My Name (feat. Coco Jones, SOYEON & i-dle)",
+            "artist": "True Damage, League of Legends Music, Sofía Reyes & Vic Mensa",
+            "album": "Know My Name (feat. Coco Jones, SOYEON & i-dle) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2026-10-08",
+            "genre": "流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 212237,
+          "album_id": "6808424295",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/67923436-7235-4739-8b09-65b3ff7830fe",
+          "tags": {
+            "title": "Star Walkin' (League of Legends Worlds Anthem)",
+            "artist": "Lil Nas X",
+            "album": "Bravo Hits 120",
+            "track": "3/23",
+            "disc": "2",
+            "date": "2023-02-10",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 211640,
+          "album_id": "67923436-7235-4739-8b09-65b3ff7830fe",
+          "recording": "579d9e78-1089-4051-824c-e40aa63f56f6",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/free/1756954108?i=1756954112&uo=4",
+          "tags": {
+            "title": "Free",
+            "artist": "Calvin Harris & Ellie Goulding",
+            "album": "Free - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2024-08-09",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 212345,
+          "album_id": "1756954108",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/df011b19-8f58-4e5f-80ed-d10c50622744",
+          "tags": {
+            "title": "Star Walkin’ (League of Legends Worlds Anthem)",
+            "artist": "Lil Nas X",
+            "album": "Hitzone: Best of 2022",
+            "track": "24/25",
+            "disc": "1",
+            "date": "2022-11-18",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 211560,
+          "album_id": "df011b19-8f58-4e5f-80ed-d10c50622744",
+          "recording": "579d9e78-1089-4051-824c-e40aa63f56f6",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b0f5d434-af48-4be3-978b-4b7ef2c98c47",
+          "tags": {
+            "title": "STAR WALKIN’ (League of Legends Worlds Anthem)",
+            "artist": "Lil Nas X",
+            "album": "Hitzone: Best of 2022",
+            "track": "23/24",
+            "disc": "1",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 211000,
+          "album_id": "b0f5d434-af48-4be3-978b-4b7ef2c98c47",
+          "recording": "579d9e78-1089-4051-824c-e40aa63f56f6",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/2e2ba91c-8874-4f9e-9ce3-46b7082f5433",
+          "tags": {
+            "title": "Star Walkin' (League Of Legends Worlds Anthem)",
+            "artist": "Lil Nas X",
+            "album": "The Dome Vol. 103",
+            "track": "2/25",
+            "disc": "1",
+            "date": "2022-11-25",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 211000,
+          "album_id": "2e2ba91c-8874-4f9e-9ce3-46b7082f5433",
+          "recording": "579d9e78-1089-4051-824c-e40aa63f56f6",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "歌名冲突"
+        }
+      ],
+      "notes": [
+        "iTunes · 4 条候选",
+        "MusicBrainz · 29 条候选",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 17 条候选",
+        "iTunes · 20 条候选",
+        "MusicBrainz · 29 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "be34d207d7e8f4ee33a463126ee1d1100a30d05cc4372f1b5f0566925bf708ad",
+      "name": "Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+      "tags": {
+        "title": "Die For You ft. Grabbitz // Official Music Video // VALORANT Champions 2021",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 218096,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/die-for-you/1833372288?i=1833372290&uo=4",
+          "tags": {
+            "title": "Die For You",
+            "artist": "VALORANT Music & Grabbitz",
+            "album": "Die For You - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2021-11-22",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 212927,
+          "album_id": "1833372288",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/if-the-sun-burns-out-tonight/6802396880?i=6802397043&uo=4",
+          "tags": {
+            "title": "If The Sun Burns Out Tonight",
+            "artist": "VALORANT Music, Grabbitz, Oli Sykes & Courtney LaPlante",
+            "album": "If The Sun Burns Out Tonight - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2026-09-16",
+            "genre": "金屬樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 226403,
+          "album_id": "6802396880",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/ticking-away/1833385237?i=1833385238&uo=4",
+          "tags": {
+            "title": "Ticking Away",
+            "artist": "VALORANT Music, Grabbitz & bbno$",
+            "album": "Ticking Away - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2023-07-31",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 205271,
+          "album_id": "1833385237",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/calm-before-the-storm/76160059?i=76159953&uo=4",
+          "tags": {
+            "title": "Calm Before the Storm",
+            "artist": "Fall Out Boy",
+            "album": "Take This to Your Grave",
+            "track": "10/12",
+            "disc": "1/1",
+            "date": "2003-05-06",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 267387,
+          "album_id": "76160059",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 4 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "9c400f7837ec3e1024059642170360c585dfaf8a2ff814b6b8e6a8d6f64110bc",
+      "name": "MetaLabz.gg  Space.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\MetaLabz.gg  Space.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 1839840,
+      "version": "2.4",
+      "bitrate": 320,
+      "rate": 48000,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/c42a48de-8bf8-44c9-8baa-98292b359237",
+          "tags": {
+            "title": "Space On Space",
+            "artist": "Michael Cosmic",
+            "album": "Cosmic Paradise - Peace In The World - Cosmic Records",
+            "track": "3/4",
+            "disc": "1",
+            "date": "2017",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1305000,
+          "album_id": "c42a48de-8bf8-44c9-8baa-98292b359237",
+          "recording": "1d3f6aa4-02eb-410a-bf7d-23db12ab4dff",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b5528d7f-3f40-45a3-8447-b84b8d6b473b",
+          "tags": {
+            "title": "space in space",
+            "artist": "sevenism",
+            "album": "sporal loops",
+            "track": "4/7",
+            "disc": "1",
+            "date": "2023-09-01",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 1102670,
+          "album_id": "b5528d7f-3f40-45a3-8447-b84b8d6b473b",
+          "recording": "9c51fdc9-763b-43a2-af95-08157ccd32c0",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/6cd2244f-52c1-466e-b0b5-a1371e41424a",
+          "tags": {
+            "title": "Space Between Space",
+            "artist": "danielfuzztone",
+            "album": "Thoughts & Abandonment",
+            "track": "16/19",
+            "disc": "1",
+            "date": "2021-04-07",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 465000,
+          "album_id": "6cd2244f-52c1-466e-b0b5-a1371e41424a",
+          "recording": "9eb1117a-fcfa-4c91-83a2-abdc7735ed3c",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/b8c75dda-e29a-4f98-964a-09a0fb70113d",
+          "tags": {
+            "title": "Space on Space",
+            "artist": "Karera Musication",
+            "album": "Ichi the Killer",
+            "track": "10/15",
+            "disc": "1",
+            "date": "2001-12-15",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 450000,
+          "album_id": "b8c75dda-e29a-4f98-964a-09a0fb70113d",
+          "recording": "658b9777-c67d-43bc-aafc-6ca8bcac6a9c",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/f6024f61-e80d-4ac6-937b-f60d09139220",
+          "tags": {
+            "title": "Space To Space",
+            "artist": "Ayatsugu_Otowa",
+            "album": "失格少女が空を仰ぐ",
+            "track": "5/13",
+            "disc": "1",
+            "date": "2016-12-31",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 383000,
+          "album_id": "f6024f61-e80d-4ac6-937b-f60d09139220",
+          "recording": "44bba362-dedd-40fa-99bf-70772165a22a",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/683534c4-5757-4dba-bda9-36c13af7be83",
+          "tags": {
+            "title": "Space Space Space Shuttle",
+            "artist": "FOG",
+            "album": "Fogesque",
+            "track": "6/9",
+            "disc": "1",
+            "date": "2020-11-16",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 252200,
+          "album_id": "683534c4-5757-4dba-bda9-36c13af7be83",
+          "recording": "ba67b120-2a7d-4ef0-b5b5-598809398807",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 0 条候选",
+        "MusicBrainz · 14 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "1c4ce226fb3fed593950fa3a693fd7d491632a83ff5849bcc67572defd1be8d6",
+      "name": "POP STARS.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\POP STARS.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 202945,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/1ad7ab50-fe97-4a06-90ae-c2f0aee22a53",
+          "tags": {
+            "title": "Pop Stars",
+            "artist": "Purple Haze",
+            "album": "Voices Only 2006",
+            "track": "5/18",
+            "disc": "2",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 203546,
+          "album_id": "1ad7ab50-fe97-4a06-90ae-c2f0aee22a53",
+          "recording": "f51da6aa-74e4-47fe-b542-69ec87565cc6",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "缺少艺人佐证"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars-feat-tre-watson/1700752658?i=1700752837&uo=4",
+          "tags": {
+            "title": "Pop/Stars (feat. Tre Watson)",
+            "artist": "Jonathan Young",
+            "album": "Young's Old Covers (2019-2021)",
+            "track": "7/50",
+            "disc": "1/1",
+            "date": "2021-12-14",
+            "genre": "搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 206309,
+          "album_id": "1700752658",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars/1648267488?i=1648267500&uo=4",
+          "tags": {
+            "title": "Pop / Stars",
+            "artist": "Lollia",
+            "album": "Level 01",
+            "track": "12/13",
+            "disc": "1/1",
+            "date": "2019-08-23",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 197110,
+          "album_id": "1648267488",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/ea9901d6-9ebd-4a4e-8a6c-1b6548fbc460",
+          "tags": {
+            "title": "Pop/Stars",
+            "artist": "Man on the Internet",
+            "album": "Pop/Stars",
+            "track": "1/1",
+            "disc": "1",
+            "date": "2021-03-17",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 194469,
+          "album_id": "ea9901d6-9ebd-4a4e-8a6c-1b6548fbc460",
+          "recording": "eb991a90-380d-41f8-80d1-ed77e43800cc",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/pop-stars-feat-cristina-vee/1742109855?i=1742110129&uo=4",
+          "tags": {
+            "title": "Pop/Stars (feat. Cristina Vee)",
+            "artist": "RichaadEB",
+            "album": "Pop/Stars (feat. Cristina Vee) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2019-03-27",
+            "genre": "硬搖滾",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 193765,
+          "album_id": "1742109855",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "MusicBrainz",
+          "url": "https://musicbrainz.org/release/c9df9d09-e970-48fc-97f5-8a12452ed080",
+          "tags": {
+            "title": "Pop Stars",
+            "artist": "Chris T-T",
+            "album": "Live Tonight",
+            "track": "13/15",
+            "disc": "1",
+            "date": "2004-09-16",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 193000,
+          "album_id": "c9df9d09-e970-48fc-97f5-8a12452ed080",
+          "recording": "13d8cebf-53b8-4771-a28a-a32a32ae337d",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · 11 条候选"
+      ]
+    }
+  },
+  {
+    "song": {
+      "id": "f8e31e7aa49e3ecf1b74227e354a5e9049a4f715bbbc68c7153b652a2696d2ec",
+      "name": "cat1.mp3",
+      "path": "C:\\Users\\admin\\Pictures\\music\\audio\\mp3\\cat1.mp3",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "duration": 262191,
+      "version": "2.4",
+      "bitrate": 128,
+      "rate": 44100,
+      "issue": "缺少标题或艺人",
+      "error": ""
+    },
+    "result": {
+      "status": "unresolved",
+      "tags": {
+        "title": "",
+        "artist": "",
+        "album": "",
+        "track": "",
+        "disc": "",
+        "date": "",
+        "genre": "",
+        "composer": "",
+        "lyricist": "",
+        "album_artist": "",
+        "isrc": ""
+      },
+      "reason": "没有同时满足录音条件的候选",
+      "evidence": [
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/1/1865539712?i=1865539713&uo=4",
+          "tags": {
+            "title": "(1)",
+            "artist": "MAN B & ITACHI20",
+            "album": "(1) - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2025-12-30",
+            "genre": "Hip-Hop/Rap",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 230042,
+          "album_id": "1865539712",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/careless-whisper/429945575?i=429945616&uo=4",
+          "tags": {
+            "title": "Careless Whisper",
+            "artist": "George Michael",
+            "album": "Ladies & Gentlemen",
+            "track": "3/14",
+            "disc": "1/2",
+            "date": "1984-07-24",
+            "genre": "流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 300107,
+          "album_id": "429945575",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/wish-you-were-gay/1450695723?i=1450695871&uo=4",
+          "tags": {
+            "title": "wish you were gay",
+            "artist": "Billie Eilish",
+            "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+            "track": "6/14",
+            "disc": "1/1",
+            "date": "2019-03-03",
+            "genre": "另類音樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 221543,
+          "album_id": "1450695723",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/paris/1207120422?i=1207120538&uo=4",
+          "tags": {
+            "title": "Paris",
+            "artist": "The Chainsmokers",
+            "album": "Memories...Do Not Open",
+            "track": "8/12",
+            "disc": "1/1",
+            "date": "2017-01-13",
+            "genre": "舞曲",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 221509,
+          "album_id": "1207120422",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/as-if-its-your-last/1251249729?i=1251249891&uo=4",
+          "tags": {
+            "title": "As If It's Your Last",
+            "artist": "BLACKPINK",
+            "album": "AS IF IT'S YOUR LAST - Single",
+            "track": "1/1",
+            "disc": "1/1",
+            "date": "2017-06-22",
+            "genre": "韓國流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 215250,
+          "album_id": "1251249729",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        },
+        {
+          "source": "iTunes",
+          "url": "https://music.apple.com/hk/album/lose-my-mind-feat-doja-cat/1810796698?i=1810796700&uo=4",
+          "tags": {
+            "title": "Lose My Mind (feat. Doja Cat)",
+            "artist": "Don Toliver",
+            "album": "F1 The Album",
+            "track": "1/17",
+            "disc": "1/1",
+            "date": "2025-04-30",
+            "genre": "流行樂",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "群星",
+            "isrc": ""
+          },
+          "ms": 209051,
+          "album_id": "1810796698",
+          "recording": "",
+          "acoustic": false,
+          "rank": 0,
+          "reason": "时长不符"
+        }
+      ],
+      "notes": [
+        "iTunes · 20 条候选",
+        "MusicBrainz · HTTP 503"
+      ]
+    }
+  }
+]

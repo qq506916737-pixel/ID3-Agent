@@ -1,0 +1,348 @@
+[
+  [
+    "A State of Trance Episode 1110 [@astateoftrance].mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        0,
+        1819,
+        3639,
+        5458,
+        6914
+      ],
+      "events": [
+        [
+          "Music",
+          0.6655
+        ],
+        [
+          "Speech",
+          0.1051
+        ],
+        [
+          "Electronic music",
+          0.0635
+        ],
+        [
+          "Trance music",
+          0.0563
+        ],
+        [
+          "Techno",
+          0.0327
+        ]
+      ],
+      "music": 0.6655,
+      "speech": 0.1051,
+      "singing": 0.0044,
+      "silence": 0.0001,
+      "language": "en",
+      "speech_tokens": 38,
+      "transcript_status": "decoded",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "BLACK BOX - VALORANT.mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        27,
+        111,
+        195
+      ],
+      "events": [
+        [
+          "Music",
+          0.9658
+        ],
+        [
+          "Electronic dance music",
+          0.0533
+        ],
+        [
+          "Electronic music",
+          0.0399
+        ],
+        [
+          "Steelpan",
+          0.0226
+        ],
+        [
+          "House music",
+          0.0203
+        ]
+      ],
+      "music": 0.9658,
+      "speech": 0.0003,
+      "singing": 0.0009,
+      "silence": 0.0,
+      "language": "",
+      "speech_tokens": 0,
+      "transcript_status": "no_voice",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "Background Check.mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        0
+      ],
+      "events": [
+        [
+          "Music",
+          0.9547
+        ],
+        [
+          "Percussion",
+          0.1892
+        ],
+        [
+          "Musical instrument",
+          0.1496
+        ],
+        [
+          "Drum",
+          0.1377
+        ],
+        [
+          "Cymbal",
+          0.1072
+        ]
+      ],
+      "music": 0.9547,
+      "speech": 0.0002,
+      "singing": 0.0016,
+      "silence": 0.0001,
+      "language": "",
+      "speech_tokens": 0,
+      "transcript_status": "no_voice",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        24,
+        98,
+        171
+      ],
+      "events": [
+        [
+          "Music",
+          0.7833
+        ],
+        [
+          "Speech",
+          0.0272
+        ],
+        [
+          "Pop music",
+          0.0252
+        ],
+        [
+          "Music of Asia",
+          0.0215
+        ],
+        [
+          "Singing",
+          0.0183
+        ]
+      ],
+      "music": 0.7833,
+      "speech": 0.0272,
+      "singing": 0.0183,
+      "silence": 0.0002,
+      "language": "",
+      "speech_tokens": 50,
+      "transcript_status": "low_signal",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        25,
+        101,
+        176
+      ],
+      "events": [
+        [
+          "Music",
+          0.878
+        ],
+        [
+          "Electronic music",
+          0.0422
+        ],
+        [
+          "Dubstep",
+          0.0388
+        ],
+        [
+          "Drum and bass",
+          0.0344
+        ],
+        [
+          "Independent music",
+          0.0232
+        ]
+      ],
+      "music": 0.878,
+      "speech": 0.0006,
+      "singing": 0.015,
+      "silence": 0.0002,
+      "language": "",
+      "speech_tokens": 0,
+      "transcript_status": "no_voice",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "MetaLabz.gg  Space.mp3",
+    {
+      "status": "ok",
+      "kind": "speech",
+      "at_seconds": [
+        0,
+        455,
+        911,
+        1367,
+        1731
+      ],
+      "events": [
+        [
+          "Speech",
+          0.7012
+        ],
+        [
+          "Silence",
+          0.2669
+        ],
+        [
+          "Narration, monologue",
+          0.0112
+        ],
+        [
+          "Speech synthesizer",
+          0.0103
+        ],
+        [
+          "Pig",
+          0.0032
+        ]
+      ],
+      "music": 0.0003,
+      "speech": 0.7012,
+      "singing": 0.0,
+      "silence": 0.2669,
+      "language": "en",
+      "speech_tokens": 50,
+      "transcript_status": "decoded",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "POP STARS.mp3",
+    {
+      "status": "ok",
+      "kind": "music",
+      "at_seconds": [
+        23,
+        93,
+        162
+      ],
+      "events": [
+        [
+          "Music",
+          0.8714
+        ],
+        [
+          "Pop music",
+          0.0495
+        ],
+        [
+          "Electronic music",
+          0.027
+        ],
+        [
+          "Dubstep",
+          0.0238
+        ],
+        [
+          "Exciting music",
+          0.0229
+        ]
+      ],
+      "music": 0.8714,
+      "speech": 0.0026,
+      "singing": 0.0157,
+      "silence": 0.0001,
+      "language": "",
+      "speech_tokens": 0,
+      "transcript_status": "no_voice",
+      "error": "",
+      "local_agreement": []
+    }
+  ],
+  [
+    "cat1.mp3",
+    {
+      "status": "ok",
+      "kind": "other",
+      "at_seconds": [
+        30,
+        123,
+        215
+      ],
+      "events": [
+        [
+          "Animal",
+          0.3795
+        ],
+        [
+          "Domestic animals, pets",
+          0.345
+        ],
+        [
+          "Cat",
+          0.3009
+        ],
+        [
+          "Meow",
+          0.1841
+        ],
+        [
+          "Speech",
+          0.1017
+        ]
+      ],
+      "music": 0.0027,
+      "speech": 0.1017,
+      "singing": 0.0015,
+      "silence": 0.0035,
+      "language": "ja",
+      "speech_tokens": 50,
+      "transcript_status": "decoded",
+      "error": "",
+      "local_agreement": []
+    }
+  ]
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "file": "一絲不掛.mp3",
+    "sha256": "7065bf4a0cb8993513c80ea470274ebab3076a19ab4faeeb36aa2bd83665bea7",
+    "id3": "2.4",
+    "duration_ms": 242338,
+    "tags": {
+      "title": "一絲不掛",
+      "artist": "陳奕迅",
+      "album": "Time Flies",
+      "track": "一絲不掛"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 9277,
+    "packet_sha256": "b40fd6f4f3f2cc2e14781d24350abfdadb7f55efee429cd5e3ae143fcbbcf54d"
+  },
+  {
+    "file": "你的背包 國.mp3",
+    "sha256": "3b6f73cf4ad50b1df9b29cf98b50edd942b308858dce2e501036de5267d55663",
+    "id3": "2.4",
+    "duration_ms": 237949,
+    "tags": {
+      "title": "你的背包 (國)",
+      "artist": "陳奕迅",
+      "album": "七 (新歌+精選)",
+      "track": "你的背包 (國)"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 9109,
+    "packet_sha256": "ba686efc3aad9d7d8ebf05058c616a158745affb8f898ec516ad4322faf75589"
+  },
+  {
+    "file": "你給我聽好.mp3",
+    "sha256": "5dd132e70631fe0d06aefd0881090c42842a50fc8ddc2ba689e798524afc69a3",
+    "id3": "2.4",
+    "duration_ms": 288444,
+    "tags": {
+      "title": "你給我聽好",
+      "artist": "陳奕迅",
+      "album": "rice & shine",
+      "track": "你給我聽好"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 11042,
+    "packet_sha256": "4c64c6a92efec5c950277ebcc787ed217182c633c34d17848a9d8201018bddaf"
+  },
+  {
+    "file": "兄妹 國.mp3",
+    "sha256": "ce7767a6274f449010367eddd921e1b1a93da3182c645aa4793c504c94c5c5a3",
+    "id3": "2.3",
+    "duration_ms": 210051,
+    "tags": {
+      "title": "兄妹 (國)",
+      "artist": "陳奕迅",
+      "album": "七 (新歌+精選)",
+      "track": "兄妹/"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 8041,
+    "packet_sha256": "bca282fe463610f9e1c312e72ed49e18a6d670b9fbc113b0742a9921ad195254"
+  },
+  {
+    "file": "十年 國.mp3",
+    "sha256": "43706df78a3e6c330ca8e0593d3eb27e55d9744b18f1c6f9876699a6ec8892e2",
+    "id3": "2.4",
+    "duration_ms": 204696,
+    "tags": {
+      "title": "十年 (國)",
+      "artist": "陳奕迅",
+      "album": "七 (新歌+精選)",
+      "track": "十年 (國)"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 7836,
+    "packet_sha256": "5bd189f15fad1f795bb2715c26708d92a0363b94ee88e86a73286673c232eee4"
+  },
+  {
+    "file": "十面埋伏.mp3",
+    "sha256": "d86fd09a2a2d36dd27f5ac3de432566e73bf4350301eca0142772880270a4ac4",
+    "id3": "2.4",
+    "duration_ms": 232202,
+    "tags": {
+      "title": "十面埋伏",
+      "artist": "陳奕迅",
+      "album": "Live For Today",
+      "track": "十面埋伏"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 8889,
+    "packet_sha256": "55ae85b892d7a21f97a539622d746a360ea16ef0b9504ffc42a49f0e4d7cf93c"
+  },
+  {
+    "file": "喜歡一個人.mp3",
+    "sha256": "2eefc515c6387045a32951cc3154848c1087e84d63df8df9b8ced39d58660aa5",
+    "id3": "2.4",
+    "duration_ms": 273476,
+    "tags": {
+      "title": "喜歡一個人",
+      "artist": "陳奕迅",
+      "album": "準備中",
+      "track": "喜歡一個人"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 10469,
+    "packet_sha256": "e882470e8151f801a74da51eab2b841116ce6cc047f0a167dabea13be7b61945"
+  },
+  {
+    "file": "囍帖街.mp3",
+    "sha256": "0cf8fcf489faa47c08e55b55dd7baaf247365566b4c30caa642a1ffc6b7212b3",
+    "id3": "2.4",
+    "duration_ms": 267624,
+    "tags": {
+      "title": "囍帖街",
+      "artist": "陳奕迅",
+      "album": "Eason Chan Duo Concert 2010",
+      "track": "囍帖街"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 10245,
+    "packet_sha256": "257e933e39a7a809defe617c9cd43b26cdde951b1ec5740d32c35dd540de7357"
+  },
+  {
+    "file": "四季.mp3",
+    "sha256": "bdb4f75fa9e6243348c0d9d25f6111f8c8831a1659564a06247bc79b956fb908",
+    "id3": "2.4",
+    "duration_ms": 244898,
+    "tags": {
+      "title": "四季",
+      "artist": "陳奕迅",
+      "album": "四季",
+      "track": "四季"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 9375,
+    "packet_sha256": "c954a58ca67367a92f9132c512beea84cc10c507f57200bf7c184df1737d7620"
+  },
+  {
+    "file": "於心有愧.mp3",
+    "sha256": "873fe87604aeb3c8dfc1fdaa9543e15aca8bde3de9965f5ea26cc8caf71b3ffc",
+    "id3": "2.4",
+    "duration_ms": 238132,
+    "tags": {
+      "title": "於心有愧",
+      "artist": "陳奕迅",
+      "album": "H3M",
+      "track": "於心有愧"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 9116,
+    "packet_sha256": "e1945a54bbbbf3155b9768d1b244de75888f6bce9ea3b8e2588554c24b3d752a"
+  },
+  {
+    "file": "明年今日.mp3",
+    "sha256": "27d41681ba61f29fd070df04fe59c2af68158014d8290fdb0358c3e1448b7ffb",
+    "id3": "2.4",
+    "duration_ms": 206184,
+    "tags": {
+      "title": "明年今日",
+      "artist": "陳奕迅",
+      "album": "The Line Up",
+      "track": "明年今日"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 7893,
+    "packet_sha256": "7e3833eff92d1524375b15ea7141106a347bf290e2ba6170c6072155fa8a2641"
+  },
+  {
+    "file": "最佳損友.mp3",
+    "sha256": "89d34781d24c9721d7bf5c17adad1f3e757c3285928f0e4640c71ff5a67e00a4",
+    "id3": "2.4",
+    "duration_ms": 233639,
+    "tags": {
+      "title": "最佳損友",
+      "artist": "陳奕迅",
+      "album": "Life Continues",
+      "track": "最佳損友"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 8944,
+    "packet_sha256": "877804b5f9f7c10d4c71a1480f07f3acd76ab59a06f3fc1e642c5ae952efe3f5"
+  },
+  {
+    "file": "歲月如歌.mp3",
+    "sha256": "0e56121505ce2ad9c89e5d81e473a01a1ab22c570d725eeccd5371c1983f274a",
+    "id3": "2.4",
+    "duration_ms": 207935,
+    "tags": {
+      "title": "歲月如歌",
+      "artist": "陳奕迅",
+      "album": "Live For Today",
+      "track": "歲月如歌"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 7960,
+    "packet_sha256": "237a7464230b9d159b02e6bc3ede624bcd69c3b3e4bd366c7fff0809266e99cd"
+  },
+  {
+    "file": "淘汰.mp3",
+    "sha256": "7a9fc9211699321664197cbb98e0d00009270edc8d523c8c3dcdabd0962b9d10",
+    "id3": "2.4",
+    "duration_ms": 283690,
+    "tags": {
+      "title": "淘汰",
+      "artist": "陳奕迅",
+      "album": "認了吧",
+      "track": "淘汰"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 10860,
+    "packet_sha256": "035b09f0d61f518eedfaccc311024f441b179df29f49b856cf718bfab1f1c4e0"
+  },
+  {
+    "file": "落花流水.mp3",
+    "sha256": "8fd9d744a4b3bd9c7f1d9b1458a2f45e5299082e82b61c03a37acd160d60b825",
+    "id3": "2.4",
+    "duration_ms": 237610,
+    "tags": {
+      "title": "落花流水",
+      "artist": "陳奕迅",
+      "album": "Life Continues",
+      "track": "落花流水"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 9096,
+    "packet_sha256": "1148682f13130a496e1d846bcdacca6e32acdd617ea69cb4a82c9bbaeac478c7"
+  },
+  {
+    "file": "葡萄成熟時.mp3",
+    "sha256": "5140482a233bfa8d81db25c899c18183ca1b85a43d75df9e0ade51e4f8631389",
+    "id3": "2.4",
+    "duration_ms": 277107,
+    "tags": {
+      "title": "葡萄成熟時",
+      "artist": "陳奕迅",
+      "album": "U 87",
+      "track": "葡萄成熟時"
+    },
+    "track_syntax_ok": false,
+    "packet_count": 10608,
+    "packet_sha256": "493413e18d87935c12989c78539ef3a6b9e56edb1e449015007cee83eea52b62"
+  }
+]

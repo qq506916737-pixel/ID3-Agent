@@ -1,0 +1,23 @@
+[package]
+name = "shazamio-rust"
+version = "0.9.0"
+edition = "2021"
+license = "MIT"
+description = "Pure Rust port of ShazamIO asynchronous Shazam client built on shazamio-core-rust"
+
+[lib]
+name = "shazamio_rust"
+path = "src/lib.rs"
+
+[dependencies]
+shazamio-core-rust = { path = "../shazamio-core-rust" }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["sync", "time"] }
+futures = "0.3"
+csv = "1"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

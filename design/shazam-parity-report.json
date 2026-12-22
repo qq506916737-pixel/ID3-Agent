@@ -1,0 +1,243 @@
+{
+  "total": 59,
+  "passed": 59,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "cassette:apple_map:test_apple\\test_an_apple_id_resolves_to_a_shazam_track_key.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_apple\\test_an_id_the_service_cannot_resolve_at_all_is_reported.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_apple\\test_ids_sharing_one_track_collapse_into_a_single_entry.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_apple\\test_the_map_is_keyed_by_the_ids_shazam_stores.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_city_chart_resolves_its_country_and_city_slugs.yaml#2",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[afrobeats].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[alternative].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[country].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[dance].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[electronic].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[film-tv-and-stage].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[french-pop].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[hip-hop-rap].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[house].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[k-pop].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[latin].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[pop].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[randb-soul].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[reggae-dancehall].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[rock].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[singer-songwriter].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_a_world_genre_chart_answers_for_every_genre_the_enum_carries[worldwide].yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:chart_csv:test_charts\\test_the_world_chart_carries_two_hundred_ranked_entries.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:itunes_ids:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#1",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#2",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#3",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#4",
+      "match": true
+    },
+    {
+      "check": "cassette:apple_map:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#5",
+      "match": true
+    },
+    {
+      "check": "cassette:track_about:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#6",
+      "match": true
+    },
+    {
+      "check": "cassette:track_about:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#7",
+      "match": true
+    },
+    {
+      "check": "cassette:track_about:test_itunes\\test_songs_sharing_a_shazam_track_come_back_once.yaml#8",
+      "match": true
+    },
+    {
+      "check": "cassette:recognize:test_recognize\\test_recognize_bytes.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:recognize:test_recognize\\test_recognize_file.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:track_about:test_serializers\\test_the_built_url_resolves_and_a_dead_key_does_not.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:recognize:test_youtube\\test_a_recognized_track_leads_to_its_youtube_video.yaml#0",
+      "match": true
+    },
+    {
+      "check": "cassette:youtube:test_youtube\\test_a_recognized_track_leads_to_its_youtube_video.yaml#1",
+      "match": true
+    },
+    {
+      "check": "signature:Gloria.ogg:samples_ms",
+      "match": true
+    },
+    {
+      "check": "signature:Gloria.ogg:timezone",
+      "match": true
+    },
+    {
+      "check": "signature:probe.flac:samples_ms",
+      "match": true
+    },
+    {
+      "check": "signature:probe.flac:timezone",
+      "match": true
+    },
+    {
+      "check": "signature:落花流水.mp3:samples_ms",
+      "match": true
+    },
+    {
+      "check": "signature:落花流水.mp3:timezone",
+      "match": true
+    },
+    {
+      "check": "live:recognize:Gloria.ogg:track",
+      "match": true
+    },
+    {
+      "check": "live:recognize:Gloria.ogg:max_skew_1e-3_parity",
+      "match": true
+    },
+    {
+      "check": "live:recognize_bytes:Gloria.ogg:key",
+      "match": true
+    },
+    {
+      "check": "live:recognize:probe.flac:no_match",
+      "match": true
+    },
+    {
+      "check": "live:recognize:落花流水.mp3:track",
+      "match": true
+    },
+    {
+      "check": "live:track_about:53982678",
+      "match": true
+    },
+    {
+      "check": "live:get_youtube_data:53982678:both_reject_empty",
+      "match": true
+    },
+    {
+      "check": "live:apple_ids:single",
+      "match": true
+    },
+    {
+      "check": "live:apple_ids:batch_collapse",
+      "match": true
+    },
+    {
+      "check": "live:apple_ids:invalid_0_error",
+      "match": true
+    },
+    {
+      "check": "live:search_tracks_via_itunes:keys_in_order",
+      "match": true
+    },
+    {
+      "check": "live:charts:world_top5",
+      "match": true
+    },
+    {
+      "check": "live:charts:country_US_top5",
+      "match": true
+    },
+    {
+      "check": "live:charts:city_RU_Moscow_top5",
+      "match": true
+    },
+    {
+      "check": "live:charts:world_genre_rock_top5",
+      "match": true
+    },
+    {
+      "check": "live:charts:country_US_genre_pop_top5",
+      "match": true
+    }
+  ]
+}

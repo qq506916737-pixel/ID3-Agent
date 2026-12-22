@@ -1,0 +1,14 @@
+/node_modules/
+/dist/
+/src-tauri/target/
+/src-tauri/gen/
+/release/
+*.mp3
+!third_party/shazamio-core-rust/tests/data/*.mp3
+.env*
+*.log
+*.sqlite*
+/third_party/*/target/
+/third_party/ShazamIO/
+/third_party/shazamio-core/
+

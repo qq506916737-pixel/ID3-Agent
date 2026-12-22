@@ -1,0 +1,280 @@
+[
+  [
+    "A State of Trance Episode 1110 [@astateoftrance].mp3",
+    {
+      "status": "no_supported_recording",
+      "sha256": "d12ca27e90e9a5c930a980bf063e5fc220ad8e00fef5c3e2acdb53839619032e",
+      "seconds": 7295,
+      "matches": 2,
+      "recordings": 0,
+      "top_score": 0.9665414,
+      "ids": [
+        "bfe83411-293a-411b-97da-67fc56bb9edd",
+        "2085aaf5-b576-4e05-9830-fdf430c345ca"
+      ],
+      "message": ""
+    },
+    {
+      "Ok": []
+    }
+  ],
+  [
+    "BLACK BOX - VALORANT.mp3",
+    {
+      "status": "no_match",
+      "sha256": "2f2cbf18e7e17121be428641466171e170cce2aff099680083e56cca7918c38b",
+      "seconds": 240,
+      "matches": 0,
+      "recordings": 0,
+      "top_score": null,
+      "ids": [],
+      "message": ""
+    },
+    {
+      "Ok": []
+    }
+  ],
+  [
+    "Background Check.mp3",
+    {
+      "status": "no_match",
+      "sha256": "91a1b20dda9113f1861ae73b722785c9504f2f459d38bb2b48d96baeb13fa3f8",
+      "seconds": 30,
+      "matches": 0,
+      "recordings": 0,
+      "top_score": null,
+      "ids": [],
+      "message": ""
+    },
+    {
+      "Ok": []
+    }
+  ],
+  [
+    "Burn It All Down (ft. PVRIS)   Worlds 2021 - League of Legends.mp3",
+    {
+      "status": "candidates",
+      "sha256": "81b5c5bd4f9e628b8ad42d50213514cbdf5bdbd9e8da45416173958016ec97c6",
+      "seconds": 212,
+      "matches": 1,
+      "recordings": 3,
+      "top_score": 0.98322123,
+      "ids": [
+        "65f47202-67c5-47b9-bafd-f072af7643e0"
+      ],
+      "message": ""
+    },
+    {
+      "Ok": [
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/65f47202-67c5-47b9-bafd-f072af7643e0",
+          "tags": {
+            "title": "Burn It All Down (Denzel Curry remix)",
+            "artist": "League of Legends & PVRIS & Denzel Curry",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 215000,
+          "album_id": "",
+          "recording": "067f5f3d-01aa-4996-a226-203f09b596f9",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        },
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/65f47202-67c5-47b9-bafd-f072af7643e0",
+          "tags": {
+            "title": "League of Legends",
+            "artist": "Emiglio",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 214000,
+          "album_id": "",
+          "recording": "a990323f-cb5b-4569-9d80-ad769eadd67a",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        },
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/65f47202-67c5-47b9-bafd-f072af7643e0",
+          "tags": {
+            "title": "Burn It All Down",
+            "artist": "PVRIS",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 201000,
+          "album_id": "",
+          "recording": "b68af108-ee77-40f3-9633-04c78ab63262",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  [
+    "Die For You ft. Grabbitz    Official Music Video    VALORANT Champions 2021.mp3",
+    {
+      "status": "candidates",
+      "sha256": "40702e2cd608c71f8b38f60d3599a1dbff40a31b3a3c93f0ea416c08b975c8be",
+      "seconds": 218,
+      "matches": 1,
+      "recordings": 1,
+      "top_score": 0.9675303,
+      "ids": [
+        "6f3624ee-d77d-4695-8ae6-52291f45f748"
+      ],
+      "message": ""
+    },
+    {
+      "Ok": [
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/6f3624ee-d77d-4695-8ae6-52291f45f748",
+          "tags": {
+            "title": "Die For You",
+            "artist": "VALORANT & Grabbitz",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 212926,
+          "album_id": "",
+          "recording": "4847a959-13a0-4a2d-bec4-1729713961a4",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  [
+    "MetaLabz.gg  Space.mp3",
+    {
+      "status": "no_match",
+      "sha256": "eeca55fdc54ff5fbd73e8db5fe1cfa623f13ef86d169ec0e4bc7c304991afe41",
+      "seconds": 1840,
+      "matches": 0,
+      "recordings": 0,
+      "top_score": null,
+      "ids": [],
+      "message": ""
+    },
+    {
+      "Ok": []
+    }
+  ],
+  [
+    "POP STARS.mp3",
+    {
+      "status": "candidates",
+      "sha256": "c5504415aaed4c879f6ed68467611163cfed8eaa22fd569e80c16283559275fc",
+      "seconds": 203,
+      "matches": 1,
+      "recordings": 2,
+      "top_score": 0.9600475,
+      "ids": [
+        "a60e644b-7d3b-4169-9015-7a79bb3f0680"
+      ],
+      "message": ""
+    },
+    {
+      "Ok": [
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/a60e644b-7d3b-4169-9015-7a79bb3f0680",
+          "tags": {
+            "title": "POP/STARS",
+            "artist": "K/DA",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 191000,
+          "album_id": "",
+          "recording": "aab79f39-1413-4f97-8967-bb003f12142f",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        },
+        {
+          "source": "AcoustID",
+          "url": "https://acoustid.org/track/a60e644b-7d3b-4169-9015-7a79bb3f0680",
+          "tags": {
+            "title": "POP/STARS",
+            "artist": "전재희",
+            "album": "",
+            "track": "",
+            "disc": "",
+            "date": "",
+            "genre": "",
+            "composer": "",
+            "lyricist": "",
+            "album_artist": "",
+            "isrc": ""
+          },
+          "ms": 0,
+          "album_id": "",
+          "recording": "fe4b3627-afa5-4dec-915e-e806cf5afe54",
+          "acoustic": true,
+          "rank": 0,
+          "reason": ""
+        }
+      ]
+    }
+  ],
+  [
+    "cat1.mp3",
+    {
+      "status": "no_match",
+      "sha256": "2ef0d9caccbb90a1865375a2e149860aef815011d1193252d9584faf70666722",
+      "seconds": 262,
+      "matches": 0,
+      "recordings": 0,
+      "top_score": null,
+      "ids": [],
+      "message": ""
+    },
+    {
+      "Ok": []
+    }
+  ]
+]

@@ -1,0 +1,37 @@
+[package]
+name="id3-agent"
+version="0.5.0"
+edition="2021"
+description="ID3 Agent desktop"
+[build-dependencies]
+tauri-build = "2"
+[dependencies]
+tauri = "2"
+tauri-plugin-dialog = "2"
+serde = {version="1",features=["derive"]}
+serde_json = "1"
+reqwest = {version="0.12",features=["json"]}
+tokio = {version="1",features=["sync","time","macros","rt-multi-thread"]}
+futures="0.3"
+walkdir="2"
+lofty="0.22"
+symphonia={version="0.6.1",default-features=false,features=["mp3"]}
+rusty-chromaprint="0.3"
+base64="0.23"
+regex="1"
+strsim="0.11"
+simplecc={version="0.2.2",features=["builtin_dicts"]}
+csv="1"
+sha2="0.10"
+rusqlite={version="0.32",features=["bundled"]}
+shazamio-core-rust={path="../third_party/shazamio-core-rust"}
+shazamio-rust={path="../third_party/shazamio-rust"}
+spotapi-rust={path="../third_party/spotapi-rust"}
+[features]
+custom-protocol=["tauri/custom-protocol"]
+[profile.release]
+opt-level=1
+strip=true
+codegen-units=16
+[profile.dev]
+debug=0
